@@ -36,7 +36,7 @@ Choose the package for your processor from the [latest release](https://github.c
 | System | Architecture | Launch |
 | --- | --- | --- |
 | **Windows** | [x64 installer](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-win-x64.setup.exe) · [Portable ZIP](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-win-x64.zip) | Run Setup and choose an empty folder. For the ZIP, extract everything and start `PromptOptimizer.exe`. Requires WebView2 Runtime. |
-| **macOS 14+** | [Apple silicon](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-arm64.dmg) · [Intel](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-x64.dmg) | Open the disk image and drag the app to Applications or another writable folder. |
+| **macOS 14+** | [Apple silicon](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-arm64.dmg) · [Intel](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-x64.dmg) | Open the disk image and drag the app to a folder you can write to, such as `~/Applications`. |
 | **Linux** | [x64](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-linux-x64.tar.gz) · [ARM64](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-linux-arm64.tar.gz) | Extract the archive. Run `./install.sh` to choose a parent folder and create a launcher. For portable use run `./PromptOptimizer`. |
 
 Windows builds are unsigned. macOS builds are ad hoc signed and lack Apple notarization. Your system may restrict downloaded applications. You can also [build from a trusted checkout](docs/development.md).
@@ -56,7 +56,7 @@ On Linux, the installer uses Zenity or KDialog when available. You can also ente
 
 Open **Settings → App updates**. Expand **What’s new** for the installed version or select **Check for updates** to contact GitHub. Finish open work and review any new release notes. Choose **Download and restart** to install a newer version.
 
-The app downloads the complete package for your platform and checks its SHA-256 digest. It replaces changed program files, adds new ones and removes obsolete files on the previous version’s file list. Unchanged files stay in place. Settings and history live separately. The app attempts to restore the previous files if the update fails. A writable installation folder is required.
+The app downloads the complete package for your platform and checks its SHA-256 digest. It replaces changed program files, adds new ones and removes obsolete files on the previous version’s file list. Unchanged files stay in place. Settings and history live separately. The app attempts to restore the previous files if the update fails. The installation folder must be writable. On macOS you also need write access to the folder containing the app.
 
 [Full changelog](CHANGELOG.md) · [Update security](SECURITY.md#desktop-updates)
 

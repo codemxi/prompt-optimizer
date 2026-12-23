@@ -144,8 +144,10 @@ internal sealed class UpdateService
             entry.ExtractToFile(target, overwrite: false);
             if (!OperatingSystem.IsWindows())
             {
-                var executable = ((entry.ExternalAttributes >> 16) & 0x49) != 0 || name is "PromptOptimizer" or "Contents/MacOS/PromptOptimizer";
-                File.SetUnixFileMode(target, executable ? (UnixFileMode)0x1ED : (UnixFileMode)0x1A4);
+                // Preserve published modes without granting special bits or group/other write access.
+                var mode = (UnixFileMode)((entry.ExternalAttributes >> 16) & 0x1ED) | UnixFileMode.UserRead;
+                if (name is "PromptOptimizer" or "Contents/MacOS/PromptOptimizer") mode |= UnixFileMode.UserExecute;
+                File.SetUnixFileMode(target, mode);
             }
         }
     }

@@ -88,9 +88,19 @@ internal static class UpdateServiceTests
             }
             Require(!File.Exists(Path.Combine(temp.FullName, "outside")));
             using (var zip = new ZipArchive(File.Create(path), ZipArchiveMode.Create))
-                zip.CreateEntry("nested/file.txt");
+            {
+                zip.CreateEntry("nested/file.txt").ExternalAttributes = 0x180 << 16;
+                zip.CreateEntry("library").ExternalAttributes = 0x1E4 << 16;
+                zip.CreateEntry("PromptOptimizer").ExternalAttributes = 0xFFF << 16;
+            }
             UpdateService.Extract(path, dest);
             Require(File.Exists(Path.Combine(dest, "nested/file.txt")));
+            if (!OperatingSystem.IsWindows())
+            {
+                Require(File.GetUnixFileMode(Path.Combine(dest, "nested/file.txt")) == (UnixFileMode)0x180);
+                Require(File.GetUnixFileMode(Path.Combine(dest, "library")) == (UnixFileMode)0x1E4);
+                Require(File.GetUnixFileMode(Path.Combine(dest, "PromptOptimizer")) == (UnixFileMode)0x1ED);
+            }
 
             var session = new AppSession(new AppStorage(temp.CreateSubdirectory("settings").FullName));
             try

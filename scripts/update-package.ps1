@@ -31,6 +31,14 @@ if ($ManifestOnly) { return }
 $paths = Get-Content -LiteralPath (Join-Path $directory $manifest) -Raw | ConvertFrom-Json
 $actual = @($entries + @($manifest) | Sort-Object -Unique -CaseSensitive)
 if (Compare-Object $actual $paths -CaseSensitive) { throw 'Signed bundle no longer matches its file list.' }
+# Both Linux packages must match the private modes used by install.sh (umask 077).
+if ($IsLinux -and $Runtime.StartsWith('linux-')) {
+    foreach ($path in $paths) {
+        $file = Join-Path $directory $path
+        $mode = [IO.File]::GetUnixFileMode($file)
+        [IO.File]::SetUnixFileMode($file, [IO.UnixFileMode](([int]$mode -band 0x40) -bor 0x180))
+    }
+}
 # The normal Windows ZIP also serves as its update package.
 if ($Runtime -ne 'win-x64') {
     $output = Join-Path (Get-Location).Path "PromptOptimizer-$Runtime.update.zip"
