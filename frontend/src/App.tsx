@@ -62,6 +62,9 @@ export default function App() {
   const [refinementBase, setRefinementBase] = useState<string | null>(null);
   const [isLoadingInit, setIsLoadingInit] = useState(true);
   const [initError, setInitError] = useState<string | null>(null);
+  const [version, setVersion] = useState("");
+  const [updateFailed, setUpdateFailed] = useState(false);
+  const [installing, setInstalling] = useState(false);
   const [isRunning, setIsRunning] = useState(false);
   const [view, setView] = useState<View>("chat");
   const [isMaximized, setIsMaximized] = useState(false);
@@ -78,6 +81,8 @@ export default function App() {
       .init()
       .then((data) => {
         if (!active) return;
+        setVersion(data.version);
+        setUpdateFailed(data.updateFailed === true);
         setSettings(data.settings);
         setHistory(data.history);
         setHistoryIssue(data.historyError ?? null);
@@ -155,7 +160,7 @@ export default function App() {
 
   async function submitPrompt(forcedText?: string, forcedPrevious?: string | null) {
     const raw = (forcedText ?? input).trim();
-    if (!raw || isRunning) return;
+    if (!raw || isRunning || installing) return;
 
     const previousPrompt = forcedText !== undefined ? forcedPrevious ?? null : refinementBase;
     const isRefinement = Boolean(previousPrompt);
@@ -296,6 +301,7 @@ export default function App() {
         onNewChat={handleNewChat}
         isRunning={isRunning}
         isLoading={isLoadingInit}
+        installing={installing}
         isMaximized={isMaximized}
       />
 
@@ -311,6 +317,11 @@ export default function App() {
 
       {view === "settings" ? (
         <SettingsView
+          version={version}
+          installing={installing}
+          onInstallingChange={setInstalling}
+          isRunning={isRunning}
+          hasDraft={Boolean(input.trim())}
           settings={settings}
           cliStatus={cliStatus}
           onSave={handleSaveSettings}
@@ -322,6 +333,18 @@ export default function App() {
       <div className={view === "chat" ? "flex min-h-0 flex-1 flex-col" : "hidden"}>
         <main ref={scrollRef} className="app-scroll min-h-0 flex-1 overflow-y-auto px-4" aria-live="polite">
           <div className="page flex min-h-full flex-col gap-4 py-4">
+        {updateFailed && (
+          <Alert status="danger" role="alert">
+            <Alert.Indicator />
+            <Alert.Content className="flex flex-row items-center justify-between gap-2">
+              <Alert.Description>{t.errUpdateInstall}</Alert.Description>
+              <Button size="sm" isIconOnly variant="ghost" aria-label={t.dismiss} onPress={() => setUpdateFailed(false)}>
+                <X size={14} aria-hidden="true" />
+              </Button>
+            </Alert.Content>
+          </Alert>
+        )}
+
         {initError ? (
           <Alert status="danger">
             <Alert.Indicator />

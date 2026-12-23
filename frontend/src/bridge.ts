@@ -1,4 +1,4 @@
-import type { AppSettings, CliProvider, CliStatusMap, HistoryItem, InitPayload, PromptMode } from "./types";
+import type { AppSettings, CliProvider, CliStatusMap, HistoryItem, InitPayload, PromptMode, UpdateInfo } from "./types";
 
 interface BridgeResponse<T = unknown> {
   id: string;
@@ -116,6 +116,19 @@ export const bridge = {
   isAvailable: () => Boolean(webview || photino),
   hasWindowControls: Boolean(webview),
   init: () => invoke<InitPayload>("init"),
+  checkUpdate: async () => {
+    const update = await invoke<UpdateInfo>("checkUpdate");
+    if (typeof update?.available !== "boolean" || typeof update.notes !== "string"
+      || typeof update.version !== "string" || (update.available && !update.version.trim())) {
+      throw new Error("errUpdateCheck");
+    }
+    return update;
+  },
+  installUpdate: async () => {
+    const result = await invoke<{ restarting: boolean }>("installUpdate");
+    if (result?.restarting !== true) throw new Error("errUpdateInstall");
+    return result;
+  },
   optimize: (payload: {
     prompt: string;
     language: string;

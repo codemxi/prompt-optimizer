@@ -12,7 +12,7 @@ try {
 
     $npm = if ($IsWindows) { 'npm.cmd' } else { 'npm' }
     & $npm --prefix frontend ci --ignore-scripts
-    node --test frontend/tests/languages.test.mjs
+    node --test frontend/tests/languages.test.mjs frontend/tests/updates.test.mjs
     & $npm --prefix frontend run typecheck
     & $npm --prefix frontend run build
     dotnet run --project PromptOptimizer.Tests -c Release

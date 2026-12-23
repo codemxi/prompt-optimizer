@@ -2,6 +2,8 @@
 
 Install and sign in to [Codex CLI](https://developers.openai.com/codex/cli/) or [Antigravity CLI](https://antigravity.google/docs/cli/). Every draft, refinement and rerun requires a fresh web search, even for a short edit. The app has no offline optimizer.
 
+Manage the provider CLI separately. **Settings > App updates** [updates Prompt Optimizer](development.md#test-installation-and-updates) and leaves the CLI and its sign-in configuration in place. Checking for an app update contacts GitHub without running a provider or sending a prompt.
+
 The provider receives the draft and, for refinements, the previous prompt. The optimizer asks the model to search using public terms. It cannot inspect a query before the provider sends it. Keep confidential material out of prompts. See [Security and privacy](../SECURITY.md).
 
 ## Find the executable

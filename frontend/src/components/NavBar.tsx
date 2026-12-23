@@ -17,11 +17,12 @@ interface NavBarProps {
   onNewChat: () => void;
   isRunning: boolean;
   isLoading: boolean;
+  installing: boolean;
   isMaximized: boolean;
 }
 
 /** Replaces the Windows title bar: free areas drag the window (see .app-drag). */
-export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMaximized }: NavBarProps) {
+export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, installing, isMaximized }: NavBarProps) {
   const { t } = useLanguage();
   return (
     <header className={`flex h-14 shrink-0 items-center gap-2 bg-background ps-3 select-none ${bridge.hasWindowControls ? "app-drag" : "pe-3"}`}>
@@ -31,7 +32,7 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
         <Tabs.ListContainer>
           <Tabs.List aria-label={t.navigation}>
             {NAV_ITEMS.map(({ id, label, icon: Icon }) => (
-              <Tabs.Tab key={id} id={id} aria-label={t[label]} isDisabled={id === "settings" && isLoading} className="gap-2">
+              <Tabs.Tab key={id} id={id} aria-label={t[label]} isDisabled={installing || (id === "settings" && isLoading)} className="gap-2">
                 <Icon size={15} className="shrink-0" aria-hidden="true" />
                 <span className="max-[599px]:hidden">{t[label]}</span>
                 {id === "chat" && isRunning && view !== "chat" ? (
@@ -49,6 +50,7 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
         variant="ghost"
         isIconOnly
         className="no-drag ms-auto shrink-0"
+        isDisabled={installing}
         aria-label={t.newChat}
         onPress={onNewChat}
       >
@@ -75,6 +77,7 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
           <button
             type="button"
             className="window-button window-button-close"
+            disabled={installing}
             aria-label={t.close}
             onClick={() => void bridge.windowAction("close")}
           >

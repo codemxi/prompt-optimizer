@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="../Updates/*.cs" Link="Updates/%(Filename).cs" />
     <EmbeddedResource Include="../frontend/src/locales/*.json" LogicalName="ui.%(Filename).json" WithCulture="false" />
     <EmbeddedResource Include="PromptCases.json" />
     <EmbeddedResource Include="FreshCases.json" />

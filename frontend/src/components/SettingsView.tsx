@@ -4,9 +4,10 @@ import { FolderOpen, Languages } from "lucide-react";
 import { languageNames } from "../languages";
 import { messageKey, useLanguage, type TextKey } from "../i18n";
 import { bridge } from "../bridge";
+import { Updates, type UpdateProps } from "./Updates";
 import type { AppSettings, CliProvider, CliStatus, CliStatusMap } from "../types";
 
-interface SettingsViewProps {
+interface SettingsViewProps extends UpdateProps {
   settings: AppSettings;
   cliStatus: CliStatusMap;
   onSave: (settings: AppSettings) => Promise<void>;
@@ -67,7 +68,7 @@ function CliSection({ provider, status, path, onPathChange, model, onModelChange
 }
 
 /** Mounted whenever the page opens, so the form always starts from the saved settings. */
-export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: SettingsViewProps) {
+export function SettingsView({ settings, cliStatus, onSave, onResetPaths, ...updates }: SettingsViewProps) {
   const { t } = useLanguage();
   const [language, setLanguage] = useState(settings.language || "");
   const [codexPath, setCodexPath] = useState(settings.codexPath);
@@ -77,6 +78,10 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
   const [timeoutValue, setTimeoutValue] = useState(String(settings.timeoutSeconds));
   const [feedback, setFeedback] = useState<{ kind: "success" | "danger"; text: TextKey } | null>(null);
   const [saving, setSaving] = useState(false);
+  const locked = saving || updates.installing;
+  const settingsChanged = language !== settings.language || codexPath !== settings.codexPath
+    || codexModel !== settings.codexModel || agyPath !== settings.antigravityPath
+    || agyModel !== settings.antigravityModel || timeoutValue !== String(settings.timeoutSeconds);
 
   async function handleBrowse(provider: CliProvider) {
     try {
@@ -101,21 +106,23 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
     try {
       await action();
       setFeedback({ kind: "success", text: successText });
+      return true;
     } catch (err) {
       setFeedback({ kind: "danger", text: messageKey(err, errorText) });
+      return false;
     } finally {
       setSaving(false);
     }
   }
 
-  function handleSave() {
+  async function handleSave() {
     const parsedTimeout = Number(timeoutValue.trim());
     if (!Number.isInteger(parsedTimeout) || parsedTimeout < 15 || parsedTimeout > 600) {
       setFeedback({ kind: "danger", text: "errTimeoutSetting" });
-      return;
+      return false;
     }
 
-    void run(
+    return run(
       () =>
         onSave({
           ...settings,
@@ -157,7 +164,7 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
             <select
               className="min-h-10 max-w-full rounded-xl bg-surface px-3 text-foreground focus-visible:outline-2 focus-visible:outline-focus"
               name="language"
-              disabled={saving}
+              disabled={locked}
               value={language}
               onChange={event => {
                 setLanguage(event.target.value);
@@ -171,32 +178,38 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
             </select>
           </label>
 
-          <CliSection
-            provider="Codex"
-            status={cliStatus.codex}
-            path={codexPath}
-            onPathChange={setCodexPath}
-            model={codexModel}
-            onModelChange={setCodexModel}
-            onBrowse={() => void handleBrowse("Codex")}
-          />
-          <CliSection
-            provider="Antigravity"
-            status={cliStatus.antigravity}
-            path={agyPath}
-            onPathChange={setAgyPath}
-            model={agyModel}
-            onModelChange={setAgyModel}
-            onBrowse={() => void handleBrowse("Antigravity")}
-          />
+          {updates.version && (
+            <Updates {...updates} saving={saving} settingsChanged={settingsChanged} save={handleSave} />
+          )}
 
-          <Card>
-            <TextField name="timeoutSeconds" value={timeoutValue} onChange={setTimeoutValue}>
-              <Label>{t.timeout}</Label>
-              <Input variant="secondary" type="number" inputMode="numeric" min={15} max={600} className="w-28 text-sm tabular-nums" />
-              <Description>{t.waitTime}</Description>
-            </TextField>
-          </Card>
+          <fieldset disabled={locked} className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0">
+            <CliSection
+              provider="Codex"
+              status={cliStatus.codex}
+              path={codexPath}
+              onPathChange={setCodexPath}
+              model={codexModel}
+              onModelChange={setCodexModel}
+              onBrowse={() => void handleBrowse("Codex")}
+            />
+            <CliSection
+              provider="Antigravity"
+              status={cliStatus.antigravity}
+              path={agyPath}
+              onPathChange={setAgyPath}
+              model={agyModel}
+              onModelChange={setAgyModel}
+              onBrowse={() => void handleBrowse("Antigravity")}
+            />
+
+            <Card>
+              <TextField name="timeoutSeconds" value={timeoutValue} onChange={setTimeoutValue}>
+                <Label>{t.timeout}</Label>
+                <Input variant="secondary" type="number" inputMode="numeric" min={15} max={600} className="w-28 text-sm tabular-nums" />
+                <Description>{t.waitTime}</Description>
+              </TextField>
+            </Card>
+          </fieldset>
         </div>
       </main>
 
@@ -211,10 +224,10 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
             </Alert>
           ) : null}
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <Button size="sm" variant="ghost" isDisabled={saving} onPress={handleReset}>
+            <Button size="sm" variant="ghost" isDisabled={locked} onPress={handleReset}>
               {t.reset}
             </Button>
-            <Button size="sm" variant="primary" isDisabled={saving} onPress={handleSave}>
+            <Button size="sm" variant="primary" isDisabled={locked} onPress={() => void handleSave()}>
               {saving ? t.saving : t.save}
             </Button>
           </div>

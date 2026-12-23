@@ -37,7 +37,15 @@ export interface HistoryItem {
   previousPrompt?: string | null;
 }
 
+export interface UpdateInfo {
+  available: boolean;
+  version: string;
+  notes: string;
+}
+
 export interface InitPayload {
+  version: string;
+  updateFailed?: boolean;
   historyError?: string | null;
   settings: AppSettings;
   history: HistoryItem[];

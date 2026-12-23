@@ -19,3 +19,13 @@ The Windows host uses WebView2. Linux and macOS load the bundled interface direc
 ## Build and verification
 
 Build from a trusted checkout. The desktop workflow has read-only repository permissions and runs with synthetic data. Live benchmark commands contact the selected provider and require explicit use. The project keeps the dependency lockfile and pins third-party actions to commit IDs. Check release files against the published SHA-256 list. The packages do not carry a verified publisher identity. The macOS build is ad hoc signed and not notarized.
+
+## Desktop updates
+
+A manual update check sends an HTTPS request to the GitHub Releases API for `codemxi/prompt-optimizer`. GitHub receives normal request metadata, including the app version and network address. No prompt, history, credentials or user-selected file path is included. Only stable versions newer than the running app are offered.
+
+The desktop host selects a fixed asset name for its own platform, checks the release URL and restricts redirects to GitHub release storage. It verifies the complete download against the size and SHA-256 digest in the release metadata before extracting it. The updater trusts this repository and GitHub's HTTPS service. These checks do not protect against a compromised publisher account. No separate publisher signature is present.
+
+The updater stages a private copy, waits for the current process to exit and compares individual files against the incoming build. It attempts rollback if an operation or restart fails. Close other copies before updating. An interrupted power supply or forced termination can leave an incomplete installation. If recovery is needed, install a fresh copy from a verified release in a new directory. Keep your local data and any rollback backups until recovery succeeds.
+
+The app does not request administrator rights. A read-only installation or a volume that prevents execution from staging may require a manual upgrade.

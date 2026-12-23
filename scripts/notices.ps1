@@ -69,3 +69,10 @@ $sections += foreach ($entry in $published.libraries.GetEnumerator()) {
 
 $text = $sections -join "`n`n"
 Set-Content -LiteralPath "$destinationPath/THIRD-PARTY-NOTICES.txt" -Value $text -Encoding utf8NoBOM
+
+# The desktop workflow invokes this step immediately after publishing the app.
+# macOS builds need their file list inside the bundle before signing.
+if ($env:GITHUB_ACTIONS -eq 'true' -and $env:RID -eq $Runtime -and !$Runtime.StartsWith('osx-')) {
+    & "$PSScriptRoot/update-package.ps1" -Root $destinationPath -Runtime $Runtime
+    & "$PSScriptRoot/installer.ps1" -Destination $destinationPath -Runtime $Runtime
+}

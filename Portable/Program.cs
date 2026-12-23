@@ -24,6 +24,7 @@ internal sealed class Program
     {
         try
         {
+            if (UpdateWorker.HandleStartup(args, out var exitCode)) return exitCode;
             using var test = args is ["--smoke-test"] ? new SmokeTest() : null;
             new Program(test).Run();
             return test is { Passed: false } ? 1 : 0;
@@ -51,6 +52,7 @@ internal sealed class Program
         _window.RegisterWebMessageReceivedHandler(OnMessage);
         _window.RegisterWindowClosingHandler((_, _) =>
         {
+            if (_session.Installing && !_session.RestartPending) return true;
             Detach();
             return false;
         });
@@ -140,6 +142,7 @@ internal sealed class Program
         _window.Invoke(() =>
         {
             if (!_closed) _window.SendWebMessage(response);
+            if (!_closed && request.Type == "installUpdate" && error == null && _session.RestartPending) _window.Close();
         });
     }
 

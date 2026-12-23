@@ -28,6 +28,11 @@ void CheckThrows<T>(string name, Action action) where T : Exception
     throw new Exception($"FAIL: {name} (expected {typeof(T).Name})");
 }
 
+FileUpdateTests.Run();
+Check("Changed files, new files, obsolete files, rollback and unrelated data", true);
+await UpdateServiceTests.RunAsync();
+Check("Stable update channel, package integrity, safe extraction and handoff", true);
+
 // 1. PromptBuilder
 var general = PromptBuilder.Build("Schreib eine Mail", PromptMode.Allgemein);
 Check("PromptBuilder includes Allgemein mode", general.Contains("Modus: Allgemein") && general.Contains("<user_input>"));

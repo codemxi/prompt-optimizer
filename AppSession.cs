@@ -20,6 +20,10 @@ public sealed class AppSession
     private List<HistoryItem> _history;
     private string? _historyError;
     private CancellationTokenSource? _runCts;
+    private readonly UpdateService _updates = new();
+    private bool _checking;
+    public bool Installing { get; private set; }
+    public bool RestartPending { get; private set; }
 
     public AppSession(AppStorage? storage = null)
     {
@@ -51,6 +55,12 @@ public sealed class AppSession
         cancellationToken.ThrowIfCancellationRequested();
         lock (_sync)
         {
+            if (Installing) throw new UpdateException("errUpdateBusy");
+            if (type is "checkUpdate" or "installUpdate")
+            {
+                if (_checking || _runCts != null) throw new UpdateException("errUpdateBusy");
+                return HandleUpdateAsync(type == "installUpdate");
+            }
             if (type == "optimize") return HandleOptimizeAsync(payload, cancellationToken);
 
             object data = type switch
@@ -69,11 +79,34 @@ public sealed class AppSession
 
     private object BuildInitPayload() => new
     {
+        version = UpdateService.Current.ToString(),
+        updateFailed = UpdateWorker.Failed,
         settings = _settings,
         history = _history,
         historyError = _historyError == null ? null : "errHistoryLoad",
         cliStatus = BuildCliStatus()
     };
+
+    private async Task<object> HandleUpdateAsync(bool install)
+    {
+        _checking = true;
+        Installing = install;
+        try
+        {
+            if (!install) return await _updates.CheckAsync();
+            await _updates.InstallAsync();
+            lock (_sync) RestartPending = true;
+            return new { restarting = true };
+        }
+        finally
+        {
+            lock (_sync)
+            {
+                _checking = false;
+                if (!RestartPending) Installing = false;
+            }
+        }
+    }
 
     private object BuildCliStatus() => new
     {
@@ -207,6 +240,10 @@ public sealed class AppSession
     // Return stable translation keys. Provider stderr, paths and other private details stay off the bridge.
     public static string ErrorCode(string action, Exception error) => (action, error) switch
     {
+        (_, UpdateException update) => update.Code,
+        ("checkUpdate", _) => "errUpdateCheck",
+        ("installUpdate", UnauthorizedAccessException) => "errUpdatePermission",
+        ("installUpdate", _) => "errUpdateInstall",
         (_, OperationCanceledException) => "errCancelled",
         ("copyText", _) => "errClipboard",
         ("deleteHistory" or "clearHistory", _) => "errHistorySave",

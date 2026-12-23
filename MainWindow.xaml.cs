@@ -27,7 +27,11 @@ public partial class MainWindow : Window
         SourceInitialized += (_, _) => ApplyDarkTitleBar();
         Loaded += MainWindow_Loaded;
         StateChanged += (_, _) => OnWindowStateChanged();
-        Closing += (_, _) => _session.Cancel();
+        Closing += (_, e) =>
+        {
+            if (_session.Installing && !_session.RestartPending) e.Cancel = true;
+            else _session.Cancel();
+        };
     }
 
     private void ApplyDarkTitleBar()
@@ -163,6 +167,7 @@ public partial class MainWindow : Window
             };
 
             PostResponse(new BridgeResponse(request.Id, true, data, null));
+            if (request.Type == "installUpdate" && _session.RestartPending) _ = Dispatcher.BeginInvoke(Close);
         }
         catch (Exception ex)
         {

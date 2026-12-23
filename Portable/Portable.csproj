@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="../Updates/*.cs" Exclude="../Updates/Tests.cs" Link="Updates/%(Filename).cs" />
     <EmbeddedResource Include="../frontend/src/locales/*.json" LogicalName="ui.%(Filename).json" WithCulture="false" />
     <PackageReference Include="Photino.NET" Version="4.0.16" />
     <Compile Include="../AppSession.cs;../PromptBuilder.cs;../ResponseParser.cs;../CliRunner.cs;../Storage.cs;../Models.cs" />
