@@ -1,5 +1,7 @@
 # Prompt Optimizer für Windows, Linux und macOS
 
+[Wie gute Prompts entstehen](prompt-design.md) zeigt an Beispielen, welche Änderung bei Texten, Code und Bildern den Unterschied macht.
+
 Mit Prompt Optimizer kannst du einen Entwurf für Text, Code oder Bilder verbessern, weiterbearbeiten und kopieren. Die App öffnet ein eigenes Fenster. Sie braucht eine angemeldete Codex CLI oder Antigravity CLI mit Websuche.
 
 ## Schnellstart

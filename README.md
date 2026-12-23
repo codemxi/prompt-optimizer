@@ -1,7 +1,7 @@
 # Prompt Optimizer
 
 [![Desktop builds and tests](https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml/badge.svg)](https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml)
-[Downloads](https://github.com/codemxi/prompt-optimizer/releases/latest) · [Deutsch](doku/start.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+[Downloads](https://github.com/codemxi/prompt-optimizer/releases/latest) · [Deutsch](doku/start.md) · [Prompt examples](doku/prompt-design.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 A desktop prompt editor for **Windows, macOS and Linux**. Turn a rough request into a reusable prompt for writing, coding or image generation. Choose **OpenAI Codex CLI** or **Google Antigravity CLI**, review what changed and copy the finished prompt.
 
