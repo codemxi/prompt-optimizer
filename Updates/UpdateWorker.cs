@@ -18,6 +18,9 @@ internal static class UpdateWorker
 
     internal static string Incoming(string stage) => Path.Combine(stage, OperatingSystem.IsMacOS() ? "Prompt Optimizer.app" : "incoming");
 
+    // On macOS .NET prefixes the socket name with a potentially long per-user temporary path.
+    internal static string PipeName(string id) => "po-" + id;
+
     internal static string CreateStage()
     {
         var path = Path.Combine(StageBase, Guid.NewGuid().ToString("N"));
@@ -99,7 +102,7 @@ internal static class UpdateWorker
     internal static async Task StartAsync(string stage, Version version)
     {
         var id = Path.GetFileName(stage);
-        var pipe = $"PromptOptimizer-{id}";
+        var pipe = PipeName(id);
         using var channel = new NamedPipeServerStream(pipe, PipeDirection.InOut, 1, PipeTransmissionMode.Byte,
             PipeOptions.Asynchronous | PipeOptions.CurrentUserOnly);
         using var child = Launch(Incoming(stage), "--apply-update", Environment.ProcessId.ToString(), id, version.ToString());
@@ -150,7 +153,7 @@ internal static class UpdateWorker
                 FileMode.CreateNew, FileAccess.Write, FileShare.None, 1, FileOptions.DeleteOnClose);
             var previous = ReadFiles(target);
             if (target.StartsWith(StageBase + Path.DirectorySeparatorChar, PathComparison)) return true;
-            using var channel = new NamedPipeClientStream(".", $"PromptOptimizer-{id}", PipeDirection.InOut, PipeOptions.Asynchronous);
+            using var channel = new NamedPipeClientStream(".", PipeName(id), PipeDirection.InOut, PipeOptions.Asynchronous);
             channel.Connect(10000);
             channel.WriteByte(1);
             channel.Flush();

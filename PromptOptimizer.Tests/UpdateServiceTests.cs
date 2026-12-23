@@ -40,6 +40,25 @@ internal static class UpdateServiceTests
         Require(UpdateService.AllowedRedirect(new Uri("https://release-assets.githubusercontent.com/file")));
         Require(UpdateService.PackageName("osx-arm64") == "PromptOptimizer-osx-arm64.update.zip");
         Require(UpdateService.PackageName("linux-x64") == "PromptOptimizer-linux-x64.update.zip");
+        var pipeName = UpdateWorker.PipeName(Guid.NewGuid().ToString("N"));
+        var examplePrefix = "/var/folders/xx/01234567890123456789012345678901/T/CoreFxPipe_";
+        Require(Encoding.UTF8.GetByteCount(examplePrefix + pipeName) < 104);
+        using (var pipe = new System.IO.Pipes.NamedPipeServerStream(pipeName, System.IO.Pipes.PipeDirection.InOut,
+            1, System.IO.Pipes.PipeTransmissionMode.Byte,
+            System.IO.Pipes.PipeOptions.Asynchronous | System.IO.Pipes.PipeOptions.CurrentUserOnly))
+        using (var peer = new System.IO.Pipes.NamedPipeClientStream(".", pipeName, System.IO.Pipes.PipeDirection.InOut,
+            System.IO.Pipes.PipeOptions.Asynchronous))
+        using (var deadline = new CancellationTokenSource(TimeSpan.FromSeconds(10)))
+        {
+            var ready = pipe.WaitForConnectionAsync(deadline.Token);
+            await peer.ConnectAsync(deadline.Token);
+            await ready;
+            var signal = new byte[1];
+            var read = pipe.ReadExactlyAsync(signal, deadline.Token);
+            await peer.WriteAsync(new byte[] { 1 }, deadline.Token);
+            await read;
+            Require(signal[0] == 1);
+        }
         using var copy = new MemoryStream();
         await UpdateService.VerifyAndCopyAsync(new MemoryStream(content), copy, release, CancellationToken.None);
         Require(copy.ToArray().SequenceEqual(content));
