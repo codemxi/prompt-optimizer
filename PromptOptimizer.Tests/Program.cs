@@ -106,6 +106,13 @@ Check("Creative ideas and constrained layouts receive distinct guidance",
 Check("Clarification preserves viable alternatives and addresses conflicting conditions",
     general.Contains("grundlos verbieten") && general.Contains("Lockerung erst im Lösungsschritt")
     && refined.Contains("prüfbaren Annahme") && !general.Contains("Zweck- oder Medienwechsel"));
+Check("All drafts contrast two nearby outcomes and identify an actionable distinction",
+    new[] { general, coding, image }.All(p => p.Contains("zwei fast gleiche Ergebnisse")
+        && p.Contains("fachlichen Kern") && p.Contains("grundlos verbieten")));
+Check("Only refinements check for effects of a change and preserve literal corrections",
+    Enum.GetValues<PromptMode>().All(mode =>
+        PromptBuilder.Build("Neue Bedingung", mode, "Basis").Contains("alte Fassung vom neuen Verhalten")
+        && !PromptBuilder.Build("Neue Bedingung", mode).Contains("alte Fassung vom neuen Verhalten")));
 Check("Fresh suite covers all three modes without reusing IDs or prompts",
     fresh.Length == 100 && fresh.Count(c => c.Mode == PromptMode.Allgemein) == 34
     && fresh.Count(c => c.Mode == PromptMode.Coding) == 33 && fresh.Count(c => c.Mode == PromptMode.Bild) == 33
