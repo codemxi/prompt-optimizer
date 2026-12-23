@@ -1,0 +1,95 @@
+name: Desktop
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    name: ${{ matrix.rid }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {rid: win-x64, runner: windows-2025}
+          - {rid: linux-x64, runner: ubuntu-24.04}
+          - {rid: linux-arm64, runner: ubuntu-24.04-arm}
+          - {rid: osx-arm64, runner: macos-15}
+          - {rid: osx-x64, runner: macos-15-intel}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    env:
+      RID: ${{ matrix.rid }}
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 11.0.x
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install Linux desktop libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebkit2gtk-4.1-0 libgtk-3-0t64 libnotify4 xvfb xauth
+      - name: Build and verify with synthetic data
+        shell: pwsh
+        run: ./scripts/check.ps1 -Runtime $env:RID
+      - name: Publish self-contained desktop
+        shell: pwsh
+        run: |
+          $project = if ($IsWindows) { 'PromptOptimizer.csproj' } else { 'Portable/Portable.csproj' }
+          dotnet publish $project -c Release -r $env:RID --self-contained true -p:DebugType=None -p:DebugSymbols=false -o publish
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          ./scripts/notices.ps1 -Destination ./publish -Runtime $env:RID
+      - name: Verify Windows startup and package
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:WEBVIEW2_USER_DATA_FOLDER = Join-Path $env:RUNNER_TEMP 'test-webview'
+          $app = Start-Process ./publish/PromptOptimizer.exe -WindowStyle Hidden -PassThru
+          try {
+            if (!$app.WaitForInputIdle(25000)) { throw 'No input queue' }
+            Start-Sleep 5
+            $app.Refresh()
+            $view = Get-CimInstance Win32_Process -Filter "ParentProcessId = $($app.Id) AND Name = 'msedgewebview2.exe'"
+            if ($app.HasExited -or !$app.Responding -or !$view) { throw 'WPF or WebView2 startup failed' }
+          } finally {
+            if (!$app.HasExited) { $null = $app.CloseMainWindow(); if (!$app.WaitForExit(5000)) { $app.Kill($true) } }
+          }
+          Compress-Archive -Path publish/* -DestinationPath "PromptOptimizer-$env:RID.zip"
+      - name: Verify Linux window and package
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          WEBKIT_DISABLE_DMABUF_RENDERER: '1'
+        run: |
+          set -euo pipefail
+          timeout 90s xvfb-run -a ./publish/PromptOptimizer --smoke-test | tee "$RUNNER_TEMP/window.log"
+          grep -Fxq 'Desktop smoke test passed.' "$RUNNER_TEMP/window.log"
+          tar -czf "PromptOptimizer-$RID.tar.gz" -C publish .
+      - name: Package macOS app and verify its window
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/package-macos.sh "$RID"
+          'package/Prompt Optimizer.app/Contents/MacOS/PromptOptimizer' --smoke-test | tee "$RUNNER_TEMP/window.log"
+          grep -Fxq 'Desktop smoke test passed.' "$RUNNER_TEMP/window.log"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name != 'pull_request'
+        with:
+          name: PromptOptimizer-${{ matrix.rid }}
+          path: PromptOptimizer-${{ matrix.rid }}.*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
