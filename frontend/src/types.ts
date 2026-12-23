@@ -13,6 +13,7 @@ export interface CliStatusMap {
 }
 
 export interface AppSettings {
+  language: string;
   lastProvider: CliProvider;
   lastMode: PromptMode;
   codexPath: string;
@@ -65,6 +66,7 @@ export type ChatMessage =
       id: string;
       kind: "error";
       message: string;
+      detail?: number;
       retryInput: string;
       retryPreviousPrompt: string | null;
     };

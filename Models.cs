@@ -44,6 +44,8 @@ public sealed class HistoryItem
 
 public sealed record AppSettings
 {
+    // Older profiles used the German UI. New profiles follow the system by default.
+    public string Language { get; set; } = "de";
     public CliProvider LastProvider { get; set; } = CliProvider.Codex;
     public PromptMode LastMode { get; set; } = PromptMode.Allgemein;
     public string CodexPath { get; set; } = string.Empty;
@@ -55,6 +57,22 @@ public sealed record AppSettings
 
 public static class UiLabels
 {
+    public static string? LanguageName(string? code) => code switch
+    {
+        "de" => "Deutsch",
+        "en" => "Englisch",
+        "zh" => "vereinfachtem Chinesisch",
+        "hi" => "Hindi",
+        "es" => "Spanisch",
+        "ar" => "modernem Hocharabisch",
+        "fr" => "Französisch",
+        "bn" => "Bengalisch",
+        "pt" => "Portugiesisch",
+        "id" => "Indonesisch",
+        "ur" => "Urdu",
+        _ => null
+    };
+
     public static string ToDisplay(this CliProvider provider) => provider switch
     {
         CliProvider.Codex => "Codex",

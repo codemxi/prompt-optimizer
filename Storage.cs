@@ -32,7 +32,8 @@ public sealed class AppStorage
 
     public AppSettings LoadSettings()
     {
-        var settings = ReadJson<AppSettings>(_settingsPath) ?? new AppSettings();
+        var settings = ReadJson<AppSettings>(_settingsPath) ?? new AppSettings { Language = "" };
+        if (UiLabels.LanguageName(settings.Language) is null) settings.Language = "";
         settings.TimeoutSeconds = Math.Clamp(settings.TimeoutSeconds <= 0 ? 120 : settings.TimeoutSeconds, 15, 600);
         settings.CodexPath ??= string.Empty;
         settings.AntigravityPath ??= string.Empty;
@@ -121,7 +122,7 @@ public sealed class AppStorage
 
         if (!acquired)
         {
-            throw new IOException("Der Verlauf wird gerade von einem anderen Fenster verwendet.");
+            throw new IOException("Another window is using the history file.");
         }
 
         try

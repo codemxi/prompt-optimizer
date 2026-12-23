@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Alert, Button, Card, Chip, Description, Input, Label, TextField } from "@heroui/react";
-import { FolderOpen } from "lucide-react";
+import { FolderOpen, Languages } from "lucide-react";
+import { languageNames } from "../languages";
+import { messageKey, useLanguage, type TextKey } from "../i18n";
 import { bridge } from "../bridge";
 import type { AppSettings, CliProvider, CliStatus, CliStatusMap } from "../types";
 
@@ -22,41 +24,43 @@ interface CliSectionProps {
 }
 
 function CliSection({ provider, status, path, onPathChange, model, onModelChange, onBrowse }: CliSectionProps) {
+  const { t } = useLanguage();
   return (
     <Card className="gap-4">
       <Card.Header>
         <div className="flex items-center justify-between gap-2">
-          <Card.Title>{provider} CLI</Card.Title>
+          <Card.Title><bdi dir="ltr" translate="no">{provider} CLI</bdi></Card.Title>
           <Chip size="sm" variant="soft" color={status.found ? "success" : "warning"}>
-            <Chip.Label>{status.found ? "Gefunden" : "Nicht gefunden"}</Chip.Label>
+            <Chip.Label>{status.found ? t.found : t.notFound}</Chip.Label>
           </Chip>
         </div>
         {status.resolvedPath ? (
-          <p className="mt-1 text-xs leading-snug break-all text-muted" translate="no">
+          <p className="mt-1 text-xs leading-snug break-all text-muted" dir="ltr" translate="no">
             {status.resolvedPath}
           </p>
         ) : null}
       </Card.Header>
 
       <TextField name={`${provider}Path`} value={path} onChange={onPathChange} fullWidth>
-        <Label>Eigener Pfad</Label>
+        <Label>{t.customPath}</Label>
         <div className="flex items-center gap-2">
           <Input
             variant="secondary"
-            placeholder="Automatisch erkennen"
+            dir={path ? "ltr" : undefined}
+            placeholder={t.detect}
             autoComplete="off"
             spellCheck={false}
             className="min-w-0 flex-1 text-sm"
           />
-          <Button size="sm" variant="tertiary" isIconOnly aria-label={`${provider} CLI auswählen`} onPress={onBrowse}>
+          <Button size="sm" variant="tertiary" isIconOnly aria-label={t.chooseCli.replace("{provider}", provider)} onPress={onBrowse}>
             <FolderOpen size={15} aria-hidden="true" />
           </Button>
         </div>
       </TextField>
 
       <TextField name={`${provider}Model`} value={model} onChange={onModelChange} fullWidth>
-        <Label>Modell</Label>
-        <Input variant="secondary" className="text-sm" placeholder="Standardmodell der CLI" autoComplete="off" spellCheck={false} />
+        <Label>{t.model}</Label>
+        <Input variant="secondary" className="text-sm" dir={model ? "ltr" : undefined} placeholder={t.defaultModel} autoComplete="off" spellCheck={false} />
       </TextField>
     </Card>
   );
@@ -64,12 +68,14 @@ function CliSection({ provider, status, path, onPathChange, model, onModelChange
 
 /** Mounted whenever the page opens, so the form always starts from the saved settings. */
 export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: SettingsViewProps) {
+  const { t } = useLanguage();
+  const [language, setLanguage] = useState(settings.language || "");
   const [codexPath, setCodexPath] = useState(settings.codexPath);
   const [codexModel, setCodexModel] = useState(settings.codexModel);
   const [agyPath, setAgyPath] = useState(settings.antigravityPath);
   const [agyModel, setAgyModel] = useState(settings.antigravityModel);
   const [timeoutValue, setTimeoutValue] = useState(String(settings.timeoutSeconds));
-  const [feedback, setFeedback] = useState<{ kind: "success" | "danger"; text: string } | null>(null);
+  const [feedback, setFeedback] = useState<{ kind: "success" | "danger"; text: TextKey } | null>(null);
   const [saving, setSaving] = useState(false);
 
   async function handleBrowse(provider: CliProvider) {
@@ -84,28 +90,28 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
     } catch (err) {
       setFeedback({
         kind: "danger",
-        text: err instanceof Error ? err.message : "Dateiauswahl fehlgeschlagen."
+        text: messageKey(err, "browseError")
       });
     }
   }
 
-  async function run(action: () => Promise<void>, successText: string, errorText: string) {
+  async function run(action: () => Promise<void>, successText: TextKey, errorText: TextKey) {
     setSaving(true);
     setFeedback(null);
     try {
       await action();
       setFeedback({ kind: "success", text: successText });
     } catch (err) {
-      setFeedback({ kind: "danger", text: err instanceof Error ? err.message : errorText });
+      setFeedback({ kind: "danger", text: messageKey(err, errorText) });
     } finally {
       setSaving(false);
     }
   }
 
   function handleSave() {
-    const parsedTimeout = Number.parseInt(timeoutValue.trim(), 10);
-    if (!Number.isFinite(parsedTimeout) || parsedTimeout < 15 || parsedTimeout > 600) {
-      setFeedback({ kind: "danger", text: "Bitte ein Timeout zwischen 15 und 600 Sekunden eingeben." });
+    const parsedTimeout = Number(timeoutValue.trim());
+    if (!Number.isInteger(parsedTimeout) || parsedTimeout < 15 || parsedTimeout > 600) {
+      setFeedback({ kind: "danger", text: "errTimeoutSetting" });
       return;
     }
 
@@ -113,14 +119,15 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
       () =>
         onSave({
           ...settings,
+          language,
           codexPath: codexPath.trim(),
           codexModel: codexModel.trim(),
           antigravityPath: agyPath.trim(),
           antigravityModel: agyModel.trim(),
           timeoutSeconds: parsedTimeout
         }),
-      "Einstellungen gespeichert.",
-      "Speichern fehlgeschlagen."
+      "saved",
+      "saveError"
     );
   }
 
@@ -131,8 +138,8 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
         setCodexPath("");
         setAgyPath("");
       },
-      "Pfade auf automatische Erkennung zurückgesetzt.",
-      "Zurücksetzen fehlgeschlagen."
+      "resetDone",
+      "resetError"
     );
   }
 
@@ -140,7 +147,29 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
     <>
       <main className="app-scroll min-h-0 flex-1 overflow-y-auto px-4 pt-4 pb-6">
         <div className="page flex flex-col gap-4">
-          <h1 className="m-0 text-xl font-semibold tracking-tight">Einstellungen</h1>
+          <h1 className="m-0 text-xl font-semibold tracking-tight">{t.settings}</h1>
+
+          <label className="flex flex-wrap items-center justify-between gap-2 font-medium text-sm">
+            <span className="flex items-center gap-2">
+              <Languages size={17} aria-hidden="true" />
+              {t.language}
+            </span>
+            <select
+              className="min-h-10 max-w-full rounded-xl bg-surface px-3 text-foreground focus-visible:outline-2 focus-visible:outline-focus"
+              name="language"
+              disabled={saving}
+              value={language}
+              onChange={event => {
+                setLanguage(event.target.value);
+                setFeedback(null);
+              }}
+            >
+              <option value="">{t.automatic}</option>
+              {Object.entries(languageNames).map(([code, name]) => (
+                <option key={code} value={code} lang={code} dir="auto">{name}</option>
+              ))}
+            </select>
+          </label>
 
           <CliSection
             provider="Codex"
@@ -163,9 +192,9 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
 
           <Card>
             <TextField name="timeoutSeconds" value={timeoutValue} onChange={setTimeoutValue}>
-              <Label>Timeout in Sekunden</Label>
+              <Label>{t.timeout}</Label>
               <Input variant="secondary" type="number" inputMode="numeric" min={15} max={600} className="w-28 text-sm tabular-nums" />
-              <Description>So lange wartet die App auf eine Antwort (15 bis 600).</Description>
+              <Description>{t.waitTime}</Description>
             </TextField>
           </Card>
         </div>
@@ -177,16 +206,16 @@ export function SettingsView({ settings, cliStatus, onSave, onResetPaths }: Sett
             <Alert status={feedback.kind}>
               <Alert.Indicator />
               <Alert.Content>
-                <Alert.Description>{feedback.text}</Alert.Description>
+                <Alert.Description>{t[feedback.text]}</Alert.Description>
               </Alert.Content>
             </Alert>
           ) : null}
           <div className="flex flex-wrap items-center justify-between gap-2">
             <Button size="sm" variant="ghost" isDisabled={saving} onPress={handleReset}>
-              Pfade zurücksetzen
+              {t.reset}
             </Button>
             <Button size="sm" variant="primary" isDisabled={saving} onPress={handleSave}>
-              {saving ? "Speichert…" : "Speichern"}
+              {saving ? t.saving : t.save}
             </Button>
           </div>
         </div>

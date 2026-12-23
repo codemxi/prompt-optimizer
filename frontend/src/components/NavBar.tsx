@@ -1,13 +1,14 @@
 import { Button, Tabs } from "@heroui/react";
 import { Copy, History, Minus, PenLine, Settings, Sparkles, Square, SquarePen, X, type LucideIcon } from "lucide-react";
+import { useLanguage, type TextKey } from "../i18n";
 import { bridge } from "../bridge";
 
 export type View = "chat" | "history" | "settings";
 
-const NAV_ITEMS: { id: View; label: string; icon: LucideIcon }[] = [
-  { id: "chat", label: "Optimieren", icon: PenLine },
-  { id: "history", label: "Verlauf", icon: History },
-  { id: "settings", label: "Einstellungen", icon: Settings }
+const NAV_ITEMS: { id: View; label: TextKey; icon: LucideIcon }[] = [
+  { id: "chat", label: "optimize", icon: PenLine },
+  { id: "history", label: "history", icon: History },
+  { id: "settings", label: "settings", icon: Settings }
 ];
 
 interface NavBarProps {
@@ -21,17 +22,18 @@ interface NavBarProps {
 
 /** Replaces the Windows title bar: free areas drag the window (see .app-drag). */
 export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMaximized }: NavBarProps) {
+  const { t } = useLanguage();
   return (
-    <header className={`flex h-14 shrink-0 items-center gap-2 bg-background pl-3 select-none ${bridge.hasWindowControls ? "app-drag" : "pr-3"}`}>
+    <header className={`flex h-14 shrink-0 items-center gap-2 bg-background ps-3 select-none ${bridge.hasWindowControls ? "app-drag" : "pe-3"}`}>
       <Sparkles size={18} className="mx-1 shrink-0 text-accent max-[419px]:hidden" aria-hidden="true" />
 
       <Tabs selectedKey={view} onSelectionChange={(key) => onNavigate(String(key) as View)} className="no-drag min-w-0">
         <Tabs.ListContainer>
-          <Tabs.List aria-label="Hauptnavigation">
+          <Tabs.List aria-label={t.navigation}>
             {NAV_ITEMS.map(({ id, label, icon: Icon }) => (
-              <Tabs.Tab key={id} id={id} aria-label={label} isDisabled={id === "settings" && isLoading} className="gap-2">
+              <Tabs.Tab key={id} id={id} aria-label={t[label]} isDisabled={id === "settings" && isLoading} className="gap-2">
                 <Icon size={15} className="shrink-0" aria-hidden="true" />
-                <span className="max-[599px]:hidden">{label}</span>
+                <span className="max-[599px]:hidden">{t[label]}</span>
                 {id === "chat" && isRunning && view !== "chat" ? (
                   <span className="size-1.5 shrink-0 animate-pulse rounded-full bg-accent" aria-hidden="true" />
                 ) : null}
@@ -46,8 +48,8 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
         size="sm"
         variant="ghost"
         isIconOnly
-        className="no-drag ml-auto shrink-0"
-        aria-label="Neuen Chat starten"
+        className="no-drag ms-auto shrink-0"
+        aria-label={t.newChat}
         onPress={onNewChat}
       >
         <SquarePen size={16} aria-hidden="true" />
@@ -55,13 +57,13 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
 
       {bridge.hasWindowControls && (
         <div className="no-drag flex h-full shrink-0">
-          <button type="button" className="window-button" aria-label="Minimieren" onClick={() => void bridge.windowAction("minimize")}>
+          <button type="button" className="window-button" aria-label={t.minimize} onClick={() => void bridge.windowAction("minimize")}>
             <Minus size={15} aria-hidden="true" />
           </button>
           <button
             type="button"
             className="window-button"
-            aria-label={isMaximized ? "Verkleinern" : "Maximieren"}
+            aria-label={isMaximized ? t.restore : t.maximize}
             onClick={() => void bridge.windowAction("toggleMaximize")}
           >
             {isMaximized ? (
@@ -73,7 +75,7 @@ export function NavBar({ view, onNavigate, onNewChat, isRunning, isLoading, isMa
           <button
             type="button"
             className="window-button window-button-close"
-            aria-label="Fenster schließen"
+            aria-label={t.close}
             onClick={() => void bridge.windowAction("close")}
           >
             <X size={16} aria-hidden="true" />

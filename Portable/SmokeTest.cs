@@ -20,6 +20,7 @@ internal sealed class SmokeTest : IDisposable
         Storage = new AppStorage(DirectoryPath);
         Storage.SaveSettings(new AppSettings
         {
+            Language = "de",
             LastMode = PromptMode.Bild,
             LastProvider = CliProvider.Antigravity,
             CodexPath = Path.Combine(DirectoryPath, "missing-codex"),

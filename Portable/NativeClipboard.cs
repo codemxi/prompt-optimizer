@@ -8,7 +8,7 @@ internal static class NativeClipboard
 {
     public static async Task<object> CopyAsync(string text)
     {
-        if (string.IsNullOrEmpty(text)) throw new ArgumentException("Kein Text zum Kopieren vorhanden.");
+        if (string.IsNullOrEmpty(text)) throw new ArgumentException("No text to copy.");
 
         try
         {
@@ -32,7 +32,7 @@ internal static class NativeClipboard
         }
         catch (Exception)
         {
-            throw new InvalidOperationException("Kopieren fehlgeschlagen.");
+            throw new InvalidOperationException("Could not copy text.");
         }
     }
 

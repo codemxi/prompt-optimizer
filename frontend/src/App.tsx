@@ -1,6 +1,8 @@
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import { Alert, Button, Card, Chip, EmptyState, Kbd, Spinner, Tabs, TextArea, TextField } from "@heroui/react";
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
+import { Alert, Button, Card, Chip, EmptyState, I18nProvider, Kbd, Spinner, Tabs, TextArea, TextField } from "@heroui/react";
 import { RotateCcw, Send, Square, X } from "lucide-react";
+import { direction, resolveLanguage } from "./languages";
+import { LanguageContext, locale, messageKey } from "./i18n";
 import { bridge } from "./bridge";
 import { HistoryView } from "./components/HistoryView";
 import { NavBar, type View } from "./components/NavBar";
@@ -17,6 +19,7 @@ import type {
 } from "./types";
 
 const DEFAULT_SETTINGS: AppSettings = {
+  language: "",
   lastProvider: "Codex",
   lastMode: "Allgemein",
   codexPath: "",
@@ -35,6 +38,20 @@ const EMPTY_CLI_STATUS: CliStatusMap = {
 
 export default function App() {
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
+  const [preferences, setPreferences] = useState(navigator.languages);
+  const { language, t, modeNames } = locale(resolveLanguage(settings.language, preferences));
+
+  useLayoutEffect(() => {
+    document.documentElement.lang = language;
+    document.documentElement.dir = direction(language);
+  }, [language]);
+
+  useEffect(() => {
+    const update = () => setPreferences(navigator.languages);
+    window.addEventListener("languagechange", update);
+    return () => window.removeEventListener("languagechange", update);
+  }, []);
+
   const [cliStatus, setCliStatus] = useState<CliStatusMap>(EMPTY_CLI_STATUS);
   const [history, setHistory] = useState<HistoryItem[]>([]);
   const [historyIssue, setHistoryIssue] = useState<string | null>(null);
@@ -70,11 +87,7 @@ export default function App() {
       })
       .catch((err) => {
         if (!active) return;
-        setInitError(
-          err instanceof Error
-            ? err.message
-            : "Anwendung konnte nicht initialisiert werden."
-        );
+        setInitError(messageKey(err, "initError"));
       })
       .finally(() => {
         if (active) setIsLoadingInit(false);
@@ -88,7 +101,7 @@ export default function App() {
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
-    el.scrollTo({ top: messages.length ? el.scrollHeight : 0, behavior: "smooth" });
+    el.scrollTo({ top: messages.length ? el.scrollHeight : 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }, [messages, isRunning, view]);
 
   useEffect(() => {
@@ -166,6 +179,7 @@ export default function App() {
     try {
       const response = await bridge.optimize({
         prompt: raw,
+        language,
         provider,
         mode,
         previousOptimizedPrompt: previousPrompt
@@ -186,13 +200,14 @@ export default function App() {
       setRefinementBase(response.item.optimizedPrompt);
     } catch (err) {
       if (activeRunRef.current !== runId) return;
-      const message = err instanceof Error ? err.message : "Optimierung fehlgeschlagen.";
+      const message = messageKey(err, "failed");
       setMessages((prev) => [
         ...prev,
         {
           id: `e_${Date.now()}`,
           kind: "error",
           message,
+          detail: err instanceof Error && typeof err.cause === "number" ? err.cause : undefined,
           retryInput: raw,
           retryPreviousPrompt: previousPrompt
         }
@@ -213,7 +228,7 @@ export default function App() {
   }
 
   function handleComposerKeyDown(e: KeyboardEvent<HTMLTextAreaElement>) {
-    if (e.key === "Enter" && !e.shiftKey) {
+    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing && e.nativeEvent.keyCode !== 229) {
       e.preventDefault();
       void submitPrompt();
     }
@@ -255,7 +270,7 @@ export default function App() {
       setHistory(res.history);
       setHistoryIssue(null);
     } catch (error) {
-      setHistoryIssue(error instanceof Error ? error.message : String(error));
+      setHistoryIssue(messageKey(error, "errHistorySave"));
     }
   }
 
@@ -272,6 +287,8 @@ export default function App() {
   }
 
   return (
+    <LanguageContext.Provider value={language}>
+    <I18nProvider locale={language}>
     <div className="flex h-full w-full flex-col bg-background text-foreground">
       <NavBar
         view={view}
@@ -309,8 +326,8 @@ export default function App() {
           <Alert status="danger">
             <Alert.Indicator />
             <Alert.Content>
-              <Alert.Title>Verbindungsfehler</Alert.Title>
-              <Alert.Description>{initError}</Alert.Description>
+              <Alert.Title>{t.connection}</Alert.Title>
+              <Alert.Description>{t[messageKey(initError, "initError")]}</Alert.Description>
             </Alert.Content>
           </Alert>
         ) : null}
@@ -318,14 +335,14 @@ export default function App() {
         {isLoadingInit ? (
           <div className="flex flex-1 items-center justify-center gap-2 text-sm text-muted">
             <Spinner size="sm" />
-            <span>Initialisiere…</span>
+            <span>{t.loading}</span>
           </div>
         ) : messages.length === 0 ? (
           <EmptyState className="my-auto flex w-full flex-col gap-5 px-0 py-4 text-center">
             <div>
-              <h1 className="m-0 text-xl font-semibold tracking-tight text-foreground">Welcher Prompt soll besser werden?</h1>
+              <h1 className="m-0 text-xl font-semibold tracking-tight text-foreground">{t.welcome}</h1>
               <p className="mt-1.5 text-sm leading-relaxed text-muted">
-                Schreib unten einen groben Entwurf oder starte mit einem Beispiel.
+                {t.intro}
               </p>
             </div>
             <div className="flex flex-col gap-2">
@@ -334,20 +351,20 @@ export default function App() {
                   key={m}
                   variant="tertiary"
                   fullWidth
-                  className="h-auto flex-col items-start gap-1 rounded-2xl px-4 py-3 text-left whitespace-normal"
+                  className="h-auto flex-col items-start gap-1 rounded-2xl px-4 py-3 text-start whitespace-normal"
                   onPress={() => {
                     void handleModeChange(m);
-                    setInput(MODE_EXAMPLES[m]);
+                    setInput(t[MODE_EXAMPLES[m]]);
                     inputRef.current?.focus();
                   }}
                 >
                   <span className="flex flex-wrap items-center gap-2">
                     <Chip size="sm" variant="soft" color="accent">
-                      <Chip.Label>{m}</Chip.Label>
+                      <Chip.Label>{modeNames[m]}</Chip.Label>
                     </Chip>
-                    <span className="text-xs font-normal text-muted">{MODE_DESCRIPTIONS[m]}</span>
+                    <span className="text-xs font-normal text-muted">{t[MODE_DESCRIPTIONS[m]]}</span>
                   </span>
-                  <span className="text-sm leading-relaxed font-normal">„{MODE_EXAMPLES[m]}“</span>
+                  <span className="text-sm leading-relaxed font-normal"><q>{t[MODE_EXAMPLES[m]]}</q></span>
                 </Button>
               ))}
             </div>
@@ -356,10 +373,10 @@ export default function App() {
           messages.map((msg) => {
             if (msg.kind === "user") {
               return (
-                <div key={msg.id} className="ml-10 self-end">
-                  <div className="rounded-2xl rounded-br-sm bg-surface-secondary px-3.5 py-2.5 text-sm leading-relaxed break-words whitespace-pre-wrap">
-                    {msg.isRefinement ? <span className="block text-xs text-muted">Verfeinerung</span> : null}
-                    {msg.text}
+                <div key={msg.id} className="ms-10 min-w-0 self-end">
+                  <div className="rounded-2xl rounded-ee-sm bg-surface-secondary px-3.5 py-2.5 text-sm leading-relaxed break-words whitespace-pre-wrap">
+                    {msg.isRefinement ? <span className="block text-xs text-muted">{t.refinement}</span> : null}
+                    <span dir="auto" className="block [overflow-wrap:anywhere]">{msg.text}</span>
                   </div>
                 </div>
               );
@@ -388,7 +405,7 @@ export default function App() {
                 <Alert key={msg.id} status="warning">
                   <Alert.Indicator />
                   <Alert.Content>
-                    <Alert.Description className="text-xs break-words">{msg.message}</Alert.Description>
+                    <Alert.Description className="text-xs break-words">{t[messageKey(msg.message, "errHistorySave")]}</Alert.Description>
                   </Alert.Content>
                 </Alert>
               );
@@ -398,9 +415,10 @@ export default function App() {
               <Alert key={msg.id} status="danger">
                 <Alert.Indicator />
                 <Alert.Content className="flex flex-col gap-2">
-                  <Alert.Title>Optimierung fehlgeschlagen</Alert.Title>
+                  <Alert.Title>{t.failed}</Alert.Title>
                   <Alert.Description className="max-h-36 overflow-y-auto text-xs whitespace-pre-wrap break-words">
-                    {msg.message}
+                    {t[messageKey(msg.message, "failed")]}
+                    {msg.detail !== undefined && <bdi dir="ltr"> ({msg.detail})</bdi>}
                   </Alert.Description>
                   <div>
                     <Button
@@ -410,7 +428,7 @@ export default function App() {
                       onPress={() => void submitPrompt(msg.retryInput, msg.retryPreviousPrompt)}
                     >
                       <RotateCcw size={14} aria-hidden="true" />
-                      Erneut versuchen
+                      {t.retry}
                     </Button>
                   </div>
                 </Alert.Content>
@@ -422,21 +440,21 @@ export default function App() {
         {isRunning ? (
           <div className="flex items-center gap-2.5 py-1 text-sm text-muted">
             <Spinner size="sm" />
-            <span>{provider} überarbeitet deinen Prompt…</span>
+            <span>{t.working.replace("{provider}", provider)}</span>
           </div>
         ) : null}
           </div>
         </main>
 
-        <footer className="scroll-gutter shrink-0 overflow-y-hidden px-4 pt-1 pb-4">
+        <footer className="scroll-gutter max-h-[75vh] shrink-0 overflow-y-auto px-4 pt-1 pb-4">
           <div className="page flex flex-col gap-2">
             {!isLoadingInit && !activeCliFound ? (
               <Alert status="warning">
                 <Alert.Indicator />
                 <Alert.Content className="flex flex-row flex-wrap items-center justify-between gap-2">
-                  <Alert.Description>{provider} CLI wurde nicht gefunden.</Alert.Description>
+                  <Alert.Description>{t.missing.replace("{provider}", provider)}</Alert.Description>
                   <Button size="sm" variant="tertiary" onPress={() => setView("settings")}>
-                    Pfad einstellen
+                    {t.setPath}
                   </Button>
                 </Alert.Content>
               </Alert>
@@ -446,10 +464,10 @@ export default function App() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <Tabs selectedKey={mode} onSelectionChange={(key) => void handleModeChange(String(key) as PromptMode)}>
                   <Tabs.ListContainer>
-                    <Tabs.List aria-label="Optimierungsmodus">
+                    <Tabs.List aria-label={t.mode}>
                       {MODES.map((m) => (
                         <Tabs.Tab key={m} id={m} isDisabled={isRunning} className="px-3">
-                          {m}
+                          {modeNames[m]}
                           <Tabs.Indicator />
                         </Tabs.Tab>
                       ))}
@@ -461,7 +479,7 @@ export default function App() {
                   onSelectionChange={(key) => void handleProviderChange(String(key) as CliProvider)}
                 >
                   <Tabs.ListContainer>
-                    <Tabs.List aria-label="CLI-Anbieter">
+                    <Tabs.List aria-label={t.provider}>
                       {(["Codex", "Antigravity"] as const).map((p) => {
                         const found = p === "Codex" ? cliStatus.codex.found : cliStatus.antigravity.found;
                         return (
@@ -470,7 +488,7 @@ export default function App() {
                             id={p}
                             isDisabled={isRunning}
                             className="gap-1.5 px-3"
-                            aria-label={`${p} (${found ? "bereit" : "nicht gefunden"})`}
+                            aria-label={`${p} (${found ? t.ready : t.notFound})`}
                           >
                             <span
                               className={`size-1.5 shrink-0 rounded-full ${found ? "bg-success" : "bg-warning"}`}
@@ -488,7 +506,7 @@ export default function App() {
 
               <TextField
                 name="prompt"
-                aria-label="Prompt-Entwurf"
+                aria-label={t.draft}
                 value={input}
                 onChange={setInput}
                 isDisabled={isRunning || isLoadingInit}
@@ -496,6 +514,7 @@ export default function App() {
               >
                 <TextArea
                   ref={inputRef}
+                  dir="auto"
                   variant="secondary"
                   fullWidth
                   rows={3}
@@ -504,23 +523,23 @@ export default function App() {
                   className="field-sizing-content max-h-[35vh] min-h-20 resize-none text-sm leading-relaxed"
                   placeholder={
                     refinementBase
-                      ? "Änderungswunsch eingeben, zum Beispiel: kürzer, auf Englisch…"
-                      : "Prompt-Entwurf eingeben…"
+                      ? t.changePlaceholder
+                      : t.draftPlaceholder
                   }
                 />
               </TextField>
 
-              <div className="flex min-h-9 items-center justify-between gap-2">
+              <div className="flex min-h-9 flex-wrap items-center justify-between gap-2">
                 {refinementBase ? (
                   <div className="flex items-center gap-1">
                     <Chip size="sm" variant="soft" color="accent">
-                      <Chip.Label>Verfeinerung aktiv</Chip.Label>
+                      <Chip.Label>{t.refining}</Chip.Label>
                     </Chip>
                     <Button
                       size="sm"
                       variant="ghost"
                       isIconOnly
-                      aria-label="Verfeinerung beenden und neuen Prompt starten"
+                      aria-label={t.endRefinement}
                       onPress={() => {
                         setRefinementBase(null);
                         inputRef.current?.focus();
@@ -534,14 +553,14 @@ export default function App() {
                     <Kbd>
                       <Kbd.Content>Shift+Enter</Kbd.Content>
                     </Kbd>
-                    <span>neue Zeile</span>
+                    <span>{t.newLine}</span>
                   </div>
                 )}
 
                 {isRunning ? (
                   <Button size="sm" variant="danger-soft" onPress={() => void bridge.cancel()}>
                     <Square size={13} aria-hidden="true" />
-                    Stoppen
+                    {t.stop}
                   </Button>
                 ) : (
                   <Button
@@ -551,7 +570,7 @@ export default function App() {
                     onPress={() => void submitPrompt()}
                   >
                     <Send size={14} aria-hidden="true" />
-                    Optimieren
+                    {t.optimize}
                   </Button>
                 )}
               </div>
@@ -560,5 +579,7 @@ export default function App() {
         </footer>
       </div>
     </div>
+    </I18nProvider>
+    </LanguageContext.Provider>
   );
 }

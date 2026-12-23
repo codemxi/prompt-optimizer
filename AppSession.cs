@@ -33,6 +33,19 @@ public sealed class AppSession
         lock (_sync) _runCts?.Cancel();
     }
 
+    // The file picker and boot errors must work before the embedded UI can render.
+    public string NativeText(string key)
+    {
+        var language = _settings.Language.Length == 0
+            ? System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName
+            : _settings.Language;
+        if (UiLabels.LanguageName(language) is null) language = "en";
+        using var stream = typeof(AppSession).Assembly.GetManifestResourceStream($"ui.{language}.json")
+            ?? throw new InvalidDataException("Missing language resources.");
+        using var json = JsonDocument.Parse(stream);
+        return json.RootElement.GetProperty(key).GetString()!;
+    }
+
     public Task<object> InvokeAsync(string type, JsonElement? payload, CancellationToken cancellationToken = default)
     {
         cancellationToken.ThrowIfCancellationRequested();
@@ -48,7 +61,7 @@ public sealed class AppSession
                 "resetPaths" => HandleResetPaths(),
                 "deleteHistory" => HandleDeleteHistory(payload),
                 "clearHistory" => HandleClearHistory(),
-                _ => throw new InvalidOperationException($"Unbekannte Aktion: {type}")
+                _ => throw new InvalidOperationException($"Unknown action: {type}")
             };
             return Task.FromResult(data);
         }
@@ -58,7 +71,7 @@ public sealed class AppSession
     {
         settings = _settings,
         history = _history,
-        historyError = _historyError,
+        historyError = _historyError == null ? null : "errHistoryLoad",
         cliStatus = BuildCliStatus()
     };
 
@@ -75,10 +88,11 @@ public sealed class AppSession
         var rawPrompt = req.Prompt?.Trim() ?? string.Empty;
         if (string.IsNullOrEmpty(rawPrompt))
         {
-            throw new ArgumentException("Bitte gib zuerst einen Prompt-Entwurf ein.");
+            throw new ArgumentException("Enter a prompt first.", nameof(req.Prompt));
         }
 
-        var fullPrompt = PromptBuilder.Build(rawPrompt, req.Mode, req.PreviousOptimizedPrompt);
+        var language = _settings.Language.Length > 0 ? _settings.Language : req.Language ?? "en";
+        var fullPrompt = PromptBuilder.Build(rawPrompt, req.Mode, req.PreviousOptimizedPrompt, language);
         var isRefinement = !string.IsNullOrWhiteSpace(req.PreviousOptimizedPrompt);
 
         var settings = _settings with { LastProvider = req.Provider, LastMode = req.Mode };
@@ -117,7 +131,7 @@ public sealed class AppSession
                 }
                 catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
                 {
-                    historyError = $"Das Ergebnis konnte nicht im Verlauf gespeichert werden: {ex.Message}";
+                    historyError = "errHistorySave";
                 }
 
                 return new { item, history = _history, historyError };
@@ -143,8 +157,10 @@ public sealed class AppSession
         var incoming = DeserializePayload<AppSettings>(payload);
         if (incoming.TimeoutSeconds < 15 || incoming.TimeoutSeconds > 600)
         {
-            throw new ArgumentException("Bitte ein Timeout zwischen 15 und 600 Sekunden angeben.");
+            throw new ArgumentException("Timeout must be between 15 and 600 seconds.", nameof(AppSettings.TimeoutSeconds));
         }
+        if (incoming.Language != "" && UiLabels.LanguageName(incoming.Language) == null)
+            throw new ArgumentException("Unsupported language.", nameof(AppSettings.Language));
 
         incoming.CodexPath = incoming.CodexPath?.Trim() ?? string.Empty;
         incoming.AntigravityPath = incoming.AntigravityPath?.Trim() ?? string.Empty;
@@ -182,12 +198,30 @@ public sealed class AppSession
     {
         if (payload is null || payload.Value.ValueKind is JsonValueKind.Null or JsonValueKind.Undefined)
         {
-            throw new ArgumentException("Fehlende Nutzdaten für die Anfrage.");
+            throw new ArgumentException("Missing request payload.");
         }
         return payload.Value.Deserialize<T>(JsonOptions)
-            ?? throw new ArgumentException("Ungültige Nutzdaten für die Anfrage.");
+            ?? throw new ArgumentException("Invalid request payload.");
     }
 
-    private sealed record OptimizePayload(string Prompt, CliProvider Provider, PromptMode Mode, string? PreviousOptimizedPrompt);
+    // Return stable translation keys. Provider stderr, paths and other private details stay off the bridge.
+    public static string ErrorCode(string action, Exception error) => (action, error) switch
+    {
+        (_, OperationCanceledException) => "errCancelled",
+        ("copyText", _) => "errClipboard",
+        ("deleteHistory" or "clearHistory", _) => "errHistorySave",
+        (_, ArgumentException { ParamName: nameof(AppSettings.TimeoutSeconds) }) => "errTimeoutSetting",
+        ("saveSettings" or "resetPaths", _) => "errSettings",
+        ("optimize", ArgumentException { ParamName: "Prompt" }) => "errEmpty",
+        ("optimize", ArgumentException { ParamName: "userInput" }) => "errLength",
+        ("optimize", FileNotFoundException) => "errMissingCli",
+        ("optimize", TimeoutException) => "errTimeout",
+        ("optimize", ProviderResponseException ex) => ex.Code,
+        ("optimize", JsonException or ArgumentException) => "errInvalid",
+        ("optimize", _) => "errCliFailed",
+        _ => "errInvalid"
+    };
+
+    private sealed record OptimizePayload(string Prompt, CliProvider Provider, PromptMode Mode, string? PreviousOptimizedPrompt, string? Language = null);
     private sealed record DeleteHistoryPayload(string Id);
 }

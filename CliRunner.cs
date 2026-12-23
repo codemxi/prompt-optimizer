@@ -4,6 +4,11 @@ using System.Text;
 
 namespace PromptOptimizer;
 
+internal sealed class CliExitException(int exitCode, string message) : InvalidOperationException(message)
+{
+    public int ExitCode { get; } = exitCode;
+}
+
 public sealed record CliStatus(bool Found, string ResolvedPath, bool IsOverride);
 
 public static class CliRunner
@@ -148,8 +153,8 @@ public static class CliRunner
         {
             var label = provider.ToDisplay();
             var hint = status.IsOverride
-                ? $"Der eingestellte Pfad existiert nicht: {status.ResolvedPath}"
-                : $"{label} CLI wurde nicht gefunden. Prüfe die Installation oder lege den Pfad in den Einstellungen fest.";
+                ? $"The configured path does not exist: {status.ResolvedPath}"
+                : $"{label} CLI was not found. Check the installation or set the path in Settings.";
             throw new FileNotFoundException(hint);
         }
 
@@ -172,7 +177,7 @@ public static class CliRunner
 
                 if (exitCode != 0)
                 {
-                    throw new InvalidOperationException(BuildFailureMessage("Codex CLI", exitCode, stderr));
+                    throw new CliExitException(exitCode, BuildFailureMessage("Codex CLI", exitCode, stderr));
                 }
 
                 var raw = File.Exists(outputPath)
@@ -190,7 +195,7 @@ public static class CliRunner
 
                 if (exitCode != 0)
                 {
-                    throw new InvalidOperationException(BuildFailureMessage("Antigravity CLI", exitCode, stderr));
+                    throw new CliExitException(exitCode, BuildFailureMessage("Antigravity CLI", exitCode, stderr));
                 }
 
                 cancellationToken.ThrowIfCancellationRequested();
@@ -237,7 +242,7 @@ public static class CliRunner
         cancellationToken.ThrowIfCancellationRequested();
         if (!process.Start())
         {
-            throw new InvalidOperationException($"Prozess konnte nicht gestartet werden: {fileName}");
+            throw new InvalidOperationException($"Could not start process: {fileName}");
         }
 
         // Window shutdown may end the UI loop before an async continuation can run.
@@ -271,7 +276,7 @@ public static class CliRunner
             {
                 throw;
             }
-            throw new TimeoutException($"Zeitüberschreitung nach {timeoutSeconds} Sekunden.");
+            throw new TimeoutException($"Timed out after {timeoutSeconds} seconds.");
         }
 
         var stdout = await stdoutTask;
@@ -288,8 +293,8 @@ public static class CliRunner
             detail = detail[^1000..];
         }
         return string.IsNullOrEmpty(detail)
-            ? $"{cliName} wurde mit Exit-Code {exitCode} beendet."
-            : $"{cliName} (Exit-Code {exitCode}):\n{detail}";
+            ? $"{cliName} exited with code {exitCode}."
+            : $"{cliName} (exit code {exitCode}):\n{detail}";
     }
 
     private static void TryKillTree(Process process)

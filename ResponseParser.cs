@@ -5,6 +5,12 @@ using System.Text.RegularExpressions;
 
 namespace PromptOptimizer;
 
+internal sealed class ProviderResponseException(string code, string message, Exception? inner = null)
+    : InvalidOperationException(message, inner)
+{
+    public string Code { get; } = code;
+}
+
 public static partial class ResponseParser
 {
     public const string OutputSchemaJson = """
@@ -83,13 +89,13 @@ public static partial class ResponseParser
 
         if (!searched)
         {
-            throw new InvalidOperationException("Die CLI hat keine abgeschlossene Websuche nachgewiesen. Prüfe den Webzugriff oder wechsle den Anbieter.");
+            throw new ProviderResponseException("errSearch", "The CLI did not complete a web search.");
         }
         var sources = SourceUrlRegex().Matches(run.Result.Notes)
             .Select(m => Page(m.Value.TrimEnd('.', ',', ')', ']', ';'))).ToList();
         if (sources.Count == 0 || sources.Any(url => url is null || (provider == CliProvider.Codex && !pages.Contains(url))))
         {
-            throw new InvalidOperationException("Der Quellenbeleg der Webrecherche fehlt oder passt nicht zu den Suchtreffern. Versuche es erneut.");
+            throw new ProviderResponseException("errSource", "The source is missing or does not match the web search.");
         }
         return run;
     }
@@ -110,7 +116,7 @@ public static partial class ResponseParser
     {
         if (string.IsNullOrWhiteSpace(rawStdout))
         {
-            throw new InvalidOperationException("Antigravity CLI hat keine Antwort zurückgegeben.");
+            throw new ProviderResponseException("errResponse", "Antigravity CLI returned no response.");
         }
 
         var trimmed = rawStdout.Trim();
@@ -155,7 +161,7 @@ public static partial class ResponseParser
     {
         if (string.IsNullOrWhiteSpace(rawText))
         {
-            throw new InvalidOperationException("Die CLI hat eine leere Optimierung zurückgegeben.");
+            throw new ProviderResponseException("errResponse", "The CLI returned an empty prompt.");
         }
 
         var text = rawText.Trim();
@@ -203,8 +209,8 @@ public static partial class ResponseParser
             Notes: "Hinweis: Die Antwort kam nicht im erwarteten JSON-Format und wurde direkt übernommen.");
     }
 
-    private static InvalidOperationException InvalidResult(Exception? inner = null) =>
-        new("Die CLI hat keine gültige Optimierung zurückgegeben.", inner);
+    private static ProviderResponseException InvalidResult(Exception? inner = null) =>
+        new("errResponse", "The CLI returned an invalid response.", inner);
 
     private static bool IsArray(string candidate)
     {

@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="../frontend/src/locales/*.json" LogicalName="ui.%(Filename).json" WithCulture="false" />
     <EmbeddedResource Include="PromptCases.json" />
     <EmbeddedResource Include="FreshCases.json" />
     <EmbeddedResource Include="BenchmarkCases.json" />

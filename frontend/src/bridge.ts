@@ -5,6 +5,7 @@ interface BridgeResponse<T = unknown> {
   ok: boolean;
   data?: T;
   error?: string;
+  detail?: number;
 }
 
 interface WebViewHost {
@@ -75,7 +76,9 @@ function ensureListener() {
     if (response.ok) {
       entry.resolve(response.data);
     } else {
-      entry.reject(new Error(response.error || "Unbekannter Fehler."));
+      entry.reject(new Error(response.error || "unknownError", {
+        cause: response.error === "errCliFailed" && Number.isSafeInteger(response.detail) ? response.detail : undefined
+      }));
     }
   }
 
@@ -87,7 +90,7 @@ function ensureListener() {
 function invoke<T>(type: string, payload?: unknown): Promise<T> {
   if (!webview && !photino) {
     return Promise.reject(
-      new Error("Desktop-Brücke nicht verfügbar. Bitte die Anwendung über PromptOptimizer.exe starten.")
+      new Error("bridgeError")
     );
   }
 
@@ -104,7 +107,7 @@ function invoke<T>(type: string, payload?: unknown): Promise<T> {
       else webview?.postMessage({ id, type, payload });
     } catch {
       pending.delete(id);
-      reject(new Error("Verbindungsfehler"));
+      reject(new Error("connection"));
     }
   });
 }
@@ -115,6 +118,7 @@ export const bridge = {
   init: () => invoke<InitPayload>("init"),
   optimize: (payload: {
     prompt: string;
+    language: string;
     provider: CliProvider;
     mode: PromptMode;
     previousOptimizedPrompt: string | null;

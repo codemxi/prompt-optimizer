@@ -73,3 +73,19 @@ body,
   scrollbar-width: thin;
   scrollbar-color: var(--scrollbar-color);
 }
+
+/* Keep the title bar and translated action labels usable at narrow widths. */
+@media (max-width: 380px) {
+  .window-button { width: 32px; }
+  header [role="tab"] { padding-inline: 8px; }
+}
+
+@media (max-width: 440px) {
+  footer [role="tab"] { padding-inline: 8px; }
+}
+
+[lang="ur"] [role="tab"],
+[lang="bn"] [role="tab"],
+[lang="hi"] [role="tab"] {
+  line-height: 1.6;
+}

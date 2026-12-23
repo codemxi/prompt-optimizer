@@ -2,8 +2,8 @@
 setlocal
 set "app=%~dp0bin\PromptOptimizer"
 if not exist "%app%\PromptOptimizer.exe" (
-    echo PromptOptimizer.exe fehlt. Bitte zuerst die Windows-Fassung erstellen.
-    echo Siehe doku\build-und-tests.md
+    echo PromptOptimizer.exe is missing. Build the Windows app first.
+    echo See docs\development.md
     pause
     exit /b 1
 )

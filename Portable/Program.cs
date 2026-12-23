@@ -30,7 +30,7 @@ internal sealed class Program
         }
         catch (Exception)
         {
-            Console.Error.WriteLine("Anwendung konnte nicht initialisiert werden.");
+            Console.Error.WriteLine("The desktop app could not start.");
             return 1;
         }
     }
@@ -119,6 +119,7 @@ internal sealed class Program
 
         object? data = null;
         string? error = null;
+        int? detail = null;
         try
         {
             data = request.Type switch
@@ -128,17 +129,14 @@ internal sealed class Program
                 _ => await _session.InvokeAsync(request.Type, request.Payload)
             };
         }
-        catch (OperationCanceledException)
-        {
-            error = "Anfrage abgebrochen.";
-        }
         catch (Exception ex)
         {
-            error = ex.Message;
+            error = AppSession.ErrorCode(request.Type, ex);
+            detail = (ex as CliExitException)?.ExitCode;
         }
 
         if (_closed) return;
-        var response = JsonSerializer.Serialize(new { request.Id, ok = error == null, data, error }, AppSession.JsonOptions);
+        var response = JsonSerializer.Serialize(new { request.Id, ok = error == null, data, error, detail }, AppSession.JsonOptions);
         _window.Invoke(() =>
         {
             if (!_closed) _window.SendWebMessage(response);
@@ -148,7 +146,7 @@ internal sealed class Program
     private object BrowseBinary(JsonElement? payload)
     {
         var provider = AppSession.DeserializePayload<BrowsePayload>(payload).Provider;
-        var title = provider == CliProvider.Codex ? "Codex CLI auswählen" : "Antigravity CLI auswählen";
+        var title = _session.NativeText("chooseCli").Replace("{provider}", provider.ToDisplay());
         return new { path = _window.ShowOpenFile(title).FirstOrDefault() };
     }
 

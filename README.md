@@ -1,72 +1,87 @@
-# Prompt Optimizer
+<h1 align="center">Prompt Optimizer</h1>
+<p align="center">
+  <strong>A desktop prompt editor for writing, coding and image generation.</strong><br>
+  Windows, macOS and Linux · 11 interface languages · Codex CLI and Antigravity CLI
+</p>
+<p align="center">
+  <a href="https://github.com/codemxi/prompt-optimizer/releases/latest"><strong>Download the app</strong></a>
+  &nbsp; · &nbsp; <a href="#quick-start">Quick start</a>
+  &nbsp; · &nbsp; <a href="docs/prompt-design.md">Prompt guide</a>
+  &nbsp; · &nbsp; <a href="SECURITY.md">Privacy &amp; security</a>
+</p>
+<p align="center">
+  <a href="https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml"><img alt="Desktop builds and tests" src="https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml/badge.svg"></a>
+</p>
 
-[![Desktop builds and tests](https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml/badge.svg)](https://github.com/codemxi/prompt-optimizer/actions/workflows/desktop.yml)
-[Downloads](https://github.com/codemxi/prompt-optimizer/releases/latest) · [Deutsch](doku/start.md) · [Prompt examples](doku/prompt-design.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  <img src="docs/desktop.png" alt="The English desktop editor with General, Coding and Image examples, a prompt field and provider controls" width="740">
+</p>
 
-A desktop prompt editor for **Windows, macOS and Linux**. Turn a rough request into a reusable prompt for writing, coding or image generation. Choose **OpenAI Codex CLI** or **Google Antigravity CLI**, review what changed and copy the finished prompt.
+Start with a rough idea. Prompt Optimizer uses the CLI you choose to research the subject and refine your draft. Review the changes, ask for a revision and copy the finished prompt in one click. Source links and editing notes stay separate.
 
-The interface is in German. Your prompt can be in another language. The editor keeps the input language unless you ask for a different one.
+## Pick a mode
 
-![Prompt Optimizer desktop interface showing the three modes and the Codex and Antigravity provider selectors](doku/desktop.png)
-
-## Choose a mode
-
-| Mode | A useful starting point | What the editor checks |
+| General | Coding | Image |
 | --- | --- | --- |
-| **Allgemein** · General | Draft an email about a delayed order | Audience, tone, facts, missing context and the requested output |
-| **Coding** | Merge CSV files and remove duplicates | Data rules, edge cases, expected behavior and tests |
-| **Bild** · Image | Set a café scene on a rainy evening | Composition, lighting, text, placement and details to preserve |
+| Write to a customer about a delayed order. | Merge CSV files and remove duplicates. | Set a café scene on a rainy evening. |
+| Keep the audience, tone and agreed facts intact. | Specify the data rules, edge cases and expected behavior. | Connect lighting, perspective and details to the right subjects. |
 
-The editor improves the instructions. Running code, generating images and completing the task are separate steps. Each optimization uses the provider’s web search. Source links and improvement notes stay separate from the prompt.
+The editor produces instructions you can reuse. Run the code, create the image or complete the underlying task in your chosen tool. The [prompt guide](docs/prompt-design.md) shows how a single constraint can change the outcome.
 
-## Get started
+## Download
 
-1. Install and sign in to [Codex CLI](https://developers.openai.com/codex/cli/) or [Antigravity CLI](https://antigravity.google/docs/cli/). The selected CLI must support web search. No API key belongs in this project.
-2. Choose a [release](https://github.com/codemxi/prompt-optimizer/releases/latest) for your system or [build from source](#build-from-source).
-3. Open **Einstellungen** if your provider is missing. Select the trusted CLI executable, save and return to **Optimieren**.
-4. Type a draft and press **Enter**. Use **Shift+Enter** for a new line. Select **Optimierten Prompt kopieren** to copy just the prompt, including its line breaks.
+Choose the package for your processor from the [latest release](https://github.com/codemxi/prompt-optimizer/releases/latest). Each download includes .NET. Verify your file against the release’s `SHA256SUMS`.
 
-To refine a result, describe the change in the same conversation. Start a new conversation for an unrelated task. **Verlauf** stores up to 100 results and lets you copy an earlier prompt directly.
-
-| System | Package | How to start |
+| System | Architecture | Launch |
 | --- | --- | --- |
-| Windows x64 | `win-x64.zip` | Extract the whole directory and run `PromptOptimizer.exe`. Requires WebView2 Runtime. |
-| macOS 14+ | `osx-arm64.dmg` or `osx-x64.dmg` | Choose Apple silicon or Intel. Open the disk image and drag the app to Applications. |
-| Linux desktop | `linux-x64.tar.gz` or `linux-arm64.tar.gz` | Install the desktop libraries below. Extract into a new directory and run `./PromptOptimizer` there. |
+| **Windows** | [x64](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-win-x64.zip) | Extract the whole folder and open `PromptOptimizer.exe`. Requires WebView2 Runtime. |
+| **macOS 14+** | [Apple silicon](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-arm64.dmg) · [Intel](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-osx-x64.dmg) | Open the disk image and drag the app to Applications. |
+| **Linux** | [x64](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-linux-x64.tar.gz) · [ARM64](https://github.com/codemxi/prompt-optimizer/releases/latest/download/PromptOptimizer-linux-arm64.tar.gz) | Extract to a new folder. Run `./PromptOptimizer` in a graphical session. |
 
-Packages include .NET. Windows builds are unsigned. The macOS app is ad hoc signed, without Apple notarization. Operating system policies may restrict downloaded apps. Build from a trusted checkout if your policy requires it.
+Windows builds are unsigned. macOS builds are ad hoc signed and lack Apple notarization. Your system may restrict downloaded applications. You can also [build from a trusted checkout](docs/development.md).
 
-On Ubuntu 24.04 with a graphical session, install the WebKitGTK, GTK and notification libraries.
+<details>
+<summary>Desktop libraries for Ubuntu 24.04</summary>
 
 ```sh
 sudo apt install libwebkit2gtk-4.1-0 libgtk-3-0t64 libnotify4
 ```
 
+</details>
+
+## Quick start
+
+1. Install and sign in to [OpenAI Codex CLI](https://developers.openai.com/codex/cli/) or [Google Antigravity CLI](https://antigravity.google/docs/cli/). The selected tool must support web search.
+2. Open **Settings** to choose your language. If the editor cannot find your CLI, select the trusted executable and save.
+3. Pick a mode and provider. Enter a draft or select an example. Press **Enter** to submit or **Shift+Enter** for a new line.
+4. Describe any changes in the same conversation. Choose **Copy optimized prompt** to copy just the prompt with its line breaks.
+
+**History** keeps up to 100 results locally. Copy a previous result, reuse it as input or rerun it with its original context. Start a new conversation for an unrelated task.
+
+## Languages
+
+The app follows the system language on first launch, with English as the fallback. Change it in **Settings → Language**. Existing profiles keep their original German interface until you change it.
+
+English · Simplified Chinese · Hindi · Spanish · Modern Standard Arabic · French · Bengali · Portuguese · Indonesian · Urdu · German
+
+Arabic and Urdu use a right-to-left layout. The selected language controls the interface and editing notes. Drafts keep their language unless you request a translation. Quoted text, code and previous history entries remain in their original form.
+
 ## Privacy and web search
 
-The app starts a local executable. The selected provider receives your draft and any previous prompt used for a refinement. Search terms may reach external search services. Avoid private information and credentials. History is stored locally as unencrypted JSON. Read [Security and privacy](SECURITY.md) before using sensitive material.
+The app opens its own desktop window and runs a local CLI. Every optimization requires a web search. The provider receives your draft and any previous prompt used for a revision. Search terms may reach external search services. Avoid private information and credentials. History is unencrypted on your device.
 
-A result requires evidence of a search and an HTTPS reference. If that check fails, the editor reports an error. Relevance and factual accuracy still need your review.
+The editor checks for evidence of a search and an HTTPS reference. Review the source yourself for accuracy and relevance. See [security and privacy](SECURITY.md) and [how the CLI connection works](docs/cli.md).
 
-## Build from source
+## Development
 
-Use the .NET 11 SDK and Node.js 24. Run these commands in the repository root.
+Use the .NET 11 SDK, Node.js 24 and PowerShell 7.3 or later. Run the offline checks from the repository root.
 
-```sh
-npm --prefix frontend ci --ignore-scripts
-npm --prefix frontend run typecheck
-npm --prefix frontend run build
-dotnet run --project PromptOptimizer.Tests -c Release
+```powershell
+pwsh -NoProfile -File ./scripts/check.ps1
 ```
 
-On Windows use `dotnet run --project PromptOptimizer.csproj`. On macOS or Linux use `dotnet run --project Portable/Portable.csproj`. Both desktop hosts share the React interface and the .NET session, prompt builder, response validation and storage. No separate browser or local web server is required.
+The Windows host uses WPF and WebView2. Linux and macOS use Photino and the system WebKit engine. Both share the React interface and the .NET session, prompt builder, response validation and storage. The app requires no separate browser or local web server.
 
-## Test the prompts
+The benchmark includes 200 synthetic prompt tasks across all three modes. A live evaluation sends data to the selected provider and consumes quota. See [building and testing](docs/development.md) before running it.
 
-The offline tests check the editor with synthetic fixtures. For manual evaluation, `--benchmark` selects from 200 additional cases across the three modes. The example runs **one** live optimization. Removing the ID runs all 200 and consumes provider quota.
-
-```sh
-dotnet run --project PromptOptimizer.Tests -- --benchmark Codex A101
-```
-
-See the [build and test guide](doku/build-und-tests.md), [prompt design notes](doku/promptqualitaet.md) and [CLI integration](doku/cli-anbindung.md) for details in German.
+[Contributing](CONTRIBUTING.md) · [Report a security issue privately](https://github.com/codemxi/prompt-optimizer/security/advisories/new) · [Releases](https://github.com/codemxi/prompt-optimizer/releases)

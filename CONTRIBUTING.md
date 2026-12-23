@@ -10,7 +10,7 @@ Use .NET 11 SDK, Node.js 24 and PowerShell 7.3 or later. Run the following in a 
 pwsh -NoProfile -File ./scripts/check.ps1
 ```
 
-Open the app and check the affected path, including cancellation, missing input, errors and retry. For copy changes use a multiline prompt and compare the clipboard with the optimized text. Check the history action separately. Keep the navigation and keyboard controls usable at narrow widths.
+Open the app and check the affected path, including cancellation, missing input, errors and retry. For copy changes use a multiline prompt and compare the clipboard with the optimized text. Check the history action separately. Keep the navigation and keyboard controls usable at narrow widths. Test right-to-left layouts with Arabic or Urdu. Keep public documentation in English. Translations are in `frontend/src/locales`. Preserve the language of multilingual examples and the internal mode IDs used by saved settings.
 
 ## Prompt changes
 

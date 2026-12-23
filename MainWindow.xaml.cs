@@ -77,7 +77,7 @@ public partial class MainWindow : Window
             var webRoot = Path.Combine(AppContext.BaseDirectory, "wwwroot");
             if (!Directory.Exists(webRoot) || !File.Exists(Path.Combine(webRoot, "index.html")))
             {
-                ShowInitError($"Frontend-Dateien fehlen unter:\n{webRoot}\n\nBitte zuerst das Frontend bauen (npm run build im Ordner frontend).");
+                ShowInitError($"{_session.NativeText("initError")}\n{webRoot}\n\nnpm --prefix frontend run build");
                 return;
             }
 
@@ -90,7 +90,7 @@ public partial class MainWindow : Window
         }
         catch (Exception ex)
         {
-            ShowInitError($"WebView2 konnte nicht gestartet werden:\n{ex.Message}");
+            ShowInitError($"{_session.NativeText("initError")}\nWebView2\n{ex.Message}");
         }
     }
 
@@ -119,7 +119,7 @@ public partial class MainWindow : Window
                 Dispatcher.BeginInvoke(Close);
                 break;
             default:
-                throw new ArgumentException($"Unbekannte Fensteraktion: {action}");
+                throw new ArgumentException($"Unknown window action: {action}");
         }
         return new { done = true };
     }
@@ -164,27 +164,22 @@ public partial class MainWindow : Window
 
             PostResponse(new BridgeResponse(request.Id, true, data, null));
         }
-        catch (OperationCanceledException)
-        {
-            PostResponse(new BridgeResponse(request.Id, false, null, "Anfrage abgebrochen."));
-        }
         catch (Exception ex)
         {
-            PostResponse(new BridgeResponse(request.Id, false, null, ex.Message));
+            PostResponse(new BridgeResponse(request.Id, false, null, AppSession.ErrorCode(request.Type, ex),
+                (ex as CliExitException)?.ExitCode));
         }
     }
 
     private object HandleBrowseBinary(JsonElement? payload)
     {
         var req = AppSession.DeserializePayload<BrowsePayload>(payload);
-        var title = req.Provider == CliProvider.Codex
-            ? "Codex CLI auswählen"
-            : "Antigravity CLI auswählen";
+        var title = _session.NativeText("chooseCli").Replace("{provider}", req.Provider.ToDisplay());
 
         var dialog = new OpenFileDialog
         {
             Title = title,
-            Filter = "Programme (*.exe;*.cmd)|*.exe;*.cmd|Alle Dateien (*.*)|*.*"
+            Filter = "*.exe, *.cmd|*.exe;*.cmd|*.*|*.*"
         };
 
         var selected = dialog.ShowDialog(this) == true ? dialog.FileName : null;
@@ -196,7 +191,7 @@ public partial class MainWindow : Window
         var req = AppSession.DeserializePayload<CopyPayload>(payload);
         if (string.IsNullOrEmpty(req.Text))
         {
-            throw new ArgumentException("Kein Text zum Kopieren vorhanden.");
+            throw new ArgumentException("No text to copy.");
         }
 
         try
@@ -206,7 +201,7 @@ public partial class MainWindow : Window
         }
         catch (COMException)
         {
-            throw new InvalidOperationException("Zwischenablage ist aktuell belegt. Bitte erneut versuchen.");
+            throw new InvalidOperationException("The clipboard is busy. Try again.");
         }
     }
 
@@ -218,7 +213,7 @@ public partial class MainWindow : Window
     }
 
     private sealed record BridgeRequest(string Id, string Type, JsonElement? Payload);
-    private sealed record BridgeResponse(string Id, bool Ok, object? Data, string? Error);
+    private sealed record BridgeResponse(string Id, bool Ok, object? Data, string? Error, int? Detail = null);
     private sealed record BrowsePayload(CliProvider Provider);
     private sealed record CopyPayload(string Text);
     private sealed record WindowPayload(string Action);

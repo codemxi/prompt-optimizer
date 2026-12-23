@@ -28,8 +28,11 @@ internal static class PromptExamples
         }) ?? throw new InvalidDataException("Missing examples");
     }
 
-    public static PromptCase[] Select(string filter, PromptCase[]? suite = null) =>
-        (suite ?? Cases).Where(c => c.Id == filter || c.Mode.ToDisplay() == filter).ToArray();
+    public static PromptCase[] Select(string filter, PromptCase[]? suite = null)
+    {
+        var key = filter switch { "General" => "Allgemein", "Image" => "Bild", _ => filter };
+        return (suite ?? Cases).Where(c => c.Id == key || c.Mode.ToDisplay() == key).ToArray();
+    }
 
     public static async Task<bool> RunAsync(CliProvider provider, PromptCase[] cases)
     {

@@ -1,13 +1,9 @@
 import { useEffect, useState } from "react";
 import { Alert, Button, Card, Chip } from "@heroui/react";
 import { ArrowUpRight, Check, Copy, RotateCcw } from "lucide-react";
+import { useLanguage } from "../i18n";
 import { bridge } from "../bridge";
 import type { HistoryItem } from "../types";
-
-const durationFormatter = new Intl.NumberFormat("de-DE", {
-  minimumFractionDigits: 1,
-  maximumFractionDigits: 1
-});
 
 interface ResultCardProps {
   item: HistoryItem;
@@ -17,6 +13,7 @@ interface ResultCardProps {
 }
 
 function ResultNotes({ text }: { text: string }) {
+  const { language } = useLanguage();
   // Keep the questions visible even when the provider returns long redirect URLs.
   const start = text.search(/https:\/\//i);
   if (start < 0) return text;
@@ -28,9 +25,9 @@ function ResultNotes({ text }: { text: string }) {
   return (
     <>
       {text.slice(0, start).trimEnd()}
-      <details className="mt-1">
+      <details dir="ltr" className="mt-1">
         <summary className="cursor-pointer rounded-sm text-foreground/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current">
-          {hosts.join(" · ")} ({urls.length})
+          {hosts.join(" · ")} ({urls.length.toLocaleString(language)})
         </summary>
         {urls.map((url, index) => (
           <div className="mt-1 select-all" key={index}>{url}</div>
@@ -41,8 +38,9 @@ function ResultNotes({ text }: { text: string }) {
 }
 
 export function CopyPromptButton({ item, inHistory = false }: { item: HistoryItem; inHistory?: boolean }) {
+  const { t } = useLanguage();
   const [copyState, setCopyState] = useState<"idle" | "pending" | "copied">("idle");
-  const [copyError, setCopyError] = useState("");
+  const [copyError, setCopyError] = useState(false);
 
   useEffect(() => {
     if (copyState !== "copied") return;
@@ -51,15 +49,15 @@ export function CopyPromptButton({ item, inHistory = false }: { item: HistoryIte
   }, [copyState]);
 
   async function handleCopy() {
-    setCopyError("");
+    setCopyError(false);
     setCopyState("pending");
     try {
       const { copied } = await bridge.copyText(item.optimizedPrompt);
-      if (!copied) throw new Error("Kopieren fehlgeschlagen.");
+      if (!copied) throw new Error("errClipboard");
       setCopyState("copied");
-    } catch (err) {
+    } catch {
       setCopyState("idle");
-      setCopyError(err instanceof Error ? err.message : "Kopieren fehlgeschlagen.");
+      setCopyError(true);
     }
   }
 
@@ -73,7 +71,7 @@ export function CopyPromptButton({ item, inHistory = false }: { item: HistoryIte
         onPress={handleCopy}
         isPending={copyState === "pending"}
         isDisabled={!item.optimizedPrompt.trim()}
-        aria-label="Optimierten Prompt kopieren"
+        aria-label={copyState === "copied" ? t.copied : t.copy}
         aria-describedby={inHistory ? `history-prompt-${item.id}` : undefined}
       >
         {copyState === "copied" ? (
@@ -81,30 +79,34 @@ export function CopyPromptButton({ item, inHistory = false }: { item: HistoryIte
         ) : (
           <Copy size={14} aria-hidden="true" />
         )}
-        {copyState === "copied" ? "Kopiert" : "Optimierten Prompt kopieren"}
+        {copyState === "copied" ? t.copied : t.copy}
       </Button>
-      <span role="status" className="sr-only">{copyState === "copied" ? "Kopiert" : ""}</span>
+      <span role="status" className="sr-only">{copyState === "copied" ? t.copied : ""}</span>
       {copyError ? (
-        <p role="alert" className="m-0 text-sm text-danger [overflow-wrap:anywhere]">{copyError}</p>
+        <p role="alert" className="m-0 text-sm text-danger [overflow-wrap:anywhere]">{t.errClipboard}</p>
       ) : null}
     </div>
   );
 }
 
 export function ResultCard({ item, isBusy, onAdopt, onRerun }: ResultCardProps) {
+  const { language, t, modeNames } = useLanguage();
+  const durationFormatter = new Intl.NumberFormat(language, {
+    style: "unit", unit: "second", minimumFractionDigits: 1, maximumFractionDigits: 1
+  });
   return (
     <Card className="[&_button]:scroll-mt-28 [&_summary]:scroll-mt-28">
       <Card.Header className="top-0 z-10 -my-2 flex-row flex-wrap items-center justify-between gap-2 bg-surface py-2 [@media(min-height:30rem)]:sticky">
         <div className="flex min-w-0 flex-wrap items-center gap-1.5">
           <Chip size="sm" variant="soft" color="accent">
-            <Chip.Label>{item.mode}</Chip.Label>
+            <Chip.Label>{modeNames[item.mode]}</Chip.Label>
           </Chip>
           <Chip size="sm" variant="soft" color="default">
             <Chip.Label>{item.provider}</Chip.Label>
           </Chip>
           {item.durationSeconds > 0 ? (
             <span className="text-xs text-muted tabular-nums">
-              {durationFormatter.format(item.durationSeconds)}&nbsp;s
+              {durationFormatter.format(item.durationSeconds)}
             </span>
           ) : null}
         </div>
@@ -112,16 +114,16 @@ export function ResultCard({ item, isBusy, onAdopt, onRerun }: ResultCardProps) 
       </Card.Header>
 
       <Card.Content className="gap-4">
-        <p className="result-text m-0 text-sm leading-relaxed break-words whitespace-pre-wrap select-text">
+        <p dir="auto" className="result-text m-0 text-sm leading-relaxed break-words whitespace-pre-wrap select-text">
           {item.optimizedPrompt}
         </p>
 
         {item.improvements.length > 0 ? (
           <div className="flex flex-col gap-1.5">
-            <h3 className="m-0 text-xs font-medium text-muted">Verbesserungen</h3>
-            <ul className="m-0 flex list-disc flex-col gap-1 pl-4 text-[13px] leading-relaxed text-foreground/85 marker:text-muted">
+            <h3 className="m-0 text-xs font-medium text-muted">{t.improvements}</h3>
+            <ul className="m-0 flex list-disc flex-col gap-1 ps-4 text-[13px] leading-relaxed text-foreground/85 marker:text-muted">
               {item.improvements.map((point, index) => (
-                <li key={index} className="break-words">
+                <li key={index} className="break-words" dir="auto">
                   {point}
                 </li>
               ))}
@@ -133,7 +135,7 @@ export function ResultCard({ item, isBusy, onAdopt, onRerun }: ResultCardProps) 
           <Alert status="default">
             <Alert.Indicator />
             <Alert.Content className="min-w-0">
-              <div className="text-xs leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere] select-text">
+              <div dir="auto" className="text-xs leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere] select-text">
                 <ResultNotes text={item.notes} />
               </div>
             </Alert.Content>
@@ -148,7 +150,7 @@ export function ResultCard({ item, isBusy, onAdopt, onRerun }: ResultCardProps) 
           onPress={() => onAdopt(item.optimizedPrompt)}
         >
           <ArrowUpRight size={14} aria-hidden="true" />
-          In Eingabe übernehmen
+          {t.adopt}
         </Button>
         <Button
           size="sm"
@@ -157,7 +159,7 @@ export function ResultCard({ item, isBusy, onAdopt, onRerun }: ResultCardProps) 
           onPress={() => onRerun(item)}
         >
           <RotateCcw size={14} aria-hidden="true" />
-          Nochmal
+          {t.rerun}
         </Button>
       </Card.Footer>
     </Card>

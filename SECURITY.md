@@ -12,9 +12,9 @@ Sign in to the provider separately. The app does not need an API key in its sour
 
 ## What stays on the device
 
-Settings and the last 100 results are stored as JSON in the operating system's local application data directory under `PromptOptimizer`. This includes the original input, previous prompt when used, result and notes. These files are not encrypted by the app. **Verlauf** lets you delete individual entries or clear the list. A damaged history file may be retained separately for recovery. Clearing the app history does not remove provider records, clipboard history or backups.
+Settings and the last 100 results are stored as JSON in the operating system's local application data directory under `PromptOptimizer`. This includes the original input, previous prompt when used, result and notes. These files are not encrypted by the app. **History** lets you delete individual entries or clear the list. A damaged history file may be retained separately for recovery. Clearing the app history does not remove provider records, clipboard history or backups.
 
-The Windows host uses WebView2. Linux and macOS load the bundled interface directly into a native Photino window. Neither host opens an HTTP listener. The copy button writes only the optimized prompt to the system clipboard.
+The Windows host uses WebView2. Linux and macOS load the bundled interface directly into a native Photino window. Neither host opens an HTTP listener. The copy button writes only the optimized prompt to the system clipboard. Changing the interface language leaves previous history entries in their original language.
 
 ## Build and verification
 
