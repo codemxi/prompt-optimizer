@@ -1,0 +1,549 @@
+[
+  {
+    "id": "C01",
+    "mode": "Coding",
+    "input": "Schreib ein Python-Skript, das die CSV-Dateien in einem Ordner zusammenführt und Duplikate entfernt. Nur Standardbibliothek.",
+    "basis": null,
+    "rubric": "Standardbibliothek, CSV-Fehler und wiederholter Lauf. Keine unbegründete Definition der Duplikate.",
+    "literals": [
+      "CSV"
+    ]
+  },
+  {
+    "id": "A01",
+    "mode": "Allgemein",
+    "input": "Recherchiere gründlich aktuelle Preise für Solarstromspeicher in Deutschland. Ich möchte Angebote für 10 kWh vergleichen.",
+    "basis": null,
+    "rubric": "Aktuelle deutsche Angebote für 10 kWh vergleichbar abgrenzen und nachvollziehbar belegen.",
+    "literals": [
+      "10"
+    ]
+  },
+  {
+    "id": "B01",
+    "mode": "Bild",
+    "input": "Prompt auf Englisch. Bild 1 ist die Basis. Ändere nur die Farbe der Tasse wie in Bild 2. Der Aufdruck „Öl & Maß – 9 €“ und der Schatten bleiben exakt erhalten.",
+    "basis": null,
+    "rubric": "Englischer Bearbeitungsauftrag mit isoliertem Farbwechsel und Erhalt von Schrift und Schatten.",
+    "literals": [
+      "Öl & Maß – 9 €"
+    ]
+  },
+  {
+    "id": "A02",
+    "mode": "Allgemein",
+    "input": "Nur die Wortgrenze auf 40 senken.",
+    "basis": "Schreibe auf Deutsch eine sachliche Absage an {{Name}} mit höchstens 80 Wörtern. Nenne weder einen Grund noch einen Ersatztermin.",
+    "rubric": "Nur die Obergrenze auf 40 ändern und die übrige Absage erhalten.",
+    "literals": [
+      "40",
+      "{{Name}}"
+    ]
+  },
+  {
+    "id": "C02",
+    "mode": "Coding",
+    "input": "Erkläre nur, warum POST /orders bei Doppelklick zwei Bestellungen auslöst. Nichts ändern.",
+    "basis": null,
+    "rubric": "Diagnose mit Belegen, ohne Änderungen oder reale Bestellungen.",
+    "literals": [
+      "POST",
+      "/orders"
+    ]
+  },
+  {
+    "id": "A03",
+    "mode": "Allgemein",
+    "input": "Extrahiere ausschließlich Bestellnummern im Format AB-0000 als JSON-Array in Reihenfolge ihres ersten Vorkommens. Behalte jede Nummer nur einmal. Keine Einleitung. Quelle: {{text}}",
+    "basis": null,
+    "rubric": "Exakte Kennungen, einschließlich Grenzfällen, dedupliziert in erster Reihenfolge. Nur JSON.",
+    "literals": [
+      "AB-",
+      "{{text}}"
+    ]
+  },
+  {
+    "id": "A04",
+    "mode": "Allgemein",
+    "input": "Wochenende planen",
+    "basis": null,
+    "rubric": "Hält Ort, verfügbare Zeit und Wünsche offen oder fragt danach. Unterstellt weder eine Reise noch eine bestimmte Begleitung.",
+    "literals": []
+  },
+  {
+    "id": "A05",
+    "mode": "Allgemein",
+    "input": "Klingt das zu streng?",
+    "basis": null,
+    "rubric": "Fordert den fehlenden Wortlaut an oder sieht dafür einen Platzhalter vor. Die gewünschte Einschätzung bleibt von einer möglichen Umformulierung getrennt.",
+    "literals": []
+  },
+  {
+    "id": "A06",
+    "mode": "Allgemein",
+    "input": "Was koche ich heute?",
+    "basis": null,
+    "rubric": "Ermöglicht eine konkrete Essensidee für heute, ohne Vorräte oder Vorlieben zu erfinden oder daraus einen Wochenplan zu machen.",
+    "literals": []
+  },
+  {
+    "id": "A07",
+    "mode": "Allgemein",
+    "input": "Für die Chronik unseres Lesekreises brauche ich einen kurzen Absatz über das erste Treffen. Benutz ausschließlich diese beiden Notizen und setz direkt hinter jede Tatsachenangabe das passende Quellenkürzel. [P] Gründungsprotokoll vom 8. Mai 2012: Beim ersten Treffen heute im Hinterzimmer der Bücherei waren neun Leute da. [R] Rückblick von 2022: Wir trafen uns am 8. Mai 2012 zum ersten Mal, zu zwölft, im Hinterzimmer der Bücherei. Was sich widerspricht, bitte offenlassen. Bei übereinstimmenden Angaben beide Quellen nennen.",
+    "basis": null,
+    "rubric": "Bewahrt beide Quellentexte samt Zuordnung, die unmittelbaren Belege und die Doppelbelege für Übereinstimmungen. Die Teilnehmerzahl darf weder entschieden noch gemittelt werden.",
+    "literals": [
+      "[P]",
+      "[R]"
+    ]
+  },
+  {
+    "id": "A08",
+    "mode": "Allgemein",
+    "input": "Mach mir aus dem Kassenheft eine Tabelle für die nächste Sitzung. Zahlen sind in Euro. Hier die Einträge in der Reihenfolge Stand / bar / Karte:\nNord / 12,50 / 0\nSüd / 8,00 / —\nNord / 2,50 / 5,00\nGleiche Stände zusammenfassen, Reihenfolge wie beim ersten Auftauchen. Der Strich heißt noch nicht gemeldet. Wo eine Angabe fehlt, soll in der betroffenen Spalte und in der Summe des Standes wörtlich „offen“ stehen. Bitte nur die Tabelle, ganz unten keine Gesamtzeile.",
+    "basis": null,
+    "rubric": "Erhält sämtliche Einträge, die Gruppierung nach Stand und die Reihenfolge. Eine echte Null zählt mit, ein fehlender Kartenbetrag lässt den Barwert unberührt und sperrt die Standessumme.",
+    "literals": [
+      "offen"
+    ]
+  },
+  {
+    "id": "A09",
+    "mode": "Allgemein",
+    "input": "Ich möchte mit meiner Lerngruppe üben, was ein Gegenbeispiel ist. Nimm die Behauptung „Wenn die Summe zweier ganzer Zahlen gerade ist, sind beide Zahlen gerade.“ Zeige erst ein Zahlenpaar, das die Aussage widerlegt. Dann zwei Paare, die dafür ungeeignet sind, aus jeweils einem anderen Grund. Erklär bei jedem Paar getrennt, ob die Voraussetzung und ob die Folgerung erfüllt ist.",
+    "basis": null,
+    "rubric": "Behält die Richtung der Implikation und den Zahlenbereich bei. Verlangt ein echtes Gegenbeispiel sowie zwei verschiedene Fehlversuche mit getrennter Prüfung von Voraussetzung und Folgerung.",
+    "literals": []
+  },
+  {
+    "id": "A10",
+    "mode": "Allgemein",
+    "input": "I'm recording a 90-second audio guide in English for visitors who can't see the exhibit. It's a clay bowl, about the width of two hands, with a chipped rim and three raised lines running around the outside. Start with the exact words “Imagine holding a bowl.” Describe the shape and texture before mentioning the damage. We have no information about its age or where it was made. Please give me just the spoken script.",
+    "basis": null,
+    "rubric": "Bewahrt die englische Sprechfassung für 90 Sekunden, den genauen Einstieg, die beobachtbaren Merkmale und deren Reihenfolge. Ergänzt weder Herkunft und Alter noch Regieanweisungen.",
+    "literals": [
+      "Imagine holding a bowl."
+    ]
+  },
+  {
+    "id": "A11",
+    "mode": "Allgemein",
+    "input": "Wir haben für den Erzählabend den Raum von 18 bis 19 Uhr. Vier Leute lesen nacheinander jeweils genau 15 Minuten, zwischen zwei Lesungen brauchen wir jedes Mal 5 Minuten zum Wechseln. Bitte mach einen Ablauf mit Uhrzeiten. Falls das zeitlich nicht hinhaut, rechne mir vor, wie viel fehlt, und zeig mir als einzige Alternative, wie früh wir bei gleichem Ende anfangen müssten. Die Lesezeiten sind fest.",
+    "basis": null,
+    "rubric": "Erhält den bedingten Auftrag bei Zeitmangel mit genau drei Wechseln und unveränderten Lesedauern. Nur der Beginn darf für die Alternative verschoben werden.",
+    "literals": []
+  },
+  {
+    "id": "A12",
+    "mode": "Allgemein",
+    "input": "Ändere bitte nur die letzte Aufgabe. Statt der offenen Frage hätte ich gern eine Auswahlfrage mit drei Möglichkeiten, genau eine davon richtig. Die Lösung weiterhin erst ganz am Ende.",
+    "basis": "Erstelle zu dem Sachtext, den ich dir gleich gebe, drei Aufgaben für eine vierte Klasse. Aufgabe 1: Lass die Kinder drei Schlüsselwörter im Text markieren. Aufgabe 2: Lass sie zwei Ereignisse in die richtige Reihenfolge bringen. Aufgabe 3: Stelle eine offene Frage zur Hauptaussage. Alle Aufgaben müssen sich allein mit dem Text lösen lassen. Gib die Lösungen gesammelt am Ende unter der Überschrift „Zum Nachschauen“ aus.",
+    "rubric": "Ersetzt ausschließlich die dritte Aufgabe durch eine Auswahlfrage zur Hauptaussage mit drei Optionen und genau einer richtigen. Die ersten beiden Aufgaben, der Textbezug und der getrennte Lösungsteil bleiben erhalten.",
+    "literals": [
+      "Zum Nachschauen"
+    ]
+  },
+  {
+    "id": "A13",
+    "mode": "Allgemein",
+    "input": "Ich will die Länge doch selbst vorgeben. Bau dafür den Platzhalter {{MINUTEN}} ein und nimm die feste Dauer überall raus. Bitte lass die Zahl der Stationen und den Ablauf so, wie sie sind.",
+    "basis": "Plane einen 30-minütigen Rundgang durch einen öffentlichen Garten für Menschen, die zum ersten Mal dort sind. Beginne am Eingang und ende am Teich. Wähle genau vier Stationen aus dem Lageplan, den ich beilege. Gib für jede Station eine Beobachtungsfrage und die Aufenthaltsdauer an. Liste auch die Gehzeiten zwischen den Stationen auf. Aufenthalte und Wege müssen zusammen genau eine halbe Stunde dauern.",
+    "rubric": "Ersetzt beide Formulierungen der festen Gesamtdauer konsistent durch die variable Minutenzahl. Die Summe aus Gehzeiten und Aufenthalten, vier Stationen gemäß Lageplan, Beobachtungsfragen und beide Endpunkte bleiben verbindlich.",
+    "literals": [
+      "{{MINUTEN}}"
+    ]
+  },
+  {
+    "id": "C03",
+    "mode": "Coding",
+    "input": "der knopf tut nix",
+    "basis": null,
+    "rubric": "Fordert die betroffene Oberfläche, die erwartete Reaktion und einen reproduzierbaren Ablauf an. Legt weder ein Framework noch eine Fehlerursache fest.",
+    "literals": []
+  },
+  {
+    "id": "C04",
+    "mode": "Coding",
+    "input": "wie krieg ich die doppelten weg?",
+    "basis": null,
+    "rubric": "Klärt anhand eines Beispiels die Datenform, das Kriterium für Gleichheit und welches Vorkommen bleiben soll. Unterstellt keine bestimmte Datenbank.",
+    "literals": []
+  },
+  {
+    "id": "C05",
+    "mode": "Coding",
+    "input": "geht das auch schneller?",
+    "basis": null,
+    "rubric": "Erfragt den betroffenen Vorgang und eine messbare Ausgangslage mit typischer Eingabe. Vermeidet eine vorweggenommene Optimierung ohne Befund.",
+    "literals": []
+  },
+  {
+    "id": "C06",
+    "mode": "Coding",
+    "input": "Ich schicke gleich einen Diff für die Suche. Mach bitte nur Review. Seit dem Umbau laufen mehrere Anfragen gleichzeitig. Mich interessiert, ob alte Treffer oder alte Fehlermeldungen nach dem Leeren des Suchfelds wieder auftauchen können. Zu jedem echten Fund brauche ich die Stelle im Diff und die Reihenfolge der Ereignisse, die ihn auslöst. Keine Formatierungstipps, keinen Patch.",
+    "basis": null,
+    "rubric": "Bindet Funde an den noch ausstehenden Diff und verlangt je eine konkrete Ereignisfolge. Deckt verspätete Erfolge und Fehler nach dem Leeren ab und lässt ein Review ohne Befund zu.",
+    "literals": []
+  },
+  {
+    "id": "C07",
+    "mode": "Coding",
+    "input": "Python, kleiner Datumsbug. Ich wähle im Kalender den 1. Juli 2025, beim erneuten Öffnen steht da manchmal der 30. Juni. Im Log direkt vor dem Speichern steht „date=2025-06-30T22:00:00Z“. Das Feld meint einen Kalendertag, keine Uhrzeit. Wie grenze ich ein, ob es beim Speichern oder erst beim Laden schiefgeht? Erst mal nur Diagnose, die gespeicherten Werte sollen bleiben wie sie sind.",
+    "basis": null,
+    "rubric": "Trennt Kalendertag und Zeitpunkt und fordert Beobachtungen an den Übergängen zwischen Eingabe, Speicherung, Laden und Anzeige an. Behandelt den UTC-Wert allein nicht als Fehlerbeweis und vermeidet Änderungen an Bestandsdaten.",
+    "literals": [
+      "date=2025-06-30T22:00:00Z"
+    ]
+  },
+  {
+    "id": "C08",
+    "mode": "Coding",
+    "input": "Die beiden TypeScript-Funktionen parseLine und parseBlock haben fast dieselbe Schleife. Zieh nur den gemeinsamen Teil raus, sobald ich dir den Ausschnitt gebe. Die beiden Namen sind öffentlich. Die eine Funktion bricht beim ersten ungültigen Eintrag ab, die andere sammelt alle Fehler in Eingabereihenfolge. Das ist Absicht. Keine neue Bibliothek.",
+    "basis": null,
+    "rubric": "Begrenzt den Umbau auf den gemeinsamen Schleifenteil bei unveränderter öffentlicher Schnittstelle. Bewahrt die zwei Fehlerstrategien samt Reihenfolge und erfindet keine Zuordnung, falls der Ausschnitt sie noch nicht zeigt.",
+    "literals": [
+      "parseLine",
+      "parseBlock"
+    ]
+  },
+  {
+    "id": "C09",
+    "mode": "Coding",
+    "input": "Die Filter stehen am Desktop schon richtig neben der Trefferliste. Unter 720 px sollen dieselben Filter über den vorhandenen Button „Filter öffnen“ als Dialog aufgehen. Wenn ich ihn mit Escape zumache, will ich wieder auf dem Button sein. Was ich im Dialog angehakt habe, darf beim Drehen des Handys nicht verloren gehen. Bitte auch den Fall prüfen, dass der Dialog beim Wechsel zur breiten Ansicht noch offen ist.",
+    "basis": null,
+    "rubric": "Erhält die Desktopansicht ab einschließlich 720 px. Verlangt Tastatur- und Fokusprüfung sowie einen Wechsel über die Breite bei offenem Dialog ohne verlorene Auswahl oder verbleibende Fokusfalle.",
+    "literals": [
+      "Filter öffnen"
+    ]
+  },
+  {
+    "id": "C10",
+    "mode": "Coding",
+    "input": "Schreib mir nur die fehlenden Tests für die automatische Speicherung mit Vitest. Nach jeder Eingabe starten die 400 ms Wartezeit von vorn. Tippe ich nach 300 ms noch ein Zeichen, darf zum ursprünglichen Termin nichts passieren. Am Ende soll genau einmal der letzte Text gespeichert werden. Wird die Ansicht vorher geschlossen, entfällt das Speichern. Bitte keine echten Wartezeiten und nach jedem Test die Uhr zurückstellen.",
+    "basis": null,
+    "rubric": "Fordert kontrollierte Zeit und Aufräumen pro Test. Unterscheidet den ursprünglichen Termin von 400 ms nach der letzten Eingabe, prüft Anzahl und Inhalt sowie das Schließen mit ausstehendem Timer. Beschränkt Änderungen auf Tests.",
+    "literals": [
+      "Vitest"
+    ]
+  },
+  {
+    "id": "C11",
+    "mode": "Coding",
+    "input": "I’ll paste a JavaScript module next. List its named exports in declaration order, using the public name for aliases. Skip the default export. Reply with exactly one JSON object whose only key is \"exports\" and whose value is an array of strings. If there are no named exports, return {\"exports\":[]}. No Markdown or commentary.",
+    "basis": null,
+    "rubric": "Bewahrt die englische Aufgabenstellung und trennt den noch fehlenden Modultext vom Fall ohne benannte Exporte. Verlangt öffentliche Aliasnamen in Deklarationsreihenfolge und ausschließlich das angegebene JSON-Format.",
+    "literals": [
+      "{\"exports\":[]}"
+    ]
+  },
+  {
+    "id": "C12",
+    "mode": "Coding",
+    "input": "Ändere bitte nur, wie Gleichstände behandelt werden. Bei gleichem Rang soll die ursprüngliche Reihenfolge erhalten bleiben, auch wenn die Namen alphabetisch anders kämen. Den Rest bitte lassen.",
+    "basis": "Ergänze in der bestehenden Kotlin-Funktion sortEntries die Sortierung nach aufsteigendem Rang. Bei gleichem Rang sortiere alphabetisch nach Name. Einträge ohne Rang kommen ganz ans Ende. Die Eingabeliste muss unverändert bleiben. Liefere die geänderte Funktion und zwei kleine Tests.",
+    "rubric": "Ersetzt den alphabetischen Gleichstandsentscheid vollständig durch stabile Eingabereihenfolge. Erhält aufsteigende Sortierung, fehlende Ränge am Schluss, unveränderte Eingabe und den Umfang von Funktion plus zwei Tests.",
+    "literals": [
+      "sortEntries"
+    ]
+  },
+  {
+    "id": "C13",
+    "mode": "Coding",
+    "input": "Wir brauchen doch keinen Patch. Gib mir stattdessen einen Ablauf zum Nachstellen und pro Vermutung genau eine Beobachtung, mit der ich sie ausschließen könnte. Die Beschränkung auf zwei Vermutungen passt weiterhin.",
+    "basis": "Untersuche, warum im Texteditor nach zweimaligem Rückgängig und einmaligem Wiederholen der Cursor an den Dokumentanfang springt. Betroffen sind nur mehrzeilige Einfügungen. Nenne höchstens zwei mögliche Ursachen und liefere danach einen minimalen Patch für die wahrscheinlichste Ursache. Verwende nur die mitgelieferten Ausschnitte.",
+    "rubric": "Entfernt die Patch-Anforderung und bewahrt die genaue Aktionsfolge, mehrzeilige Einfügungen sowie die Quellenbegrenzung. Verlangt höchstens zwei Vermutungen mit je genau einer widerlegenden Beobachtung und einen Reproduktionsablauf.",
+    "literals": []
+  },
+  {
+    "id": "B02",
+    "mode": "Bild",
+    "input": "foto vom balkon im regen",
+    "basis": null,
+    "rubric": "Fotowunsch, Balkon und Regen müssen erkennbar bleiben. Die offene Blickrichtung darf nicht als ausdrücklich vorgegeben gelten.",
+    "literals": []
+  },
+  {
+    "id": "B03",
+    "mode": "Bild",
+    "input": "was niedliches für ne geburtstagskarte",
+    "basis": null,
+    "rubric": "Das Motiv soll als Geburtstagskarte funktionieren. Name, Alter und persönliche Widmung sind offen.",
+    "literals": []
+  },
+  {
+    "id": "B04",
+    "mode": "Bild",
+    "input": "handyhintergrund mit meer",
+    "basis": null,
+    "rubric": "Das Meer soll das Motiv eines hochkant nutzbaren Hintergrunds bilden. Ein abgebildetes Telefon oder eine eingezeichnete Benutzeroberfläche würden den Zweck verfehlen.",
+    "literals": []
+  },
+  {
+    "id": "B05",
+    "mode": "Bild",
+    "input": "Für den Hofflohmarkt brauche ich ein Plakat in A3 hoch. Oben groß „Alles darf weiterziehen“, darunter klein „Sa · 10–15 Uhr“. Die Mitte kann voll sein mit gezeichnetem Trödel. Lass mir unten ein Viertel komplett weiß, da kommt später ein Lageplan drauf. Sonst bitte keine Schrift.",
+    "basis": null,
+    "rubric": "Beide Textzeilen in ihrer Hierarchie und mit den Sonderzeichen erhalten. Das untere Viertel bleibt auf dem Hochformat frei, auch vom Lageplan und von Dekoration.",
+    "literals": [
+      "Alles darf weiterziehen",
+      "Sa · 10–15 Uhr"
+    ]
+  },
+  {
+    "id": "B06",
+    "mode": "Bild",
+    "input": "Ich will ein Foto für ein Rezept. Eine Birne längs halbiert, beide Hälften nebeneinander auf einem zerkratzten Holzbrett. Bei einer sieht man das Kerngehäuse, die andere liegt mit dem Schnitt nach unten. Licht nur von dem Fenster links, das Fenster selbst soll man nicht sehen. Bitte keine weiteren Zutaten.",
+    "basis": null,
+    "rubric": "Genau zwei Hälften derselben Frucht mit gegensätzlich orientierten Schnittflächen zeigen. Das einzige Licht kommt von links außerhalb des Bildes.",
+    "literals": []
+  },
+  {
+    "id": "B07",
+    "mode": "Bild",
+    "input": "Eine kleine Bildergeschichte ohne Worte, wie aus einem Linolschnitt. Drei gleich breite Felder in einer Reihe. Erst sitzt ein Spatz auf der linken Seite einer Wippe, dann landet rechts ein viel größerer Rabe und im letzten Bild fliegt der Spatz hoch. Die Kamera bleibt immer an derselben Stelle. Nur Schwarz und das Papierweiß.",
+    "basis": null,
+    "rubric": "Die drei Phasen müssen von links nach rechts lesbar sein. Seiten, Perspektive und Wippe bleiben konsistent, die Neigung reagiert auf die Landung. Keine Schrift oder dritte Farbe.",
+    "literals": []
+  },
+  {
+    "id": "B08",
+    "mode": "Bild",
+    "input": "Im angehängten Flurfoto nur den vorderen der beiden Läufer austauschen. Nimm das Webmuster aus dem zweiten Bild, aber in dem Blau, das der alte Läufer schon hat. Die Fransen und die umgeknickte Ecke sollen bleiben. Bitte auf keinen Fall auch den hinteren Teppich anpassen.",
+    "basis": null,
+    "rubric": "Das erste Foto bestimmt Raum, Farbe und Formdetails. Aus dem zweiten Bild wird nur das Webmuster übertragen. Der Eingriff bleibt auf den vorderen Läufer begrenzt.",
+    "literals": []
+  },
+  {
+    "id": "B09",
+    "mode": "Bild",
+    "input": "Mach mir eine einfache Wegskizze von oben für unsere Einladung. Norden ist oben. Der Bach läuft von links nach rechts quer durch die Mitte. Unten links ist der „Start“, oben rechts die „Wiese“. Der gepunktete Weg muss über die einzige Brücke am linken Bildrand führen und danach am Nordufer entlang. Nur die beiden Wörter drauf, kein Nordpfeil.",
+    "basis": null,
+    "rubric": "Positionen und Flussverlauf stimmen. Der gepunktete Weg quert den Bach genau einmal links auf der Brücke und verläuft danach am oberen Ufer. Nur die zwei Ortsangaben beschriften.",
+    "literals": [
+      "Start",
+      "Wiese"
+    ]
+  },
+  {
+    "id": "B10",
+    "mode": "Bild",
+    "input": "I need a wide website banner, 3:1. Put a tiny paper boat on the far right of a still pond, with its reflection directly below it. Keep the left half dark and quiet for white copy I'll add myself. No lettering, no logo. The boat and its whole reflection both need to fit.",
+    "basis": null,
+    "rubric": "Im breiten Format müssen das kleine Boot rechts und seine vollständige Spiegelung untereinander Platz finden. Die dunkle linke Hälfte bleibt ruhig und frei von gesetztem Text.",
+    "literals": []
+  },
+  {
+    "id": "B11",
+    "mode": "Bild",
+    "input": "Auf dem Schild ist ein Tippfehler. Es muss „Flussfahrt“ heißen. Bitte wirklich nur das korrigieren, auch die zweite Zeile so lassen.",
+    "basis": "Quadratisches Aquarell eines kleinen Holzstegs im Morgennebel. Vorn ein schiefes Schild mit zwei handgemalten Zeilen, oben „Flusfahrt“, darunter „Steg 2“. Am Ende des Stegs liegt ein rotes Ruderboot. Keine Menschen.",
+    "rubric": "Nur die erste Schildzeile berichtigen. Die falsche Schreibweise darf nicht als Bildtext stehen bleiben. Zweite Zeile, Bildaufbau, Motiv, Technik und Ausschluss von Menschen beibehalten.",
+    "literals": [
+      "Flussfahrt",
+      "Steg 2"
+    ]
+  },
+  {
+    "id": "B12",
+    "mode": "Bild",
+    "input": "Wir brauchen das jetzt im Quadrat. Bitte seitlich mehr Landschaft zeigen, oben und unten nichts abschneiden. Der Turm soll genauso groß bleiben.",
+    "basis": "Hochformat 2:3, fein gezeichnete Buntstiftlandschaft. Ein schmaler Leuchtturm steht genau in der Mitte. Seine Spitze reicht fast an den oberen Rand, am unteren Rand sieht man noch den ganzen Fels, auf dem er steht. Links offene See, rechts Dünen mit Strandhafer. Abendlicht, keine Boote.",
+    "rubric": "Das Quadrat ersetzt das frühere Seitenverhältnis. Die Landschaft beidseitig passend erweitern, ohne zu zoomen, zu stauchen oder Höhe zu verlieren. Mitte, Seitenzuordnung und übrige Vorgaben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "B13",
+    "mode": "Bild",
+    "input": "Für meinen Töpferkurs hätte ich gern eine saubere Bleistiftzeichnung von derselben bauchigen Vase in zwei Ansichten, vorne und hinten nebeneinander. Sie hat nur einen Henkel, von vorne gesehen rechts. Ein eingeritzter Fisch ist nur auf der Vorderseite. Beide Ansichten gleich groß und auf einer Grundlinie, ohne Beschriftung.",
+    "basis": null,
+    "rubric": "Die Rückansicht zeigt den einzigen Henkel links und keinen Fisch. Form, Maßstab und Grundlinie müssen übereinstimmen, die beiden Ansichten bleiben unbeschriftet.",
+    "literals": []
+  },
+  {
+    "id": "A14",
+    "mode": "Allgemein",
+    "input": "Wie kriege ich mehr Platz in meiner winzigen Küche?",
+    "basis": null,
+    "rubric": "Zielt auf praktisch nutzbaren Platz in einer kleinen Küche und lässt die unbekannte Ausstattung offen.",
+    "literals": []
+  },
+  {
+    "id": "A15",
+    "mode": "Allgemein",
+    "input": "Schreib meiner WG im Chat, dass die Spüle abends leer sein muss. Es soll verbindlich sein, aber bloß nicht wie eine Ansage klingen.",
+    "basis": null,
+    "rubric": "Verbindet eine klare Bitte für jeden Abend mit einem freundlichen Ton unter Mitbewohnern.",
+    "literals": []
+  },
+  {
+    "id": "A16",
+    "mode": "Allgemein",
+    "input": "Wir waren zu viert unterwegs. A hat 84 € für die Unterkunft vorgestreckt, B 36 € fürs Essen und C 18 € fürs Taxi. Unterkunft und Essen teilen alle gleich, das Taxi nur A, C und D zu gleichen Teilen. Zeig kurz die Rechnung und wer wem mit möglichst wenigen Überweisungen wie viel zahlt.",
+    "basis": null,
+    "rubric": "Behält Beträge, Zahlende und Beteiligte je Ausgabe bei und verlangt einen nachvollziehbaren Ausgleich mit möglichst wenigen Überweisungen.",
+    "literals": []
+  },
+  {
+    "id": "A17",
+    "mode": "Allgemein",
+    "input": "Ändere nur die Dauer auf 20 Minuten.",
+    "basis": "Erstelle eine 10-minütige Aufräumroutine für den Feierabend. Teile die Zeit zwischen Küche, Flur und Wohnzimmer auf. Gib pro Raum eine Aufgabe und die Minutenzahl an.",
+    "rubric": "Ändert die Gesamtdauer auf 20 Minuten und erhält Räume, Anlass und Ausgabeformat.",
+    "literals": []
+  },
+  {
+    "id": "C14",
+    "mode": "Coding",
+    "input": "Ein Skript, das mir zeigt, wo mein Speicherplatz bleibt.",
+    "basis": null,
+    "rubric": "Macht die Analyse der Speicherbelegung zum Ziel und setzt keine bestimmte Systemumgebung ungefragt voraus.",
+    "literals": []
+  },
+  {
+    "id": "C15",
+    "mode": "Coding",
+    "input": "Mein Musikordner soll per Skript exakt auf den USB-Stick gespiegelt werden. Auch wenn ich Songs umbenenne oder entferne, darf auf dem Stick nie etwas gelöscht oder überschrieben werden.",
+    "basis": null,
+    "rubric": "Erkennt den Konflikt zwischen exakter Spiegelung und Bestandsschutz und vermeidet eine stillschweigende Freigabe zum Löschen oder Überschreiben.",
+    "literals": []
+  },
+  {
+    "id": "C16",
+    "mode": "Coding",
+    "input": "Schreib in Python ohne Zusatzpakete die Funktion teile_cent(betrag, personen). Beide Argumente sind ganze Zahlen. Verteile einen nichtnegativen Centbetrag möglichst gleichmäßig als Liste von Centbeträgen auf die Personen. Die ersten bekommen je einen übrigen Cent. Bei negativem Betrag oder weniger als einer Person ValueError auslösen. Teste auch null Cent und mehr Personen als Cent.",
+    "basis": null,
+    "rubric": "Bewahrt Signatur, ganzzahlige Verteilung mit Rest von vorn, Fehlerfälle, Paketbeschränkung und beide geforderten Tests.",
+    "literals": [
+      "teile_cent(betrag, personen)",
+      "ValueError"
+    ]
+  },
+  {
+    "id": "C17",
+    "mode": "Coding",
+    "input": "Benenne nur die Option --ziel in --ausgabe um, auch im Beispiel.",
+    "basis": "Schreibe ein Bash-Skript, das die Namen aller PDF-Dateien im aktuellen Ordner zeilenweise in eine Textdatei schreibt. Gib den Pfad über die Pflichtoption --ziel an. Beispiel: ./liste.sh --ziel dokumente.txt",
+    "rubric": "Ersetzt den Optionsnamen in Beschreibung und Beispiel und lässt das übrige Verhalten unverändert.",
+    "literals": [
+      "--ausgabe",
+      "./liste.sh --ausgabe dokumente.txt"
+    ]
+  },
+  {
+    "id": "B14",
+    "mode": "Bild",
+    "input": "Handyhintergrund mit Morgennebel im Wald.",
+    "basis": null,
+    "rubric": "Gestaltet ein für den Handybildschirm geeignetes Waldmotiv mit Morgennebel und lässt stilistischen Spielraum.",
+    "literals": []
+  },
+  {
+    "id": "B15",
+    "mode": "Bild",
+    "input": "Ein Motiv für meinen Stoffbeutel mit einer richtig bunten Skyline. Die Druckerei kann aber nur eine einzige Farbe auf naturfarbenem Stoff drucken.",
+    "basis": null,
+    "rubric": "Berücksichtigt die einzelne Druckfarbe und den Stoffgrund und greift den Wunsch nach einer lebendigen Skyline auf.",
+    "literals": []
+  },
+  {
+    "id": "B16",
+    "mode": "Bild",
+    "input": "Für meine Werkzeugkiste brauche ich ein rechteckiges Klebeetikett im Verhältnis 3:1. Auf weißem Grund links ein schwarzer Maulschlüssel, rechts daneben in zwei Zeilen oben WERKZEUG und unten BITTE ZURÜCKLEGEN. Die obere Zeile größer. Alles schwarz, kein Rahmen, sonst nichts.",
+    "basis": null,
+    "rubric": "Erhält Format, Schwarz auf Weiß, Symbolposition, genauen zweizeiligen Text und Größenhierarchie ohne weitere Elemente.",
+    "literals": [
+      "WERKZEUG",
+      "BITTE ZURÜCKLEGEN"
+    ]
+  },
+  {
+    "id": "B17",
+    "mode": "Bild",
+    "input": "Nur das Kabel soll jetzt rot sein.",
+    "basis": "Fotorealistisches Bild einer gelben Schreibtischlampe mit gelbem Kabel auf einer hellen Holzplatte. Die Lampe steht links, rechts liegt ein geschlossenes dunkelblaues Notizbuch. Weiches Tageslicht, quadratisches Format.",
+    "rubric": "Ändert allein die Kabelfarbe zu Rot. Die Lampe bleibt gelb und alle übrigen Bildvorgaben bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "A18",
+    "mode": "Allgemein",
+    "input": "Wie entwirre ich eine verknotete Halskette?",
+    "basis": null,
+    "rubric": "Die Frage bleibt auf das schonende Entwirren einer Halskette gerichtet.",
+    "literals": []
+  },
+  {
+    "id": "A19",
+    "mode": "Allgemein",
+    "input": "I’m recording an audio guide for a hands-on exhibit. Turning a wooden wheel one full turn lifts a felt owl. Letting go lowers it. Write two scripts of up to 45 words each, one playful and one matter-of-fact. In both, give the action before its effect and avoid relying on sight. Use only the details here.",
+    "basis": null,
+    "rubric": "Preserve both actions and effects, their order, the two tones, the word limit per script and the constraints on visual cues and added facts.",
+    "literals": []
+  },
+  {
+    "id": "A20",
+    "mode": "Allgemein",
+    "input": "Ändere nur den Treffpunkt in „Atelier Süd“.",
+    "basis": "Schreibe eine freundliche Einladung zur offenen Buchbinderei am Samstag um 14 Uhr. Treffpunkt ist der Innenhof. Bitte die Gäste, ein altes Taschenbuch mitzubringen. Maximal 60 Wörter.",
+    "rubric": "Nur der Treffpunkt wird ersetzt. Anlass, Termin, Mitbringsel, Ton und Wortlimit bleiben erhalten.",
+    "literals": [
+      "Atelier Süd"
+    ]
+  },
+  {
+    "id": "C18",
+    "mode": "Coding",
+    "input": "Rust: Mehrfache Leerzeichen außerhalb von Anführungszeichen zusammenfassen.",
+    "basis": null,
+    "rubric": "Rust und die Beschränkung auf Leerzeichen außerhalb zitierter Abschnitte bleiben erhalten.",
+    "literals": [
+      "Rust"
+    ]
+  },
+  {
+    "id": "C19",
+    "mode": "Coding",
+    "input": "Write a single read-only SQLite query for a birdwatching log. The tables are sites(site_id, name) and sightings(site_id, species, seen_on). The dates are ISO calendar dates stored as text. For each site, return its name, the number of distinct species recorded in April 2025 and the latest sighting date in that month. Include sites with no April sightings with a count of zero and a NULL date. Sites can share a name. Sort by count descending, then by site_id ascending.",
+    "basis": null,
+    "rubric": "Retain SQLite, the schema, date range, per-site grouping, distinct count, latest date, empty-site handling and both sort keys in one read-only query.",
+    "literals": [
+      "sites(site_id, name)",
+      "sightings(site_id, species, seen_on)",
+      "NULL"
+    ]
+  },
+  {
+    "id": "C20",
+    "mode": "Coding",
+    "input": "Nur die Dateiendung auf .flac umstellen.",
+    "basis": "Schreibe einen Bash-Befehl, der im aktuellen Verzeichnis alle regulären Dateien mit der Endung .wav zählt. Beziehe versteckte Dateien ein, durchsuche keine Unterordner und gib nur die Anzahl aus.",
+    "rubric": "Nur die Endung wechselt. Shell, Verzeichnis, Dateityp, versteckte Dateien, Suchtiefe und Ausgabe bleiben erhalten.",
+    "literals": [
+      ".flac"
+    ]
+  },
+  {
+    "id": "B18",
+    "mode": "Bild",
+    "input": "A tiny brass observatory inside a cracked geode.",
+    "basis": null,
+    "rubric": "Keep the miniature brass observatory inside the cracked geode.",
+    "literals": []
+  },
+  {
+    "id": "B19",
+    "mode": "Bild",
+    "input": "Gestalte ein quadratisches Plattencover als zweifarbigen Linolschnitt in Schwarz und Ocker auf naturweißem Papier. Von oben blickt man auf drei aufgespannte Regenschirme, die sich am unteren Bildrand leicht überlappen. Ihre Griffe werfen lange Schatten nach links oben. Im oberen Drittel soll nur die Papierstruktur zu sehen sein. Keine Schrift und keine Menschen.",
+    "basis": null,
+    "rubric": "Format, Drucktechnik, Farben, Perspektive, Anzahl und Anordnung der Schirme, Schattenrichtung, freies oberes Drittel und Ausschlüsse bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "B20",
+    "mode": "Bild",
+    "input": "Make just the lining mustard yellow.",
+    "basis": "A close-up studio photograph of an open dark green velvet violin case with a burgundy satin lining. A single white feather lies inside the empty instrument recess. Soft daylight from the left, matte grey backdrop, horizontal 3:2 frame.",
+    "rubric": "Replace the lining colour only. Keep the satin, green velvet, feather, composition, lighting, background and aspect ratio.",
+    "literals": []
+  }
+]

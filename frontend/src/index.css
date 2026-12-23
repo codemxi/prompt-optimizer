@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Colors, radii and components come from the HeroUI v3 dark theme. */
+
+html {
+  color-scheme: dark;
+  height: 100%;
+}
+
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.page {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+/* The navbar doubles as the window title bar. */
+.app-drag {
+  app-region: drag;
+}
+
+.no-drag {
+  app-region: no-drag;
+}
+
+.window-button {
+  display: grid;
+  width: 42px;
+  height: 100%;
+  place-items: center;
+  color: var(--muted);
+  transition: color 150ms, background-color 150ms;
+}
+
+.window-button:hover {
+  color: var(--foreground);
+  background: var(--default);
+}
+
+.window-button-close:hover {
+  color: var(--danger-foreground);
+  background: var(--danger);
+}
+
+.window-button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Footers reserve the same gutter, so they line up with the scrolling content above. */
+.app-scroll,
+.scroll-gutter {
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-color);
+}

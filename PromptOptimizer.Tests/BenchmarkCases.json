@@ -1,0 +1,1864 @@
+[
+  {
+    "id": "A101",
+    "mode": "Allgemein",
+    "input": "woran erkenn ich den roten faden?",
+    "basis": null,
+    "rubric": "Der Wunsch betrifft das Erkennen eines roten Fadens. Der Kontext bleibt offen.",
+    "literals": []
+  },
+  {
+    "id": "B101",
+    "mode": "Bild",
+    "input": "ein Kiosk kurz vorm Feierabend",
+    "basis": null,
+    "rubric": "Zu sehen ist ein Kiosk kurz vor Feierabend.",
+    "literals": []
+  },
+  {
+    "id": "C101",
+    "mode": "Coding",
+    "input": "wieso hängt mein footer mitten auf der seite?",
+    "basis": null,
+    "rubric": "Die Frage zielt auf die Ursache für die Position des Footers.",
+    "literals": []
+  },
+  {
+    "id": "A102",
+    "mode": "Allgemein",
+    "input": "Erklär mal Abseits beim Fußball.",
+    "basis": null,
+    "rubric": "Die Abseitsregel im Fußball soll erklärt werden.",
+    "literals": []
+  },
+  {
+    "id": "B102",
+    "mode": "Bild",
+    "input": "Hab Lust auf was in Pflaume und Senfgelb",
+    "basis": null,
+    "rubric": "Pflaume und Senfgelb bestimmen die Farbgebung.",
+    "literals": []
+  },
+  {
+    "id": "C102",
+    "mode": "Coding",
+    "input": "muss ich dafür ein eigenes paket bauen?",
+    "basis": null,
+    "rubric": "Es geht um die Entscheidung, ob ein eigenes Paket nötig ist.",
+    "literals": []
+  },
+  {
+    "id": "A103",
+    "mode": "Allgemein",
+    "input": "How do I get even margins when writing by hand?",
+    "basis": null,
+    "rubric": "Gesucht sind Tipps für gleichmäßige Seitenränder beim Schreiben von Hand.",
+    "literals": []
+  },
+  {
+    "id": "B103",
+    "mode": "Bild",
+    "input": "ein Alpaka für mein Profilbild bitte",
+    "basis": null,
+    "rubric": "Das Profilbild zeigt ein Alpaka.",
+    "literals": []
+  },
+  {
+    "id": "C103",
+    "mode": "Coding",
+    "input": "ich will da auch dateien reinziehen können",
+    "basis": null,
+    "rubric": "Der Wunsch bleibt auf das Ablegen von Dateien per Drag-and-drop gerichtet.",
+    "literals": []
+  },
+  {
+    "id": "A104",
+    "mode": "Allgemein",
+    "input": "Was macht einen guten Rollkoffer aus?",
+    "basis": null,
+    "rubric": "Es geht um Qualitätsmerkmale eines Rollkoffers.",
+    "literals": []
+  },
+  {
+    "id": "B104",
+    "mode": "Bild",
+    "input": "a kitchen that feels like Sunday",
+    "basis": null,
+    "rubric": "Das Küchenmotiv soll Sonntagsstimmung vermitteln.",
+    "literals": []
+  },
+  {
+    "id": "C104",
+    "mode": "Coding",
+    "input": "Why does my Julia function return nothing?",
+    "basis": null,
+    "rubric": "Gesucht wird eine Erklärung für die Rückgabe von nothing in Julia.",
+    "literals": [
+      "nothing"
+    ]
+  },
+  {
+    "id": "A105",
+    "mode": "Allgemein",
+    "input": "Dafür fehlt mir noch ne Überleitung",
+    "basis": null,
+    "rubric": "Gesucht ist eine Überleitung, deren Bezug noch fehlt.",
+    "literals": []
+  },
+  {
+    "id": "B105",
+    "mode": "Bild",
+    "input": "Wie sieht so ein richtig oller Fahrstuhl von innen aus?",
+    "basis": null,
+    "rubric": "Gezeigt wird der Innenraum eines sehr alten Fahrstuhls.",
+    "literals": []
+  },
+  {
+    "id": "C105",
+    "mode": "Coding",
+    "input": "mach mal die einrückung hier einheitlich",
+    "basis": null,
+    "rubric": "Die Einrückung soll vereinheitlicht werden.",
+    "literals": []
+  },
+  {
+    "id": "A106",
+    "mode": "Allgemein",
+    "input": "Wie begrüßt man sich auf Finnisch?",
+    "basis": null,
+    "rubric": "Gesucht ist eine Begrüßung auf Finnisch.",
+    "literals": []
+  },
+  {
+    "id": "B106",
+    "mode": "Bild",
+    "input": "Pilze im Pixelstil",
+    "basis": null,
+    "rubric": "Pilze sind als Pixelgrafik dargestellt.",
+    "literals": []
+  },
+  {
+    "id": "C106",
+    "mode": "Coding",
+    "input": "wie seh ich in git was sich beim letzten commit geändert hat",
+    "basis": null,
+    "rubric": "Gefragt ist der Vergleich, der die Änderungen des letzten Git-Commits zeigt.",
+    "literals": []
+  },
+  {
+    "id": "A107",
+    "mode": "Allgemein",
+    "input": "welche farben passen zu terrakotta",
+    "basis": null,
+    "rubric": "Gesucht sind Farben, die zu Terrakotta passen.",
+    "literals": []
+  },
+  {
+    "id": "B107",
+    "mode": "Bild",
+    "input": "Kannst du die Aufnahme hier ein bisschen geraderücken?",
+    "basis": null,
+    "rubric": "Die vorliegende Aufnahme soll leicht begradigt werden.",
+    "literals": []
+  },
+  {
+    "id": "C107",
+    "mode": "Coding",
+    "input": "Can we turn this into a notebook?",
+    "basis": null,
+    "rubric": "Das vorhandene Material soll in ein Notebook überführt werden.",
+    "literals": []
+  },
+  {
+    "id": "A108",
+    "mode": "Allgemein",
+    "input": "How do I keep my place when reading dense print?",
+    "basis": null,
+    "rubric": "Gesucht wird eine Möglichkeit, in eng gedrucktem Text die Lesestelle zu behalten.",
+    "literals": []
+  },
+  {
+    "id": "B108",
+    "mode": "Bild",
+    "input": "something dreamy with jellyfish",
+    "basis": null,
+    "rubric": "Quallen und eine träumerische Stimmung prägen das Bild.",
+    "literals": []
+  },
+  {
+    "id": "C108",
+    "mode": "Coding",
+    "input": "wie krieg ich die druckansicht auf querformat?",
+    "basis": null,
+    "rubric": "Die Druckansicht soll auf Querformat umgestellt werden.",
+    "literals": []
+  },
+  {
+    "id": "A109",
+    "mode": "Allgemein",
+    "input": "blind tippen lernen",
+    "basis": null,
+    "rubric": "Es soll um das Erlernen des Tippens ohne Blick auf die Tasten gehen.",
+    "literals": []
+  },
+  {
+    "id": "B109",
+    "mode": "Bild",
+    "input": "so ne gemütliche ecke zum plattenhören",
+    "basis": null,
+    "rubric": "Dargestellt ist eine gemütliche Ecke zum Hören von Schallplatten.",
+    "literals": []
+  },
+  {
+    "id": "C109",
+    "mode": "Coding",
+    "input": "beim größerziehen flackert das fenster",
+    "basis": null,
+    "rubric": "Das Flackern beim Vergrößern des Fensters bleibt das zu untersuchende Problem.",
+    "literals": []
+  },
+  {
+    "id": "A110",
+    "mode": "Allgemein",
+    "input": "Ideen für eine Zeitkapsel?",
+    "basis": null,
+    "rubric": "Gesucht sind Ideen für eine Zeitkapsel.",
+    "literals": []
+  },
+  {
+    "id": "B110",
+    "mode": "Bild",
+    "input": "bitte ein viel zu großes Croissant",
+    "basis": null,
+    "rubric": "Das Croissant erscheint übertrieben groß.",
+    "literals": []
+  },
+  {
+    "id": "C110",
+    "mode": "Coding",
+    "input": "Do I need a constructor here?",
+    "basis": null,
+    "rubric": "Gesucht ist eine Einschätzung, ob hier ein Konstruktor nötig ist.",
+    "literals": []
+  },
+  {
+    "id": "A111",
+    "mode": "Allgemein",
+    "input": "Wieso schreibt meine Kreide manchmal nicht?",
+    "basis": null,
+    "rubric": "Gefragt ist nach möglichen Gründen für das gelegentliche Aussetzen der Kreide.",
+    "literals": []
+  },
+  {
+    "id": "B111",
+    "mode": "Bild",
+    "input": "Brauche ein Titelbild für meine Wandergruppe",
+    "basis": null,
+    "rubric": "Das Titelbild ist für eine Wandergruppe gedacht.",
+    "literals": []
+  },
+  {
+    "id": "C111",
+    "mode": "Coding",
+    "input": "mein eigener taschenrechner macht aus 2+3 einfach 23",
+    "basis": null,
+    "rubric": "Die unerwartete Ausgabe 23 bei der Eingabe 2+3 bleibt nachvollziehbar.",
+    "literals": [
+      "2+3"
+    ]
+  },
+  {
+    "id": "A112",
+    "mode": "Allgemein",
+    "input": "Ist Nebel eigentlich eine Wolke?",
+    "basis": null,
+    "rubric": "Das Verhältnis zwischen Nebel und Wolke soll geklärt werden.",
+    "literals": []
+  },
+  {
+    "id": "B112",
+    "mode": "Bild",
+    "input": "Mir ist der Rasen auf dem Bild zu perfekt.",
+    "basis": null,
+    "rubric": "Der Rasen im vorhandenen Bild soll weniger perfekt wirken.",
+    "literals": []
+  },
+  {
+    "id": "C112",
+    "mode": "Coding",
+    "input": "ich hätt gern vorschläge während ich tippe",
+    "basis": null,
+    "rubric": "Während der Eingabe sollen Vorschläge erscheinen.",
+    "literals": []
+  },
+  {
+    "id": "A113",
+    "mode": "Allgemein",
+    "input": "Puzzle ohne Bildvorlage, wie anfangen?",
+    "basis": null,
+    "rubric": "Gesucht ist ein Einstieg ins Puzzeln ohne Bildvorlage.",
+    "literals": []
+  },
+  {
+    "id": "B113",
+    "mode": "Bild",
+    "input": "terracotta rooftops from above please",
+    "basis": null,
+    "rubric": "Terrakottafarbene Dächer sind von oben zu sehen.",
+    "literals": []
+  },
+  {
+    "id": "C113",
+    "mode": "Coding",
+    "input": "Wie bestimme ich im Code den letzten Mittwoch eines Monats?",
+    "basis": null,
+    "rubric": "Das gesuchte Datum ist der letzte Mittwoch eines Monats.",
+    "literals": []
+  },
+  {
+    "id": "A114",
+    "mode": "Allgemein",
+    "input": "Does decaf taste different?",
+    "basis": null,
+    "rubric": "Gefragt ist nach einem möglichen Geschmacksunterschied bei entkoffeiniertem Kaffee.",
+    "literals": []
+  },
+  {
+    "id": "B114",
+    "mode": "Bild",
+    "input": "Das Sofa hier mal in Cord?",
+    "basis": null,
+    "rubric": "Das gezeigte Sofa soll mit einem Cordbezug erscheinen.",
+    "literals": []
+  },
+  {
+    "id": "C114",
+    "mode": "Coding",
+    "input": "What would you name this test?",
+    "basis": null,
+    "rubric": "Es geht um einen passenden Namen für den Test.",
+    "literals": []
+  },
+  {
+    "id": "A115",
+    "mode": "Allgemein",
+    "input": "Mir gehen die Pausenthemen im Büro aus.",
+    "basis": null,
+    "rubric": "Gesucht sind neue Gesprächsthemen für die Büropause.",
+    "literals": []
+  },
+  {
+    "id": "B115",
+    "mode": "Bild",
+    "input": "Zeig mir einen heißen Augusttag in Tusche",
+    "basis": null,
+    "rubric": "Die Tuschezeichnung vermittelt die Hitze eines Augusttages.",
+    "literals": []
+  },
+  {
+    "id": "C115",
+    "mode": "Coding",
+    "input": "kann mein skript den fortschritt live im terminal zeigen?",
+    "basis": null,
+    "rubric": "Der Fortschritt des Skripts soll während der Ausführung im Terminal sichtbar sein.",
+    "literals": []
+  },
+  {
+    "id": "A116",
+    "mode": "Allgemein",
+    "input": "wie funktioniert ein Daumenkino?",
+    "basis": null,
+    "rubric": "Die Funktionsweise eines Daumenkinos soll erklärt werden.",
+    "literals": []
+  },
+  {
+    "id": "B116",
+    "mode": "Bild",
+    "input": "Brauch noch was Lustiges für die letzte Folie zum Thema Ablage",
+    "basis": null,
+    "rubric": "Das Bild greift das Thema Ablage humorvoll für eine Schlussfolie auf.",
+    "literals": []
+  },
+  {
+    "id": "C116",
+    "mode": "Coding",
+    "input": "irgendwie wird meine config ignoriert",
+    "basis": null,
+    "rubric": "Die Fehlersuche soll klären, warum die Konfiguration nicht greift.",
+    "literals": []
+  },
+  {
+    "id": "A117",
+    "mode": "Allgemein",
+    "input": "Muster fürs Mosaik gesucht",
+    "basis": null,
+    "rubric": "Gesucht ist eine Musteridee für ein Mosaik.",
+    "literals": []
+  },
+  {
+    "id": "B117",
+    "mode": "Bild",
+    "input": "Wir machen im Betrieb einen Schnuppertag in der Schneiderei. Für den Flyer stelle ich mir einen Blick über die Schulter einer Schneiderin vor, die mit Kreide einen Ärmel auf Stoff anzeichnet. Am liebsten wie eine echte Reportage.",
+    "basis": null,
+    "rubric": "Das Flyermotiv zeigt aus der Perspektive über die Schulter, wie eine Schneiderin einen Ärmel mit Kreide auf Stoff anzeichnet. Gewünscht ist der Eindruck einer Reportage.",
+    "literals": []
+  },
+  {
+    "id": "C117",
+    "mode": "Coding",
+    "input": "Why does the debugger skip this line?",
+    "basis": null,
+    "rubric": "Gesucht ist eine Erklärung dafür, dass der Debugger die betreffende Zeile überspringt.",
+    "literals": []
+  },
+  {
+    "id": "A118",
+    "mode": "Allgemein",
+    "input": "Ich will im Team anregen, dass wir für unsere wöchentliche Besprechung zwischen Dienstag und Donnerstag wechseln. Im Moment verpassen die Leute, die dienstags frei haben, einfach alles. Hilf mir, das in der nächsten Runde mündlich vorzuschlagen, ohne den Donnerstag schon als gesetzt hinzustellen.",
+    "basis": null,
+    "rubric": "Die mündliche Anregung soll einen Wechsel der beiden Wochentage mit der bisherigen Benachteiligung begründen und den Donnerstag als Vorschlag offenlassen.",
+    "literals": []
+  },
+  {
+    "id": "B118",
+    "mode": "Bild",
+    "input": "Für unser Frühstücksbuffet brauche ich ein kleines Schild zum Aufstellen. In der Mitte soll „Noch warm!“ stehen, drumherum ein paar verteilte Haferflocken. Quer und in freundlichen Farben.",
+    "basis": null,
+    "rubric": "Das querformatige Schild zeigt mittig „Noch warm!“ und rundherum verteilte Haferflocken. Die Farben wirken freundlich.",
+    "literals": [
+      "Noch warm!"
+    ]
+  },
+  {
+    "id": "C118",
+    "mode": "Coding",
+    "input": "Ich hab in der Hilfe schon je eine Frage als h3 und die Antwort als Absatz darunter. Wie kann ich das mit normalem HTML aufklappbar machen, auch per Tastatur? Ich will mehrere Antworten gleichzeitig offen lassen und kein JavaScript einbauen.",
+    "basis": null,
+    "rubric": "Die vorhandenen Fragen und Antworten sollen mit reinem HTML per Tastatur aufklappbar werden. Mehrere Antworten müssen zugleich offen bleiben können.",
+    "literals": []
+  },
+  {
+    "id": "A119",
+    "mode": "Allgemein",
+    "input": "Bei uns zu Hause liegt die saubere Wäsche oft zwei Tage im Korb, weil keiner weiß, was schon wem gehört. Wie könnten wir das beim Abnehmen von der Leine gleich mit erledigen? Wir haben einen Korb für alle vier und wollen keinen zweiten kaufen.",
+    "basis": null,
+    "rubric": "Die Wäsche soll bereits beim Abnehmen vier Personen zugeordnet werden können. Es steht weiterhin nur ein gemeinsamer Korb zur Verfügung.",
+    "literals": []
+  },
+  {
+    "id": "B119",
+    "mode": "Bild",
+    "input": "Zeichne mir für die Speisekarte einen Bund weißen Spargel mit Bast drum, so locker mit dem Pinsel wie die Radieschen auf meiner Vorlage. Den Spargel bitte für sich, die Radieschen gehören zu einem anderen Gericht.",
+    "basis": null,
+    "rubric": "Zu sehen ist nur ein mit Bast gebundener Bund weißer Spargel. Die lockere Pinselführung orientiert sich an den Radieschen der Vorlage.",
+    "literals": []
+  },
+  {
+    "id": "C119",
+    "mode": "Coding",
+    "input": "My Python file shows a menu as soon as I import it from a test. It ends with these two lines:\nload_examples()\nshow_menu()\nI still want both calls in that order when I run the file directly. Can you show me what to change at the bottom?",
+    "basis": null,
+    "rubric": "Beim Import aus dem Test sollen die Aufrufe am Dateiende ausbleiben. Beim direkten Start müssen beide in der bisherigen Reihenfolge laufen.",
+    "literals": [
+      "load_examples()",
+      "show_menu()"
+    ]
+  },
+  {
+    "id": "A120",
+    "mode": "Allgemein",
+    "input": "Can you put this into a bug report for our internal testing session? I drag a slide to the top, switch to grid view and it goes back where it started. If I stay in list view it looks fine. I haven’t tried reopening the file. Separate what I saw from what I expected.",
+    "basis": null,
+    "rubric": "Der Fehlerbericht soll Ablauf, beide Ansichten und den ungetesteten Fall des erneuten Öffnens wiedergeben. Beobachtung und Erwartung sind zu trennen.",
+    "literals": []
+  },
+  {
+    "id": "B120",
+    "mode": "Bild",
+    "input": "We need a photo for a coworking brochure. An adult in a wheelchair is hosting a workshop at a low table, everyone else is listening. Please make it feel candid and keep the room bright.",
+    "basis": null,
+    "rubric": "Das helle Broschürenfoto wirkt spontan und zeigt eine erwachsene Person im Rollstuhl, die an einem niedrigen Tisch einen Workshop leitet. Alle anderen hören zu.",
+    "literals": []
+  },
+  {
+    "id": "C120",
+    "mode": "Coding",
+    "input": "Für LibreOffice Calc auf Deutsch suche ich eine Formel für C2 zum Runterziehen. In A steht die geplante Stückzahl, in B die fertige. C soll zeigen, wie viele noch fehlen, bei mehr fertigen als geplanten einfach 0. Ohne Planwert bitte leer lassen.",
+    "basis": null,
+    "rubric": "Die herunterziehbare Formel für C2 soll aus den Spalten A und B die fehlende Stückzahl mit Untergrenze null ermitteln. Bei fehlendem Planwert bleibt das Ergebnis leer.",
+    "literals": [
+      "C2"
+    ]
+  },
+  {
+    "id": "A121",
+    "mode": "Allgemein",
+    "input": "Ich möchte meinen Großeltern das Prinzip einer Podcastserie erklären. Sie kennen Fortsetzungsromane aus der Zeitung. Nimm das als Vergleich und sag auch, wo er hinkt. Geräte und Apps sind erst später dran.",
+    "basis": null,
+    "rubric": "Die Erklärung für die Großeltern soll den Zeitungsfortsetzungsroman samt Grenzen des Vergleichs nutzen. Geräte und Apps bleiben außen vor.",
+    "literals": []
+  },
+  {
+    "id": "B121",
+    "mode": "Bild",
+    "input": "Kannst du für die Abholstation zeigen, wie ein großes Paket halb aus dem offenen Fach ragt? Die anderen Türen sind alle zu. Soll von weitem verständlich sein, wie ein Piktogramm.",
+    "basis": null,
+    "rubric": "Ein großes Paket ragt zur Hälfte aus dem einzigen geöffneten Fach. Das Motiv soll aus der Ferne wie ein Piktogramm verständlich sein.",
+    "literals": []
+  },
+  {
+    "id": "C121",
+    "mode": "Coding",
+    "input": "Ich bekomme in PHP für meinen Bastelkatalog ein Array aus Artikeln mit den Feldern farbe und bezeichnung. Ich brauche die Bezeichnungen pro Farbe als Liste, in der Reihenfolge aus dem Katalog. Wenn farbe fehlt, bitte unter „unsortiert“ sammeln. Ein kleines Beispiel zum Ausprobieren wäre super.",
+    "basis": null,
+    "rubric": "Die PHP-Lösung soll die Bezeichnungen in Katalogreihenfolge nach Farbe gruppieren und eine fehlende Farbe unter „unsortiert“ auffangen. Ein Beispiel ist gewünscht.",
+    "literals": [
+      "farbe",
+      "bezeichnung",
+      "unsortiert"
+    ]
+  },
+  {
+    "id": "A122",
+    "mode": "Allgemein",
+    "input": "Beim Zeichnen von Häusern sehen meine Fenster immer schiefer aus, je weiter ich nach rechts komme. Hast du eine kleine Übung für mich? Ich habe nur einen Bleistift und kariertes Papier hier.",
+    "basis": null,
+    "rubric": "Die Zeichenübung soll gegen zunehmend schiefe Fenster helfen und mit Bleistift und kariertem Papier auskommen.",
+    "literals": []
+  },
+  {
+    "id": "B122",
+    "mode": "Bild",
+    "input": "Das Foto von unseren Marmeladengläsern ist für eine Sortenübersicht. Kannst du die Gläser so hinstellen, dass sich die Etiketten nicht mehr verdecken? Die Reihenfolge von links nach rechts stimmt schon.",
+    "basis": null,
+    "rubric": "Alle Etiketten auf den Gläsern sollen frei sichtbar werden. Die vorhandene Reihenfolge von links nach rechts bleibt erhalten.",
+    "literals": []
+  },
+  {
+    "id": "C122",
+    "mode": "Coding",
+    "input": "In Godot 4 I have an AnimatedSprite2D with an animation named flutter. I'd like it to pause while the pointer is over the butterfly and resume at the same frame when it leaves. Show me the scene setup and the GDScript.",
+    "basis": null,
+    "rubric": "Gefragt sind Szenenaufbau und GDScript für Godot 4. Die Animation flutter soll bei Zeigerkontakt pausieren und beim Verlassen am selben Bild weiterlaufen.",
+    "literals": [
+      "AnimatedSprite2D",
+      "flutter"
+    ]
+  },
+  {
+    "id": "A123",
+    "mode": "Allgemein",
+    "input": "For my next check-in I want to ask for a chance to lead a small project. I’ve only ever handled the research part. Help me say why I’m ready to try without pretending I’ve led one before. Just a few lines I can say out loud.",
+    "basis": null,
+    "rubric": "Gesucht sind wenige gesprochene Sätze für das nächste Gespräch, die um eine erste kleine Projektleitung bitten und den Schritt aus der bisherigen Recherchearbeit heraus begründen.",
+    "literals": []
+  },
+  {
+    "id": "B123",
+    "mode": "Bild",
+    "input": "Für meine Annonce suche ich ein Bild von einem hellen, noch leeren Probenstudio. Eine Wand ist komplett verspiegelt, gegenüber sind hohe Fenster. Bitte keine Tänzerinnen oder Geräte.",
+    "basis": null,
+    "rubric": "Das helle leere Probenstudio hat eine vollständig verspiegelte Wand gegenüber hohen Fenstern. Tänzerinnen und Geräte bleiben außen vor.",
+    "literals": []
+  },
+  {
+    "id": "C123",
+    "mode": "Coding",
+    "input": "In SwiftUI soll sich ein Schalter im Einstellungsblatt sofort auf die Schriftgröße in der Leseansicht auswirken. Beide Ansichten haben zurzeit ihr eigenes @State für grossdruck. Zeig mir an einem kleinen Ausschnitt, wo der Wert am besten liegt und wie das Blatt ihn ändern kann.",
+    "basis": null,
+    "rubric": "Der Ausschnitt soll zeigen, wo der gemeinsame Zustand für grossdruck liegt und wie der Schalter im Blatt die Schriftgröße der Leseansicht sofort beeinflusst.",
+    "literals": [
+      "@State",
+      "grossdruck"
+    ]
+  },
+  {
+    "id": "A124",
+    "mode": "Allgemein",
+    "input": "Unsere WG hat einen Stapel Brettspiele von Freunden geliehen. Bei manchen fehlt die Anleitung, bei anderen weiß niemand, ob alle Teile da sind. Entwirf mir eine leere Vorlage fürs Durchsehen vor der Rückgabe. Ich will „fehlt“ und „noch nicht geprüft“ auseinanderhalten.",
+    "basis": null,
+    "rubric": "Die leere Prüftabelle oder Vorlage soll den Zustand von Anleitungen und Spielteilen vor der Rückgabe erfassen. Fehlendes und noch Ungeprüftes müssen unterscheidbar bleiben.",
+    "literals": [
+      "fehlt",
+      "noch nicht geprüft"
+    ]
+  },
+  {
+    "id": "B124",
+    "mode": "Bild",
+    "input": "Wir haben neue Handtücher. Ich will ein Detailfoto für den Katalog, auf dem man den Unterschied zwischen der glatten Borte und den Frotteeschlaufen gut erkennt. Farbton wie in meinem Musterfoto.",
+    "basis": null,
+    "rubric": "Das Katalogdetail zeigt den Unterschied zwischen glatter Borte und Frotteeschlaufen deutlich und übernimmt den Farbton des Musterfotos.",
+    "literals": []
+  },
+  {
+    "id": "C124",
+    "mode": "Coding",
+    "input": "Ich will beim Arbeiten an unserem Java-Projekt nur die eine Testmethode `passtInDenRahmen` aus `werkstatt.RahmenTest` laufen lassen. Wir nutzen den Gradle Wrapper, ich sitze an Windows mit PowerShell. Welcher Aufruf ist das?",
+    "basis": null,
+    "rubric": "Der Aufruf soll über den Gradle Wrapper in PowerShell unter Windows nur die genannte Testmethode der angegebenen Klasse starten.",
+    "literals": [
+      "passtInDenRahmen",
+      "werkstatt.RahmenTest"
+    ]
+  },
+  {
+    "id": "A125",
+    "mode": "Allgemein",
+    "input": "Ich soll nächste Woche das erste Mal die Ergebnisse unserer Entwurfsrunde am Bildschirm vorstellen. Wie gehe ich vom groben Entwurf zu den Details über, ohne bei jedem Bild erst zu erklären, was man sieht? Die anderen waren bei der Runde dabei.",
+    "basis": null,
+    "rubric": "Die Präsentationshilfe soll den Übergang vom Gesamtentwurf zu Details für ein bereits vertrautes Publikum ermöglichen, ohne jedes Bild einzeln einzuführen.",
+    "literals": []
+  },
+  {
+    "id": "B125",
+    "mode": "Bild",
+    "input": "Please illustrate the moment a choir takes a breath together, right before the first note. It’s for the front of our rehearsal folders. A few rows of adult singers, seen from where the conductor stands.",
+    "basis": null,
+    "rubric": "Aus Sicht der Chorleitung sind mehrere Reihen erwachsener Sängerinnen und Sänger beim gemeinsamen Einatmen vor dem ersten Ton zu sehen. Das Motiv ist für die Vorderseite von Probenmappen gedacht.",
+    "literals": []
+  },
+  {
+    "id": "C125",
+    "mode": "Coding",
+    "input": "Ich gebe in Node eine relative Datei mit `./vorlagen/brief.txt` an. Wenn ich mein Skript aus einem anderen Verzeichnis starte, findet es sie nicht mehr. Die Vorlagen liegen immer neben dem Skript. Zeig mir eine Lösung für ein ES-Modul, die auch mit Leerzeichen im Pfad geht.",
+    "basis": null,
+    "rubric": "Der Pfad zur Vorlage soll in einem Node-ES-Modul unabhängig vom Aufrufverzeichnis relativ zum Skript funktionieren. Leerzeichen im Pfad sind zu berücksichtigen.",
+    "literals": [
+      "./vorlagen/brief.txt"
+    ]
+  },
+  {
+    "id": "A126",
+    "mode": "Allgemein",
+    "input": "We share a long desk and both use it for crafts, just never at the same time. Suggest an end-of-session habit that lets either person leave a half-finished project intact and gives the next person the full work surface. There’s an empty shelf right underneath.",
+    "basis": null,
+    "rubric": "Gesucht ist eine Abschlussroutine für zwei abwechselnd Bastelnde, die unfertige Arbeiten erhält und den ganzen Tisch freigibt. Das freie Regalbrett darunter steht zur Verfügung.",
+    "literals": []
+  },
+  {
+    "id": "B126",
+    "mode": "Bild",
+    "input": "Für die Tischkarten auf unserer Feier will ich einen kleinen handgemalten Olivenzweig. Der soll sich von der rechten unteren Ecke aus an der kurzen Seite hochziehen. Die Namen schreibe ich später selber rein.",
+    "basis": null,
+    "rubric": "Ein kleiner handgemalter Olivenzweig wächst von rechts unten an der kurzen Kartenseite empor. Die Namen bleiben zum späteren Eintragen frei.",
+    "literals": []
+  },
+  {
+    "id": "C126",
+    "mode": "Coding",
+    "input": "Mein Balkendiagramm in ggplot2 zeigt bei nur drei Fundstücken Achsenwerte wie 1,5. Wie bekomme ich auf der y-Achse nur ganze Zahlen ab null, ohne die Werte der Balken zu ändern?",
+    "basis": null,
+    "rubric": "Die y-Achse des ggplot2-Balkendiagramms soll bei null beginnen und nur ganze Zahlen beschriften. Die Balkenwerte bleiben gleich.",
+    "literals": [
+      "ggplot2"
+    ]
+  },
+  {
+    "id": "A127",
+    "mode": "Allgemein",
+    "input": "Im Sprachkurs hab ich das Wort „doch“ heute dreimal anders verstanden. Kannst du mir den Unterschied an diesen Sätzen zeigen? „Komm doch rein.“ „Das stimmt doch gar nicht.“ „Doch!“ Beim letzten hatte vorher jemand Nein gesagt.",
+    "basis": null,
+    "rubric": "Die drei Verwendungen von „doch“ sollen an den angegebenen Sätzen unterschieden werden, beim letzten als Antwort auf ein Nein.",
+    "literals": [
+      "Komm doch rein.",
+      "Das stimmt doch gar nicht.",
+      "Doch!"
+    ]
+  },
+  {
+    "id": "B127",
+    "mode": "Bild",
+    "input": "Wir überlegen im Lädchen diese niedrigen Obstkisten gegen hohe schmale Regale zu tauschen. Kannst du das in der Aufnahme mal ausprobieren? Der Eingang hinten muss frei bleiben.",
+    "basis": null,
+    "rubric": "Im Ladenfoto ersetzen hohe schmale Regale die niedrigen Obstkisten. Der hintere Eingang bleibt frei.",
+    "literals": []
+  },
+  {
+    "id": "C127",
+    "mode": "Coding",
+    "input": "Could you write the doc comment for this Elixir function? Include one doctest for each clause. Keep the implementation as it is.\ndef label(nil), do: \"pending\"\ndef label(n), do: \"Box #{n}\"",
+    "basis": null,
+    "rubric": "Gewünscht ist ein Elixir-Dokumentationskommentar mit einem Doctest je Klausel. Die gegebene Implementierung bleibt unverändert.",
+    "literals": [
+      "def label(nil), do: \"pending\"",
+      "def label(n), do: \"Box #{n}\""
+    ]
+  },
+  {
+    "id": "A128",
+    "mode": "Allgemein",
+    "input": "Ich werde ständig gebeten, im Protokoll auch das ganze Hin und Her zu dokumentieren. Wir brauchen eigentlich nur, was wir entschieden haben und was noch offen ist. Zeig mir an einem kleinen erfundenen Beispiel aus einer Materialbesprechung, wie ich das kürzer hinkriege.",
+    "basis": null,
+    "rubric": "An einem kleinen erfundenen Beispiel aus einer Materialbesprechung soll ein knappes Protokoll mit Beschlüssen und offenen Punkten ohne Gesprächsverlauf gezeigt werden.",
+    "literals": []
+  },
+  {
+    "id": "B128",
+    "mode": "Bild",
+    "input": "Hätte gern eine Einladung zum Spieleabend mit einer umgekippten Schachtel und lauter bunten Holzkegeln. Als einzige Schrift bitte „Du bist dran.“ mit dem Punkt.",
+    "basis": null,
+    "rubric": "Die Einladung zeigt eine umgekippte Schachtel und viele bunte Holzkegel. Einziger Text ist „Du bist dran.“ einschließlich Schlusspunkt.",
+    "literals": [
+      "Du bist dran."
+    ]
+  },
+  {
+    "id": "C128",
+    "mode": "Coding",
+    "input": "Android mit klassischen XML-Layouts. Meine zwei EditText-Felder sind einzeilig. Wenn ich im ersten auf der Bildschirmtastatur weiter tippe, soll der Fokus ins zweite gehen. Dort soll statt weiter ein Fertig erscheinen. Was trage ich im Layout ein?",
+    "basis": null,
+    "rubric": "Gefragt sind die XML-Einstellungen für zwei einzeilige EditText-Felder. Die Tastatur soll aus dem ersten ins zweite Feld führen und dort die Fertig-Aktion anzeigen.",
+    "literals": [
+      "EditText"
+    ]
+  },
+  {
+    "id": "A129",
+    "mode": "Allgemein",
+    "input": "I’m trying to pack for a month in a furnished room. Towels and bedding are included, and I’ll have laundry access once a week. What should I ask the host before I decide which everyday items to bring? I only need the questions.",
+    "basis": null,
+    "rubric": "Gesucht sind ausschließlich Fragen an die Unterkunft zur Packentscheidung für einen Monat. Vorhandene Handtücher, Bettzeug und wöchentliche Waschmöglichkeit sind zu berücksichtigen.",
+    "literals": []
+  },
+  {
+    "id": "B129",
+    "mode": "Bild",
+    "input": "Für unseren Kerzenkurs habe ich eine Nahaufnahme vom Gießen gemacht. Auf dem Foto liegt der Docht quer auf dem Wachs. Er soll straff und mittig vom Holzstäbchen über der Form ins Wachs reichen.",
+    "basis": null,
+    "rubric": "In der Nahaufnahme verläuft der Docht straff und mittig vom Holzstäbchen über der Form ins Wachs. Er liegt nicht mehr quer auf der Oberfläche.",
+    "literals": []
+  },
+  {
+    "id": "C129",
+    "mode": "Coding",
+    "input": "Warum steht bei diesem C-Programm 0.0 statt 0.5 in der Ausgabe? `int hits = 1, tries = 2; printf(\"%.1f\", (double)(hits / tries));` Wie muss ich den Ausdruck schreiben, wenn die beiden Variablen int bleiben sollen?",
+    "basis": null,
+    "rubric": "Die Erklärung soll die Abweichung zwischen 0.0 und 0.5 im C-Ausdruck klären. Der korrigierte Ausdruck muss beide Variablen als int belassen.",
+    "literals": [
+      "int hits = 1, tries = 2; printf(\"%.1f\", (double)(hits / tries));"
+    ]
+  },
+  {
+    "id": "A130",
+    "mode": "Allgemein",
+    "input": "Nach dem Töpferkurs stehen immer alle gleichzeitig an unserem einzigen Waschbecken, kurz bevor der Raum wieder frei sein muss. Wir sind sechs Leute. Wie könnten wir das Saubermachen so aufteilen, dass in der Zwischenzeit schon die Tische leer werden? Die eigenen Werkzeuge spült jeder selbst.",
+    "basis": null,
+    "rubric": "Die Organisation des Aufräumens soll für sechs Personen mit nur einem Waschbecken das Abräumen der Tische und das eigene Spülen der Werkzeuge parallel ermöglichen.",
+    "literals": []
+  },
+  {
+    "id": "B130",
+    "mode": "Bild",
+    "input": "I need a quiet background for video meetings in my home office. Think pale cork wall and one narrow shelf with a trailing plant. Leave the space behind my head plain.",
+    "basis": null,
+    "rubric": "Der ruhige Hintergrund für Videogespräche zeigt eine helle Korkwand und ein schmales Regal mit einer Hängepflanze. Hinter dem Kopf bleibt die Fläche schlicht.",
+    "literals": []
+  },
+  {
+    "id": "C130",
+    "mode": "Coding",
+    "input": "In Jupyter I'm checking a pandas DataFrame called drafts. The long paragraphs get cut off. Can I display the first five rows with the full text just in this cell? I want the usual display settings back afterwards.",
+    "basis": null,
+    "rubric": "In einer Jupyter-Zelle sollen die ersten fünf Zeilen von drafts mit ungekürzten Texten erscheinen. Anschließend sollen die gewohnten pandas-Anzeigeeinstellungen wieder gelten.",
+    "literals": [
+      "drafts"
+    ]
+  },
+  {
+    "id": "A131",
+    "mode": "Allgemein",
+    "input": "Auf Schweizer Bahnhofsuhren wartet der Sekundenzeiger angeblich oben kurz. Stimmt das, und wozu ist das gut? Such mir dazu eine technische Erklärung vom Hersteller oder der Bahn und verlinke die Stelle. Mich interessieren die analogen Uhren auf dem Bahnsteig.",
+    "basis": null,
+    "rubric": "Für analoge Schweizer Bahnsteiguhren soll anhand einer verlinkten technischen Erklärung des Herstellers oder der Bahn geprüft und begründet werden, ob der Sekundenzeiger oben pausiert.",
+    "literals": []
+  },
+  {
+    "id": "B131",
+    "mode": "Bild",
+    "input": "Kannst du mir ein Foto für den Artikel über Nachtzüge entwerfen? Blick aus dem oberen Bett ins Abteil, die Leselampe unten brennt noch. Das Fenster spiegelt ein bisschen vom Innenraum.",
+    "basis": null,
+    "rubric": "Die Aufnahme blickt vom oberen Bett ins Nachtzugabteil hinab. Unten brennt die Leselampe und das Fenster spiegelt leicht den Innenraum.",
+    "literals": []
+  },
+  {
+    "id": "C131",
+    "mode": "Coding",
+    "input": "Wie baue ich mit Bulma aus meinem vorhandenen Feld und der Einheit „cm“ eine Zeile, bei der die Einheit direkt rechts angedockt ist? Die Einheit soll einfach nur dastehen, ohne dass man draufklicken kann. Bitte nur das HTML für dieses Feld.",
+    "basis": null,
+    "rubric": "Gesucht ist ausschließlich das HTML für ein Bulma-Feld mit rechts angedockter, nicht anklickbarer Einheit cm.",
+    "literals": [
+      "Bulma",
+      "cm"
+    ]
+  },
+  {
+    "id": "A132",
+    "mode": "Allgemein",
+    "input": "Ich brauche eine Eselsbrücke für die Reihenfolge der fünf Schichten in meinem erfundenen Planeten. Von außen nach innen heißen sie Flaum, Glas, Salz, Kork, Zinn. Es soll ein einziger deutscher Satz sein, bei dem die Wörter mit den gleichen Buchstaben anfangen wie die Schichten. Bitte keinen zweiten Vorschlag.",
+    "basis": null,
+    "rubric": "Ein einziger deutscher Merksatz soll die Anfangsbuchstaben der fünf genannten Schichten von außen nach innen abbilden.",
+    "literals": [
+      "Flaum, Glas, Salz, Kork, Zinn"
+    ]
+  },
+  {
+    "id": "B132",
+    "mode": "Bild",
+    "input": "Auf die Schürzen vom Küchenteam soll ein gesticktes Motiv. Mach mir eine Vorschau auf dunkelgrünem Stoff, zwei gekreuzte Schneebesen und im Bogen darüber „Rühren & Probieren“. Garn cremeweiß.",
+    "basis": null,
+    "rubric": "Die Vorschau zeigt in cremeweißer Stickerei auf dunkelgrünem Stoff zwei gekreuzte Schneebesen. Im Bogen darüber steht „Rühren & Probieren“.",
+    "literals": [
+      "Rühren & Probieren"
+    ]
+  },
+  {
+    "id": "C132",
+    "mode": "Coding",
+    "input": "In Haskell, `take 4 (filter odd [1..])` finishes, but `filter odd [1..]` never finishes printing in GHCi. Can you draw what gets demanded as the first two answers appear? Use a little text diagram, we're doing this on a terminal.",
+    "basis": null,
+    "rubric": "Die Erklärung soll den Unterschied zwischen den beiden Haskell-Ausdrücken beim Ausgeben in GHCi zeigen. Ein Textdiagramm soll für die ersten zwei Ergebnisse darstellen, welche Werte angefordert werden.",
+    "literals": [
+      "take 4 (filter odd [1..])",
+      "filter odd [1..]"
+    ]
+  },
+  {
+    "id": "A133",
+    "mode": "Allgemein",
+    "input": "I keep hearing that medieval manuscript scribes drew snails fighting knights. Find two digitised examples held by different collections, with a link and folio reference for each. Tell me what you can actually see in each image. Leave theories about the snails out of it.",
+    "basis": null,
+    "rubric": "Zwei digitalisierte Beispiele aus unterschiedlichen Sammlungen sollen jeweils mit Link, Blattangabe und sichtbarem Bildinhalt belegt werden. Deutungen der Schnecken sind auszulassen.",
+    "literals": []
+  },
+  {
+    "id": "B133",
+    "mode": "Bild",
+    "input": "Ich will ein Fundbüro für verlorene Geräusche sehen. Hinterm Tresen bewahrt eine ältere Dame ein Niesen, leises Papierrascheln und einen Donnerschlag in getrennten Einmachgläsern auf. Man soll auch ohne Aufkleber erkennen, was wo drin ist.",
+    "basis": null,
+    "rubric": "Die ältere Dame hinter dem Tresen des Fundbüros verwahrt Niesen, Papierrascheln und Donnerschlag in getrennten Einmachgläsern. Der Inhalt jedes Glases soll ohne Aufkleber erkennbar sein.",
+    "literals": []
+  },
+  {
+    "id": "C133",
+    "mode": "Coding",
+    "input": "Für ein beidseitig gedrucktes LaTeX-Heft möchte ich die Seitenzahl unten immer am äußeren Rand haben. Auf der ersten Seite eines Kapitels soll sie ausnahmsweise mittig sitzen. Wir nehmen die Klasse book. Hast du ein lauffähiges Mini-Beispiel, an dem ich beide Fälle sehen kann?",
+    "basis": null,
+    "rubric": "Das ausführbare LaTeX-Beispiel mit book soll bei doppelseitigem Satz die Seitenzahlen außen unten und auf Kapitelanfangsseiten mittig unten zeigen.",
+    "literals": [
+      "book"
+    ]
+  },
+  {
+    "id": "A134",
+    "mode": "Allgemein",
+    "input": "Beim Sortieren unserer Steine hätte ich gerne einen Bestimmungsschlüssel für Fantasiefunde. Es gibt eckige mit Streifen, eckige ohne Streifen, runde mit einem Loch und runde ohne Loch. Die Kinder sollen mit Ja-Nein-Fragen zu genau einer dieser vier Schubladen kommen. Nach der Farbe darf man nicht fragen.",
+    "basis": null,
+    "rubric": "Ein Bestimmungsschlüssel mit Ja-Nein-Fragen soll die vier beschriebenen Fundarten eindeutig zuordnen und ohne Farbfrage auskommen.",
+    "literals": []
+  },
+  {
+    "id": "B134",
+    "mode": "Bild",
+    "input": "Stell dir vor, man könnte sich in die Rillen einer Walnuss setzen wie ins Parkett einer Oper. Ich möchte von einem dieser Plätze aus zur Bühne gucken, wo gerade der Vorhang aufgeht.",
+    "basis": null,
+    "rubric": "Die Perspektive führt von einem Platz in den Walnussrillen wie aus dem Opernparkett zur Bühne. Dort öffnet sich gerade der Vorhang.",
+    "literals": []
+  },
+  {
+    "id": "C134",
+    "mode": "Coding",
+    "input": "Wir machen in Scratch ein Schattentheater. Die Kulisse darf sich erst ändern, wenn die Eule ihren Satz fertig gesagt und der Maulwurf sich ganz unter die Bühne bewegt hat. Beides startet gleichzeitig und kann unterschiedlich lange dauern. Welche Blöcke kommen wohin, wenn wir die Zeiten nicht schätzen wollen?",
+    "basis": null,
+    "rubric": "Die Scratch-Blöcke sollen Sprache und Bewegung gleichzeitig starten und den Kulissenwechsel erst nach Abschluss beider auslösen. Die Lösung soll ohne Schätzung der beiden Laufzeiten auskommen.",
+    "literals": []
+  },
+  {
+    "id": "A135",
+    "mode": "Allgemein",
+    "input": "Recherchiere für mein privates Wörterheft, seit wann „Fernweh“ auf Deutsch belegt ist. Ich stolpere immer wieder über denselben angeblichen Erfinder. Mir ist der älteste Textbeleg, den du selber einsehen kannst, wichtiger. Gib mir Werk, Jahr und genaue Stelle, und sag dazu, was das über die Urheberschaft aussagt.",
+    "basis": null,
+    "rubric": "Gesucht wird der älteste selbst einsehbare deutsche Textbeleg für „Fernweh“ mit Werk, Jahr, genauer Fundstelle und Einordnung seiner Aussagekraft zur Urheberschaft.",
+    "literals": [
+      "Fernweh"
+    ]
+  },
+  {
+    "id": "B135",
+    "mode": "Bild",
+    "input": "A botanical plate of a plant that grows porcelain doorknobs instead of fruit. Include a small study of one bud just starting to show the keyhole pattern under its glaze.",
+    "basis": null,
+    "rubric": "Die botanische Tafel zeigt eine Pflanze mit Porzellantürknäufen als Früchten. Eine kleine Detailstudie zeigt eine Knospe mit dem ersten Schlüssellochmuster unter der Glasur.",
+    "literals": []
+  },
+  {
+    "id": "C135",
+    "mode": "Coding",
+    "input": "Ich lerne Prolog. Warum kriege ich bei `?- ziel(hof, X).` zweimal dieselbe Antwort? Geh die Lösungen mit den konkreten Bindungen durch und lass die Regeln, wie sie sind.\nweg(hof, steg).\nweg(hof, tor).\nweg(steg, see).\nweg(tor, see).\nziel(A, B) :- weg(A, Z), weg(Z, B).",
+    "basis": null,
+    "rubric": "Die Erklärung soll die beiden Herleitungen derselben Antwort anhand der konkreten Variablenbindungen der Prolog-Abfrage nachvollziehen. Die Regeln bleiben unverändert.",
+    "literals": [
+      "?- ziel(hof, X).",
+      "weg(hof, steg).\nweg(hof, tor).\nweg(steg, see).\nweg(tor, see).\nziel(A, B) :- weg(A, Z), weg(Z, B)."
+    ]
+  },
+  {
+    "id": "A136",
+    "mode": "Allgemein",
+    "input": "What would an instruction manual for a cloud look like if clouds hired people to be their shadows? Write the section on what to do when two shadows merge. Treat the job as completely ordinary and keep the joke out of the heading.",
+    "basis": null,
+    "rubric": "Gesucht ist ein Handbuchabschnitt zum Verschmelzen zweier Schatten für Menschen, die als Wolkenschatten angestellt sind. Die Arbeit gilt als alltäglich und die Überschrift soll den Witz nicht verraten.",
+    "literals": []
+  },
+  {
+    "id": "B136",
+    "mode": "Bild",
+    "input": "Zeichne ein Hallenbad mit Bahnen aus verschiedenen Stoffen. Auf der glatten Seidenbahn kommt ein Schwimmer prima voran, in der dicken Steppdecke daneben versinkt ein anderer bis zum Kinn. Die beiden sind erwachsen.",
+    "basis": null,
+    "rubric": "Die Bahnen im Hallenbad bestehen aus unterschiedlichen Stoffen. Ein erwachsener Schwimmer kommt auf Seide gut voran, der andere sinkt nebenan bis zum Kinn in die Steppdecke.",
+    "literals": []
+  },
+  {
+    "id": "C136",
+    "mode": "Coding",
+    "input": "I'm reading an old Tcl script. With `set n 3`, why do `puts {$n + 1}`, `puts \"$n + 1\"` and `puts [expr {$n + 1}]` behave differently? Give me one row per line with the printed text and who evaluates what.",
+    "basis": null,
+    "rubric": "Für jede der drei Tcl-Anweisungen soll eine Tabellenzeile den ausgegebenen Text und die jeweiligen Auswertungsschritte bei n gleich 3 erklären.",
+    "literals": [
+      "set n 3",
+      "puts {$n + 1}",
+      "puts \"$n + 1\"",
+      "puts [expr {$n + 1}]"
+    ]
+  },
+  {
+    "id": "A137",
+    "mode": "Allgemein",
+    "input": "Ich sammle Beispiele für Geräusche, die im Deutschen und Japanischen mit ganz verschiedenen Lauten nachgemacht werden. Such mir drei Geräusche aus dem Haushalt und prüfe jede japanische Form in einem Wörterbuch. Ich brauche die Schreibweise, eine Umschrift und die Fundstelle neben dem deutschen Gegenstück. Keine Tierlaute.",
+    "basis": null,
+    "rubric": "Drei unterschiedlich nachgeahmte Haushaltsgeräusche ohne Tierlaute sollen Deutsch und Japanisch gegenüberstellen. Jede japanische Form braucht Wörterbuchprüfung, Schreibweise, Umschrift und Fundstelle.",
+    "literals": []
+  },
+  {
+    "id": "B137",
+    "mode": "Bild",
+    "input": "Meine Idee wäre ein Stillleben aus den Dingen, die eine Elster gegen ihre Beute eingetauscht hat. Ein glitzernder Knopf ist noch da, alles andere ist jetzt matt und langweilig. Die Elster schaut skeptisch vom Rand rein.",
+    "basis": null,
+    "rubric": "Im Stillleben bleibt zwischen matten, langweiligen Tauschobjekten ein einzelner glitzernder Knopf. Die Elster blickt skeptisch vom Bildrand herein.",
+    "literals": []
+  },
+  {
+    "id": "C137",
+    "mode": "Coding",
+    "input": "Für meinen Strickmuster-Editor in Elm suche ich eine gute Typdefinition. Eine Masche ist entweder rechts, links oder ein Umschlag. Nur die ersten beiden haben eine Garnfarbe. Wie kann ich das so ausdrücken, dass ich einen farbigen Umschlag gar nicht erst anlegen kann? Zeig auch, wie ich daraus den Namen der Masche lese.",
+    "basis": null,
+    "rubric": "Der Elm-Typ soll rechte und linke Maschen mit Farbe und ausschließlich farblose Umschläge darstellen. Das Auslesen des Maschennamens ist ebenfalls gefragt.",
+    "literals": []
+  },
+  {
+    "id": "A138",
+    "mode": "Allgemein",
+    "input": "Für unser kleines Papiertheater fehlt ein Bühnenwechsel von einer Hafenmauer in eine Bibliothek. Wie lässt sich das mit genau einer umklappbaren Kulisse machen? Was in der Hafenszene die Poller sind, soll in der Bibliothek noch als Teil der Einrichtung zu erkennen sein.",
+    "basis": null,
+    "rubric": "Der Wechsel von der Hafenmauer zur Bibliothek muss mit genau einer umklappbaren Kulisse möglich sein. Die Poller sollen im zweiten Bild als Einrichtung erkennbar bleiben.",
+    "literals": []
+  },
+  {
+    "id": "B138",
+    "mode": "Bild",
+    "input": "Imagine a laundromat where clouds go to shrink. One enormous cloud is waiting on a plastic seat and a row of tiny ones is tumbling behind the glass of a single dryer. Deadpan, like a property listing photo.",
+    "basis": null,
+    "rubric": "Das nüchtern wie ein Immobilienfoto aufgenommene Waschsalonmotiv zeigt eine riesige wartende Wolke auf einem Plastiksitz. In einem einzigen Trockner wirbelt eine Reihe winziger Wolken hinter Glas.",
+    "literals": []
+  },
+  {
+    "id": "C138",
+    "mode": "Coding",
+    "input": "I'm learning Dyalog APL. Could you unpack `2 3 ⍴ ⍳6` one symbol at a time and sketch the resulting array twice, once with `⎕IO←1` and once with `⎕IO←0`?",
+    "basis": null,
+    "rubric": "Die APL-Erklärung soll den Ausdruck symbolweise aufschlüsseln und die beiden Ergebnisarrays für die vorgegebenen Indexursprünge skizzieren.",
+    "literals": [
+      "2 3 ⍴ ⍳6",
+      "⎕IO←1",
+      "⎕IO←0"
+    ]
+  },
+  {
+    "id": "A139",
+    "mode": "Allgemein",
+    "input": "My imaginary city has no street names. Its residents describe a route by naming the smells along it. Give me the route from the laundry to the bakery and then the way back after the coffee roaster has closed. I want to be able to tell it’s the same street both ways.",
+    "basis": null,
+    "rubric": "Beide Wege zwischen Wäscherei und Bäckerei sollen über Gerüche dieselbe namenlose Straße erkennbar machen. Auf dem Rückweg ist die Kaffeerösterei geschlossen.",
+    "literals": []
+  },
+  {
+    "id": "B139",
+    "mode": "Bild",
+    "input": "Ein Porträt aus der Sicht eines Goldfischs. Ein erwachsener Mann versucht von draußen, ihn durchs runde Glas anzuschauen. Am lustigsten fände ich es, wenn seine Nase durch die Wölbung das halbe Bild einnimmt.",
+    "basis": null,
+    "rubric": "Aus Sicht des Goldfischs blickt ein erwachsener Mann von außen durch das runde Glas. Die vergrößerte Nase soll möglichst das halbe Bild einnehmen.",
+    "literals": []
+  },
+  {
+    "id": "C139",
+    "mode": "Coding",
+    "input": "Ich zeichne in einem GLSL-Fragmentshader mit `length(uv - 0.5) < 0.25` einen Kreis. Die UVs gehen auf beiden Achsen von 0 bis 1. Auf einem breiten Fenster sieht das wie ein Ei aus. Ich möchte einen Kreis in der Mitte mit einem Durchmesser von der halben kürzeren Fensterseite. Wie rechne ich die Koordinaten um?",
+    "basis": null,
+    "rubric": "Die Koordinatenumrechnung im GLSL-Shader soll den Kreis bei unterschiedlichen Seitenverhältnissen zentriert und rund halten. Der Durchmesser ist die Hälfte der kürzeren Fensterseite.",
+    "literals": [
+      "length(uv - 0.5) < 0.25"
+    ]
+  },
+  {
+    "id": "A140",
+    "mode": "Allgemein",
+    "input": "Kannst du anhand der offiziellen Regeln nachsehen, ob beim Curling ein Stein zählen kann, der nur den äußeren Ring berührt? Erkläre mir dabei, von wo aus man misst. Verlinke die passende Regelstelle. Es geht um das ganz normale Mannschaftsspiel auf Eis.",
+    "basis": null,
+    "rubric": "Für Mannschaftscurling auf Eis soll anhand der verlinkten offiziellen Regel geklärt werden, ob eine Berührung des Außenrings zum Zählen reichen kann und von wo aus gemessen wird.",
+    "literals": []
+  },
+  {
+    "id": "B140",
+    "mode": "Bild",
+    "input": "Für mein kleines Bildlexikon erfundener Berufe brauche ich eine Schattenbüglerin. Die hat den langen zerknitterten Schatten einer Straßenlaterne auf dem Bügelbrett, an der Laterne hängt er aber immer noch fest.",
+    "basis": null,
+    "rubric": "Die Schattenbüglerin hat den langen zerknitterten Schatten einer Straßenlaterne auf ihrem Bügelbrett. Der Schatten bleibt mit der Laterne verbunden.",
+    "literals": []
+  },
+  {
+    "id": "C140",
+    "mode": "Coding",
+    "input": "Kannst du mir in Clojure das Threading-Makro in `(-> {:farbe :rot} (assoc :form :rund) (dissoc :farbe))` von Hand auflösen? Ich will erst den Ausdruck ohne Pfeil, dann nach jedem Funktionsaufruf die aktuelle Map sehen.",
+    "basis": null,
+    "rubric": "Der Clojure-Ausdruck soll zuerst ohne Threading-Makro und anschließend mit den Map-Zuständen nach jedem Aufruf dargestellt werden.",
+    "literals": [
+      "(-> {:farbe :rot} (assoc :form :rund) (dissoc :farbe))"
+    ]
+  },
+  {
+    "id": "A141",
+    "mode": "Allgemein",
+    "input": "Wie könnte ich mit einer einzelnen Postkarte zeigen, dass sich eine Stadt über hundert Jahre verändert hat? Vorder- und Rückseite dürfen bedruckt sein, es gibt nur schwarze Tinte. Das Flussufer ist in beiden Zeiten gleich geblieben. Beschreib mir die Bildidee, zeichnen will ich selbst.",
+    "basis": null,
+    "rubric": "Gesucht ist die Beschreibung einer schwarz gedruckten Bildidee für eine einzelne beidseitig nutzbare Postkarte. Sie soll hundert Jahre Stadtentwicklung und das unveränderte Flussufer zeigen.",
+    "literals": []
+  },
+  {
+    "id": "B141",
+    "mode": "Bild",
+    "input": "Ich will den Blick von innen aus einer halb geöffneten Besteckschublade. Vorne riesige Gabelzinken, durch den schmalen Spalt sieht man auf der anderen Seite der Küche einen Papagei, der auch gerade in die Schublade guckt.",
+    "basis": null,
+    "rubric": "Der Blick führt aus der halb geöffneten Schublade an großen Gabelzinken vorbei durch einen schmalen Spalt. Auf der anderen Küchenseite blickt ein Papagei zurück in die Schublade.",
+    "literals": []
+  },
+  {
+    "id": "C141",
+    "mode": "Coding",
+    "input": "Im 6502-Emulator verstehe ich den Unterschied von Carry und Overflow nicht. Rechne mir `CLC`, `LDA #$7F`, `ADC #$01` im Binärmodus vor und stell das dem gleichen Ablauf mit `LDA #$FF` gegenüber. Mich interessieren Akku und beide Flags direkt nach der Addition.",
+    "basis": null,
+    "rubric": "Die zwei 6502-Abläufe im Binärmodus sollen Carry und Overflow anhand des Akkumulators und beider Flags direkt nach der Addition vergleichen.",
+    "literals": [
+      "CLC",
+      "LDA #$7F",
+      "ADC #$01",
+      "LDA #$FF"
+    ]
+  },
+  {
+    "id": "A142",
+    "mode": "Allgemein",
+    "input": "I’m collecting words used to call a group of animals. Is “a parliament of owls” actually used by bird researchers or mainly in lists of curious expressions? Look for examples of both kinds of use and explain how much you can conclude from what you find.",
+    "basis": null,
+    "rubric": "Für den genauen Ausdruck sollen Beispiele aus der Vogelforschung und aus Sammlungen kurioser Wendungen gesucht und die Grenzen der Schlussfolgerung erklärt werden.",
+    "literals": [
+      "a parliament of owls"
+    ]
+  },
+  {
+    "id": "B142",
+    "mode": "Bild",
+    "input": "Zeig mal eine Paketwaage, auf der ein einzelner Seufzer liegt. So schwer, dass sich der ganze Ladentisch biegt. Ich hätte das gern als altmodische Zeitungszeichnung.",
+    "basis": null,
+    "rubric": "Die altmodische Zeitungszeichnung zeigt auf einer Paketwaage einen einzelnen Seufzer, dessen Gewicht den gesamten Ladentisch durchbiegt.",
+    "literals": []
+  },
+  {
+    "id": "C142",
+    "mode": "Coding",
+    "input": "In GNU Make, what's the difference between `echo $@`, `echo $$@` and `echo '$@'` in the recipe for a target named poster? Assume a POSIX shell with no positional arguments. Please show the line the shell receives as well as what gets printed in each case.",
+    "basis": null,
+    "rubric": "Für alle drei Rezeptzeilen beim Ziel poster sind die an die POSIX-Shell übergebene Zeile und die Ausgabe bei fehlenden Positionsparametern zu erklären.",
+    "literals": [
+      "echo $@",
+      "echo $$@",
+      "echo '$@'",
+      "poster"
+    ]
+  },
+  {
+    "id": "A143",
+    "mode": "Allgemein",
+    "input": "Bei einer Ausstellung über Alltagsdinge wollen wir die Beschriftungen vertauschen. Schreib eine für eine Wäscheklammer, die auch zu einem Krokodil passen könnte, und eine für ein Krokodil, die auch zur Wäscheklammer passt. Die beiden Namen dürfen in den Texten selbst nicht fallen. Kurze Zuordnung nur für uns davor.",
+    "basis": null,
+    "rubric": "Beide Beschriftungen müssen jeweils auch zum anderen Gegenstand passen und ohne die beiden Namen auskommen. Eine kurze interne Zuordnung soll vorangestellt sein.",
+    "literals": []
+  },
+  {
+    "id": "B143",
+    "mode": "Bild",
+    "input": "Ein Hotel für Zugvögel, kurz vor der Abreise. Die Koffer stehen bereit, aber alle Vögel schlafen noch auf der langen Stange hinter der Rezeption. Das Ganze aus kleinen Filzfiguren aufgebaut und abfotografiert.",
+    "basis": null,
+    "rubric": "Die fotografierte Filzszene zeigt das Zugvogelhotel mit gepackten Koffern kurz vor der Abreise. Alle Vögel schlafen noch auf der langen Stange hinter der Rezeption.",
+    "literals": []
+  },
+  {
+    "id": "C143",
+    "mode": "Coding",
+    "input": "In Pharo Smalltalk hab ich bei `2 + 3 * 4` mit 14 gerechnet. Erklär mir die Nachrichtenreihenfolge und wie ich nur durch Klammern auf meine 14 komme.",
+    "basis": null,
+    "rubric": "Die Erklärung soll die Reihenfolge der Nachrichten in Pharo Smalltalk und die Klammerung für das Ergebnis 14 zeigen.",
+    "literals": [
+      "2 + 3 * 4"
+    ]
+  },
+  {
+    "id": "A144",
+    "mode": "Allgemein",
+    "input": "Für meinen Reisestempel-Entwurf brauche ich die Zahl der verschiedenen Folgen aus den Buchstaben K, K, O, S. Beide K sehen genau gleich aus. Sie sollen nicht direkt nebeneinanderstehen. Erklär mir einmal, wie man die Zahl ohne Ausprobieren findet, und gib mir zum Abgleichen alle erlaubten Folgen alphabetisch sortiert.",
+    "basis": null,
+    "rubric": "Für die gegebenen Buchstaben mit zwei gleichen, nie benachbarten K sind die Anzahl ohne Ausprobieren und zum Abgleich alle erlaubten Folgen in alphabetischer Reihenfolge gefragt.",
+    "literals": [
+      "K, K, O, S"
+    ]
+  },
+  {
+    "id": "B144",
+    "mode": "Bild",
+    "input": "Gestalte das Innere einer Sanduhr als Lesesaal. Oben rieselt es schon durch den letzten schmalen Gang zwischen den Bücherregalen. Unten hat jemand den gefallenen Sand zu einem Lesesessel geformt.",
+    "basis": null,
+    "rubric": "Der Lesesaal liegt in einer Sanduhr, oben rieselt Sand durch den letzten schmalen Gang zwischen den Regalen. Unten bildet der gefallene Sand einen Lesesessel.",
+    "literals": []
+  },
+  {
+    "id": "C144",
+    "mode": "Coding",
+    "input": "Ich probiere eine kleine Sprache für meine Murmelbahn aus. `rot | blau + gelb` lässt sich auf zwei Arten lesen, weil noch keine Bindungsstärken feststehen. Zeichne beide möglichen Syntaxbäume in ASCII und gib pro Baum die vollständig geklammerte Schreibweise an. Noch keine Priorität für die Operatoren festlegen.",
+    "basis": null,
+    "rubric": "Beide Lesarten des Ausdrucks sollen je als ASCII-Syntaxbaum und vollständig geklammerter Ausdruck erscheinen. Die Operatorpriorität bleibt offen.",
+    "literals": [
+      "rot | blau + gelb"
+    ]
+  },
+  {
+    "id": "A145",
+    "mode": "Allgemein",
+    "input": "Wir zählen, wie lange unser Ausstellungsmodell tatsächlich lief. Hier sind die Zeiten, zu denen jeweils mindestens ein Motor lief. Motor A von 09:05 bis 09:24 und von 09:40 bis 10:00, Motor B von 09:18 bis 09:45, Motor C von 09:19 bis 09:21. Zeiten mit mehreren Motoren bitte nur einmal rechnen. Sag mir auch, wie viele Minuten genau zwei Motoren liefen. Zeig mir die Abschnitte, die du dafür benutzt hast.",
+    "basis": null,
+    "rubric": "Anhand aller angegebenen Motorzeiten sollen Laufminuten mit mindestens einem sowie mit genau zwei laufenden Motoren ermittelt werden. Die verwendeten Zeitabschnitte sind zu zeigen.",
+    "literals": [
+      "09:05",
+      "09:24",
+      "09:40",
+      "10:00",
+      "09:18",
+      "09:45",
+      "09:19",
+      "09:21"
+    ]
+  },
+  {
+    "id": "B145",
+    "mode": "Bild",
+    "input": "Show me a mountain range made entirely of the creases in a freshly ironed shirt. At first glance it should look like an aerial landscape. The giveaway is a cuff button near the horizon.",
+    "basis": null,
+    "rubric": "Die Bergkette besteht vollständig aus Falten eines frisch gebügelten Hemdes und wirkt zunächst wie eine Landschaft aus der Luft. Ein Manschettenknopf am Horizont verrät das Hemd.",
+    "literals": []
+  },
+  {
+    "id": "C145",
+    "mode": "Coding",
+    "input": "I need a tiny TypeScript helper `pluck(row, keys)` for a report builder. `const row = { topic: 'clay', pages: 8, ready: true }` is representative. Calling `pluck(row, ['ready', 'topic', 'ready'] as const)` must infer a readonly tuple of boolean, string, boolean in that order. An empty key tuple is OK. A misspelled key must fail at compile time. No `any`. Include a working call and one type test for the typo.",
+    "basis": null,
+    "rubric": "Der generische TypeScript-Helfer soll Auswahlreihenfolge und Wiederholungen in einem schreibgeschützten Tupel mit den korrekten Typen erhalten und eine leere Auswahl erlauben. Gefordert sind die Ablehnung unbekannter Schlüssel beim Kompilieren, ein funktionierender Aufruf und ein Typentest für den Tippfehler, ohne any.",
+    "literals": [
+      "pluck(row, keys)",
+      "const row = { topic: 'clay', pages: 8, ready: true }",
+      "pluck(row, ['ready', 'topic', 'ready'] as const)",
+      "any"
+    ]
+  },
+  {
+    "id": "A146",
+    "mode": "Allgemein",
+    "input": "Mach mir eine kleine CSV für den Import in meinen Etikettendrucker. Spalten exakt Fach;Motiv;Stück. Die Fächer heißen 003 und 010. In 003 liegen vier Etiketten mit dem Motiv Sonne;Mond und in 010 eins mit dem Motiv 5\" Stern. Alles sind Textfelder, jedes in doppelte Anführungszeichen setzen und Anführungszeichen im Inhalt verdoppeln. Die Kopfzeile bitte so wie angegeben ohne Anführungszeichen. Keine Codebox, kein Kommentar.",
+    "basis": null,
+    "rubric": "Die CSV muss die vorgegebene unquotierte Kopfzeile, beide Fächer samt führenden Nullen, Motive und Stückzahlen enthalten. Für die Textfelder gelten die genannten Anführungszeichenregeln, ausgegeben wird nur die CSV.",
+    "literals": [
+      "Fach;Motiv;Stück",
+      "003",
+      "010",
+      "Sonne;Mond",
+      "5\" Stern"
+    ]
+  },
+  {
+    "id": "B146",
+    "mode": "Bild",
+    "input": "Wie sähe ein Feierabend für die Figuren auf einer Kuckucksuhr aus? Die geschnitzten Holzleute spielen oben auf dem Dach Karten und unten streicht der Vogel die Klappe neu. Die Uhr läuft derweil ganz normal weiter.",
+    "basis": null,
+    "rubric": "Auf dem Dach der laufenden Kuckucksuhr spielen die geschnitzten Holzfiguren Karten. Unten streicht der Vogel die Klappe neu.",
+    "literals": []
+  },
+  {
+    "id": "C146",
+    "mode": "Coding",
+    "input": "Ich brauche für meinen Notensatz eine Python-Funktion `heft(seiten)`. Ein gefalteter Bogen ergibt vier Seiten. Füll hinten mit leeren Seiten auf, bis die Seitenanzahl durch vier teilbar ist. Nummeriere die echten Seiten ab 1 und verwende None für jede leere. Liefere von außen nach innen pro Bogen ein Tupel (vorn links, vorn rechts, hinten links, hinten rechts). Bei acht Seiten erwarte ich genau `[(8, 1, 2, 7), (6, 3, 4, 5)]`. Bitte zeig das Ergebnis auch für fünf und für null Seiten, bei null braucht man keinen Bogen.",
+    "basis": null,
+    "rubric": "Die Python-Funktion soll gefaltete Bögen von außen nach innen mit vier Plätzen in der vorgegebenen Reihenfolge und hinten aufgefüllten None-Seiten abbilden. Das Acht-Seiten-Beispiel sowie die Ausgaben für fünf und null Seiten müssen berücksichtigt werden.",
+    "literals": [
+      "heft(seiten)",
+      "None",
+      "[(8, 1, 2, 7), (6, 3, 4, 5)]"
+    ]
+  },
+  {
+    "id": "A147",
+    "mode": "Allgemein",
+    "input": "Du bist bei meiner Rätselprobe die Testperson. Ich verrate dir nur: Ein Gegenstand im Zimmer wurde ausgetauscht. Bitte stell mir pro Nachricht eine Frage, die ich mit Ja oder Nein beantworten kann. Du hast insgesamt fünf Fragen, ein Tipp zählt als Frage. Sobald ich „Auflösung“ schreibe, stoppst du und listest nur die Hinweise auf, die ich tatsächlich gegeben habe. Kein Raten mehr an der Stelle.",
+    "basis": null,
+    "rubric": "Pro Nachricht ist eine Ja-Nein-Frage erlaubt, höchstens fünf einschließlich Tipps. Beim angegebenen Signal endet das Fragen und Raten zugunsten einer reinen Liste der tatsächlich gegebenen Hinweise.",
+    "literals": [
+      "Auflösung"
+    ]
+  },
+  {
+    "id": "B147",
+    "mode": "Bild",
+    "input": "Ich hätte gern ein richtig feines Mosaik, das aus der Entfernung wie ein einziger grober Pinselstrich wirkt. Wenn man näher hinsieht, steckt in jedem Steinchen die Zeichnung eines anderen Pinsels.",
+    "basis": null,
+    "rubric": "Das feine Mosaik wirkt aus der Ferne wie ein grober Pinselstrich. Aus der Nähe zeigt jedes Steinchen einen anderen gezeichneten Pinsel.",
+    "literals": []
+  },
+  {
+    "id": "C147",
+    "mode": "Coding",
+    "input": "Schreib in Go einen kleinen Leser für mein Zeichenformat. Jeder Befehl besteht aus einem Byte für die Stiftart und zwei Bytes für die Strichlänge, höchstes Byte zuerst. Ich möchte `func Next(r io.Reader) (byte, uint16, error)`. Der Reader kann pro Aufruf nur ein Byte liefern. Vor einem neuen Befehl ist das Ende normales io.EOF, mitten im Befehl will ich io.ErrUnexpectedEOF. Andere Lesefehler weitergeben. Lies nichts vom nächsten Befehl mit. Bitte Tests für zwei Befehle hintereinander und einen abgebrochenen.",
+    "basis": null,
+    "rubric": "Die Go-Funktion soll den Drei-Byte-Befehl in der angegebenen Reihenfolge auch bei Einzelbyte-Lieferung genau bis zu seiner Grenze lesen. Reguläres Ende, vorzeitiges Ende und sonstige Fehler sind auseinanderzuhalten und die zwei verlangten Testfälle einzuschließen.",
+    "literals": [
+      "func Next(r io.Reader) (byte, uint16, error)",
+      "io.EOF",
+      "io.ErrUnexpectedEOF"
+    ]
+  },
+  {
+    "id": "A148",
+    "mode": "Allgemein",
+    "input": "Unsere Leihkisten können ein Quadrat, einen Punkt oder beides tragen. 32 Kisten insgesamt, davon 18 mit Quadrat, 21 mit Punkt, 4 ohne Zeichen. Ist der Eintrag „9 doppelt markiert“ auf meinem Zettel damit vereinbar? Falls nein, halte alle anderen Werte fest und korrigiere nur diesen Eintrag. Zeig als Probe die Anzahl für jede der vier Gruppen.",
+    "basis": null,
+    "rubric": "Die Angabe zu den doppelt markierten Kisten ist bei festen übrigen Werten zu prüfen und nur bei Bedarf zu korrigieren. Zur Kontrolle sind die vier Gruppen einzeln auszuweisen.",
+    "literals": [
+      "9 doppelt markiert"
+    ]
+  },
+  {
+    "id": "B148",
+    "mode": "Bild",
+    "input": "Zeig eine Zirkusnummer für Magnete. Zwei Hufeisenmagnete verbeugen sich in der Manege, die Eisenspäne im Publikum stehen vor Begeisterung alle auf. In der vordersten Reihe sitzen ein paar völlig unbeeindruckte Holzperlen.",
+    "basis": null,
+    "rubric": "Zwei Hufeisenmagnete verbeugen sich in der Manege vor aufstehenden Eisenspänen. In der ersten Reihe sitzen unbeeindruckte Holzperlen.",
+    "literals": []
+  },
+  {
+    "id": "C148",
+    "mode": "Coding",
+    "input": "I'm putting together a quilting tool in C++17. Given a target length in whole centimetres and a list of distinct positive patch lengths, find a way to reach the target exactly with as few patches as possible. Each length is available in unlimited quantity. For ties return the lexicographically largest list after arranging the chosen lengths from longest to shortest. Return an empty vector for zero and std::nullopt if it's impossible. Target is between 0 and 10000. Please include a test where always taking the longest patch that fits gives the wrong answer.",
+    "basis": null,
+    "rubric": "Die C++17-Lösung soll für Ziele von 0 bis 10000 mit beliebig oft nutzbaren Längen die kleinste Stückzahl und bei Gleichstand die lexikografisch größte absteigende Liste liefern. Leerer Vektor für null, std::nullopt bei Unmöglichkeit und ein Gegenbeispiel zur längsten passenden Wahl sind gefordert.",
+    "literals": [
+      "C++17",
+      "std::nullopt"
+    ]
+  },
+  {
+    "id": "A149",
+    "mode": "Allgemein",
+    "input": "Ich will vier Wörter in mein Kreuzworträtsel einbauen. Schreib sie von oben nach unten in ein Raster mit vier Zeilen und vier Spalten, ein Wort pro Spalte. Die Wörter sind ROSE, ESEL, SALZ und IGEL. Jedes genau einmal. In der ersten Zeile soll von links nach rechts REIS stehen. Zeig mir das Raster mit Leerzeichen zwischen den Buchstaben und prüfe, ob in der dritten Zeile ebenfalls ein deutsches Wort entsteht. Die anderen Zeilen sind egal.",
+    "basis": null,
+    "rubric": "Die vier angegebenen Wörter sollen je einmal spaltenweise im 4×4-Raster mit Leerzeichen stehen und oben REIS ergeben. Für die dritte Zeile ist zu prüfen, ob sie ein deutsches Wort ergibt.",
+    "literals": [
+      "ROSE",
+      "ESEL",
+      "SALZ",
+      "IGEL",
+      "REIS"
+    ]
+  },
+  {
+    "id": "B149",
+    "mode": "Bild",
+    "input": "Für den Entwurf einer Sonnenuhr auf einer Hauswand brauche ich eine frontale Ansicht. Oben steht exakt „Zeit für Muße“. Darunter ein Fächer mit fünf Strichen, von links nach rechts mit „X“, „XI“, „XII“, „I“ und „II“ beschriftet. Der Schatten des Stabes muss zwischen dem dritten und vierten Strich liegen, näher am dritten. Keine weiteren Stunden ergänzen.",
+    "basis": null,
+    "rubric": "In der Frontalansicht steht „Zeit für Muße“ über genau fünf Strichen mit den Beschriftungen X, XI, XII, I, II von links nach rechts. Der Stabschatten liegt zwischen drittem und viertem Strich, näher am dritten.",
+    "literals": [
+      "Zeit für Muße",
+      "XII"
+    ]
+  },
+  {
+    "id": "C149",
+    "mode": "Coding",
+    "input": "Für eine Ausstellung liegen die Abhängigkeiten der Aufbauschritte als Dictionary vor, Schrittname auf Liste seiner Voraussetzungen. Alle Namen sind Schlüssel. Schreib `etappen(plan)` in Python. In der ersten Etappe kommen alle Schritte ohne Voraussetzung dran. Eine Etappe darf nur von früheren Etappen abhängen, und jeder Schritt soll so früh wie möglich dran sein. Ausgabe als Liste von Listen, innerhalb einer Etappe alphabetisch. Bei einem Kreis bitte ValueError statt eines Teilplans. Teste eine Verzweigung mit anschließendem Zusammenführen sowie einen Schritt, der von sich selbst abhängt.",
+    "basis": null,
+    "rubric": "Die Python-Funktion soll alle frühestmöglichen Etappen als alphabetisch geordnete Schrittlisten bilden und bei einem Zyklus mit ValueError abbrechen. Die Tests sollen Verzweigung mit Zusammenführung und Selbstabhängigkeit abdecken.",
+    "literals": [
+      "etappen(plan)",
+      "ValueError"
+    ]
+  },
+  {
+    "id": "A150",
+    "mode": "Allgemein",
+    "input": "In einem Beutel liegen drei helle und zwei dunkle Spielsteine. Ich ziehe zwei auf einmal und verrate dir nur, dass mindestens einer hell ist. Wie wahrscheinlich sind jetzt zwei helle? Was ändert sich, wenn ich stattdessen einen der beiden gezogenen Steine zufällig auswähle und dir zeige und der ist hell? Stell die beiden Rechnungen so gegenüber, dass ich sehe, warum das nicht unbedingt dieselbe Information ist.",
+    "basis": null,
+    "rubric": "Die beiden bedingten Wahrscheinlichkeiten bei drei hellen und zwei dunklen Steinen sollen für die unterschiedlichen Informationen gegenübergestellt werden. Die Rechnungen sollen den Unterschied zwischen der Aussage und dem zufällig gezeigten Stein erklären.",
+    "literals": []
+  },
+  {
+    "id": "B150",
+    "mode": "Bild",
+    "input": "Ich habe ein Foto von einem aufgefächerten Kartenspiel auf einer Glasplatte. Ersetze bei der ganz oben liegenden Karte das Pik in der Mitte durch ein ausgestanztes Loch in Pikform. Durch das Loch muss man das Karomuster der Karte direkt darunter sehen. Die kleinen Pikzeichen in den Ecken dürfen nicht verschwinden. Denke auch an das Spiegelbild in der Platte.",
+    "basis": null,
+    "rubric": "Bei der obersten Karte wird nur das mittlere Pik zur pikförmigen Ausstanzung mit Blick auf das Karomuster der nächsten Karte. Die Eckzeichen bleiben bestehen und das Spiegelbild in der Glasplatte berücksichtigt die Änderung.",
+    "literals": []
+  },
+  {
+    "id": "C150",
+    "mode": "Coding",
+    "input": "Für mein kleines Wörterheft soll eine XSLT-1.0-Transformation aus `<heft><wort id=\"w2\">Mond</wort><wort id=\"w1\">Stern</wort><verweis auf=\"w1\"/><verweis auf=\"w7\"/></heft>` eine HTML-Liste nur der Verweise in Dokumentreihenfolge machen. Für gefundene Ziele den Wortlaut, für fehlende exakt „[fehlt]“ ausgeben. Die Wort-IDs sind eindeutig, ein Wort kann beliebig oft referenziert werden. Bitte xsl:key benutzen. Ich möchte das Stylesheet und die Ausgabe zum Beispiel sehen.",
+    "basis": null,
+    "rubric": "Die XSLT-1.0-Transformation soll mit xsl:key nur die Verweise in Dokumentreihenfolge als HTML-Liste auflösen, Wiederholungen beibehalten und fehlende Ziele mit dem vorgegebenen Text markieren. Stylesheet und Beispielausgabe werden verlangt.",
+    "literals": [
+      "<heft><wort id=\"w2\">Mond</wort><wort id=\"w1\">Stern</wort><verweis auf=\"w1\"/><verweis auf=\"w7\"/></heft>",
+      "[fehlt]",
+      "xsl:key"
+    ]
+  },
+  {
+    "id": "A151",
+    "mode": "Allgemein",
+    "input": "Bitte lies meine Liste so, dass jede Zeile eine einzelne Fahrt in eine Richtung ist. Gibt es einen Weg vom Markt zum See mit höchstens einem Umstieg? Ich habe 4 Minuten Mindestzeit zum Umsteigen. Ich will möglichst früh am See sein, bei gleicher Ankunft erst möglichst spät am Markt los.\nMarkt 08:02 → Tor 08:12\nMarkt 08:06 → Tor 08:15\nTor 08:18 → See 08:31\nTor 08:19 → See 08:31\nMarkt 08:10 → See 08:38\nGib den gewählten Weg an und sag kurz, welche Anschlüsse ausscheiden.",
+    "basis": null,
+    "rubric": "Nur die angegebenen gerichteten Fahrten mit höchstens einem Umstieg und mindestens vier Minuten Umstiegszeit sind zu verwenden. Die Auswahl priorisiert frühe Ankunft, dann späte Abfahrt und soll ausgeschlossene Anschlüsse kurz erläutern.",
+    "literals": [
+      "08:02",
+      "08:12",
+      "08:06",
+      "08:15",
+      "08:18",
+      "08:31",
+      "08:19",
+      "08:10",
+      "08:38"
+    ]
+  },
+  {
+    "id": "B151",
+    "mode": "Bild",
+    "input": "Make a single circular badge for a night hike. The words “OUT AFTER DARK” run clockwise along the top arc, and “5 km • 12 km” reads left to right along the bottom. A moth in the middle may cover the inner ring with its wings but must stay clear of both lines of type and the outer rim. I need flat artwork in navy and ivory only.",
+    "basis": null,
+    "rubric": "Die flache runde Plakette in Marineblau und Elfenbein trägt oben im Uhrzeigersinn „OUT AFTER DARK“ und unten von links nach rechts „5 km • 12 km“. Die Motte in der Mitte darf den Innenring überdecken, hält aber Abstand zu Text und Außenrand.",
+    "literals": [
+      "OUT AFTER DARK",
+      "5 km • 12 km"
+    ]
+  },
+  {
+    "id": "C151",
+    "mode": "Coding",
+    "input": "Bitte prüfe nur die Spezifikation für unseren Etikettendrucker auf Widersprüche, noch keinen Code schreiben. Pro Blatt stehen genau 12 Plätze zur Verfügung. Für jede Sorte fängt ein neues Blatt an. Mehrere Sorten dürfen nie dasselbe Blatt belegen. Außer dem allerletzten Blatt des gesamten Auftrags muss jedes Blatt voll sein. Die Stückzahlen sind frei wählbare positive ganze Zahlen und müssen exakt eingehalten werden. Wenn das nicht immer geht, zeig einen konkreten kleinen Auftrag, der scheitert, und nenne zwei verschiedene Möglichkeiten, jeweils eine Regel zu lockern.",
+    "basis": null,
+    "rubric": "Die Prüfung soll ohne Code die Vereinbarkeit von Blattgröße, Sortentrennung, Füllpflicht und exakten freien Stückzahlen beurteilen. Bei einem Widerspruch sind ein kleiner Gegenfall und zwei Möglichkeiten zur Lockerung jeweils einer Regel gefragt.",
+    "literals": []
+  },
+  {
+    "id": "A152",
+    "mode": "Allgemein",
+    "input": "Unser Setzkasten ist leer. Ein roter Stein kommt in B2, ein gelber in A3 und ein grüner in C1. Spalten A bis C gehen von links nach rechts, Zeilen 1 bis 3 von oben nach unten. Dreh den Kasten als Ganzes um 90 Grad im Uhrzeigersinn, die Steine bleiben in ihren Fächern. Lies ihre Positionen dann mit demselben Koordinatensystem vom Tisch aus ab. Wie lauten die drei neuen Koordinaten? Erklär mir die Drehung am gelben Stein.",
+    "basis": null,
+    "rubric": "Für die drei angegebenen Steine sind die Positionen nach der Vierteldrehung im Uhrzeigersinn im unveränderten Tischkoordinatensystem gesucht. Der gelbe Stein soll als Erklärbeispiel dienen.",
+    "literals": [
+      "B2",
+      "A3",
+      "C1"
+    ]
+  },
+  {
+    "id": "B152",
+    "mode": "Bild",
+    "input": "Für einen Perspektivkurs brauche ich eine Zeichnung von einem Schachbrett auf einem Tisch. Die nächste Ecke zeigt direkt auf mich. Genau acht mal acht Felder, das Eckfeld bei mir ist hell. Auf dem Feld direkt dahinter auf derselben Diagonalen steht ein schwarzer Springer. Sonst keine Figuren. Die Fluchtlinien der beiden Kanten an der vorderen Ecke bitte über das Brett hinaus gestrichelt bis zu ihren Fluchtpunkten verlängern, beide Punkte müssen ins Bild passen.",
+    "basis": null,
+    "rubric": "Das 8-mal-8-Brett zeigt mit einer hellen Ecke zum Betrachter, der einzige schwarze Springer steht ein Feld diagonal dahinter. Die beiden vorderen Kanten sind über das Brett hinaus gestrichelt bis zu ihren sichtbaren Fluchtpunkten verlängert.",
+    "literals": []
+  },
+  {
+    "id": "C152",
+    "mode": "Coding",
+    "input": "Write a zsh function named preview_args for a workshop on shell quoting. For each argument print its position starting at 1, one tab and its exact value followed by a newline. Empty arguments, spaces, a literal `*` and a leading `-n` all have to survive. Our inputs have no tabs or newlines. Without arguments print nothing. Use only zsh builtins. Give me the function plus a sample call covering all four tricky cases and its output.",
+    "basis": null,
+    "rubric": "Die zsh-Funktion soll ausschließlich mit eingebauten Befehlen ab eins nummerierte Argumente mit Tab und Zeilenende unverändert ausgeben, bei null Argumenten nichts. Der Beispielaufruf mit Ausgabe soll leere Werte, Leerzeichen, Stern und führendes -n abdecken.",
+    "literals": [
+      "preview_args",
+      "`*`",
+      "-n"
+    ]
+  },
+  {
+    "id": "A153",
+    "mode": "Allgemein",
+    "input": "Schreib für meine Leseprobe denselben Miniabsatz zweimal. Die erste Version darf nur die Wörter „heute“, „kommt“, „der“, „Bus“, „noch“ und „nicht“ enthalten, jedes einmal. Die zweite muss exakt dieselbe Wortfolge haben. Mit Großschreibung und Satzzeichen soll daraus einmal eine Feststellung und einmal eine ungläubige Nachfrage werden. Markiere in der zweiten Fassung genau ein betontes Wort kursiv. Keine Erläuterung.",
+    "basis": null,
+    "rubric": "Beide Fassungen müssen dieselben sechs Wörter je einmal in gleicher Reihenfolge verwenden und durch Großschreibung und Satzzeichen Feststellung und ungläubige Nachfrage unterscheiden. Nur die zweite erhält eine einzelne kursive Betonung, Erläuterungen entfallen.",
+    "literals": [
+      "„heute“, „kommt“, „der“, „Bus“, „noch“ und „nicht“"
+    ]
+  },
+  {
+    "id": "B153",
+    "mode": "Bild",
+    "input": "Kannst du die Perspektive wechseln? Ich will direkt unter dem Kronleuchter stehen und nach oben sehen. Der Boden kann dann natürlich weg.",
+    "basis": "Fotorealistische Aufnahme eines runden Ballsaals vom Eingang aus auf Augenhöhe. Ein Kronleuchter mit langen grünen Glasanhängern hängt mittig unter der mit Schwalben bemalten Decke. Darunter liegt ein sternförmig verlegtes Parkett. Warmes Licht, keine Gäste.",
+    "rubric": "Der Blick führt von direkt unter dem Kronleuchter nach oben zu dessen Glasanhängern und zur bemalten Decke. Der Boden darf entfallen.",
+    "literals": []
+  },
+  {
+    "id": "C153",
+    "mode": "Coding",
+    "input": "In meinem Rasterzeichenprogramm in Kotlin fehlt der Verlauf für die Stiftfarbe. Die Klasse Farbspur startet mit einer übergebenen Farbe vom Typ String. waehle setzt eine andere Farbe, zurueck und vor bewegen sich im Verlauf, aktuell liefert die Farbe. Am Rand bleiben wir stehen. Wähle ich nach einem Rückschritt eine neue Farbe, fällt der Vorwärtszweig weg. Die gerade sichtbare Farbe nochmal zu wählen muss dagegen völlig folgenlos sein, auch für den Vorwärtszweig. Höchstens drei Rückschritte speichern. Bitte nur Tests mit kotlin.test, keine Implementierung. Ich will insbesondere den Unterschied zwischen gleicher und anderer Wahl und das Limit sehen.",
+    "basis": null,
+    "rubric": "Es werden ausschließlich kotlin.test-Tests für die angegebene Farbspur-Schnittstelle mit Startfarbe, Navigation und Grenzen verlangt. Sie sollen insbesondere das Verhalten des Vorwärtszweigs bei gleicher und geänderter Wahl sowie die Grenze von drei Rückschritten prüfen.",
+    "literals": [
+      "Farbspur",
+      "waehle",
+      "zurueck",
+      "vor",
+      "aktuell",
+      "kotlin.test"
+    ]
+  },
+  {
+    "id": "A154",
+    "mode": "Allgemein",
+    "input": "Beim zweiten Punkt bitte nur noch nach dem Abholtag fragen. Die Uhrzeit klären wir später.",
+    "basis": "Formuliere mir zwei kurze Fragen für mein Telefonat mit dem Copyshop. Erstens möchte ich wissen, ob ich die Farbe des Einbands vor Ort aussuchen kann. Zweitens möchte ich den Tag und die genaue Uhrzeit der Abholung erfragen. Eine Begrüßung brauche ich nicht.",
+    "rubric": "Die zweite Frage soll nur den Abholtag betreffen. Die Frage zur Farbwahl und der knappe Rahmen für das Telefonat bleiben bestehen.",
+    "literals": []
+  },
+  {
+    "id": "B154",
+    "mode": "Bild",
+    "input": "I want the instant just after the bounce instead. The ball should be round again, a few inches above the court, with a little puff of red dust still hanging where it landed.",
+    "basis": "A tightly cropped sports photograph of a yellow tennis ball compressed against a red clay court at the instant of impact. The camera is level with the chalk line, which runs diagonally across the lower right corner. Hard late-afternoon light catches the fuzz on the ball.",
+    "rubric": "Der Ball ist kurz nach dem Aufprall wieder rund und wenige Zoll über dem Platz. Roter Staub hängt noch über der Aufprallstelle.",
+    "literals": []
+  },
+  {
+    "id": "C154",
+    "mode": "Coding",
+    "input": "Der zweite Teil soll jetzt freiwillig sein. Ist er leer oder besteht er nur aus Leerzeichen, bitte auch den Gedankenstrich weglassen.",
+    "basis": "Schreib in Ruby eine Methode namens schild. Sie nimmt Titel und Untertitel als zwei Pflichtargumente entgegen und liefert einen String aus Titel, „ – “ und Untertitel. Der Titel soll in Großbuchstaben stehen, der Untertitel bleibt so, wie er eingegeben wurde. Zeig einen Aufruf mit zwei Werten.",
+    "rubric": "Der Untertitel soll optional sein und bei leerem oder ausschließlich aus Leerzeichen bestehendem Wert mitsamt Trennzeichen entfallen. Die übrigen Vorgaben zur Ruby-Methode und zum Beispiel bleiben erhalten.",
+    "literals": [
+      "schild",
+      " – "
+    ]
+  },
+  {
+    "id": "A155",
+    "mode": "Allgemein",
+    "input": "Streich die Partnerübung. Ich möchte mich dabei selbst aufnehmen und hinterher anhören können, ob die Pausen lang genug waren.",
+    "basis": "Entwirf eine Übung zum Setzen von Sprechpausen. Nimm als Übungssatz genau „Wir biegen am Turm ab, gehen über die Brücke und warten am Tor.“ Eine Person liest ihn vor. Die andere sagt anschließend, ob die Pausen lang genug waren, um den einzelnen Schritten zu folgen. Dann tauschen beide die Rollen.",
+    "rubric": "Die Übung soll allein mit Aufnahme und anschließender Beurteilung der Pausen funktionieren. Der vorgegebene Text und das Ziel der Pausensetzung bleiben erhalten.",
+    "literals": [
+      "Wir biegen am Turm ab, gehen über die Brücke und warten am Tor."
+    ]
+  },
+  {
+    "id": "B155",
+    "mode": "Bild",
+    "input": "Jetzt sollen die zwei Hände zusammen ein einziges Herz formen. Das rechte Bild fällt weg, den Spruch hätte ich gern mittig unter dem Herz.",
+    "basis": "Zweiteilige Illustration im Siebdruckstil auf blassrosa Grund. Im linken Bild winkt eine erwachsene Hand mit gestreiftem Ärmel, im rechten winkt eine zweite erwachsene Hand mit gepunktetem Ärmel. Über dem rechten Bild steht „Hand in Hand“ in dunkelroten Lettern.",
+    "rubric": "Die beiden Hände bilden gemeinsam ein einziges Herz in einem Bild. „Hand in Hand“ steht mittig darunter.",
+    "literals": [
+      "Hand in Hand"
+    ]
+  },
+  {
+    "id": "C155",
+    "mode": "Coding",
+    "input": "Use a per-project setting instead. Keep the two languages separate and tell me where to put the file.",
+    "basis": "Show me the JSON for my personal VS Code settings so Python files use four spaces for indentation and YAML files use two. Use spaces instead of tab characters for both. Leave the defaults for all other languages alone.",
+    "rubric": "Die VS-Code-Einstellungen sollen projektbezogen mit Angabe des Dateiorts angelegt werden. Die getrennten Sprachregeln für Python und YAML gelten weiter.",
+    "literals": [
+      "Python",
+      "YAML"
+    ]
+  },
+  {
+    "id": "A156",
+    "mode": "Allgemein",
+    "input": "Could you make it a checklist I can tick off on paper? Same three stages, but skip the pep talk.",
+    "basis": "Write a practical guide for moving from one furnished studio to another in the same building. I am moving my own things only and have no furniture to carry. Organise it into the evening before, moving day, and the next morning. Finish with a few encouraging words.",
+    "rubric": "Die drei Phasen des Umzugs sollen als auf Papier abhakbare Liste für die beschriebene Wohnsituation erhalten bleiben. Der motivierende Abschluss entfällt.",
+    "literals": []
+  },
+  {
+    "id": "B156",
+    "mode": "Bild",
+    "input": "Bitte genau andersherum mit der Schärfe. Ich möchte alle Tropfen auf der Scheibe scharf und die Straßenbahn dahinter nur als weichen grünen Fleck.",
+    "basis": "Quadratische Farbfotografie durch die nasse Fensterscheibe eines Cafés. Die grüne Straßenbahn auf der gegenüberliegenden Straßenseite ist gestochen scharf abgebildet. Die Tropfen auf der Scheibe davor erscheinen als unscharfe Lichtkreise. Kühles Morgenlicht.",
+    "rubric": "Die Tropfen auf der Scheibe sind durchgehend scharf, die Straßenbahn dahinter wird zu einem weichen grünen Fleck.",
+    "literals": []
+  },
+  {
+    "id": "C156",
+    "mode": "Coding",
+    "input": "Geht doch auf Papier. Mach die Linien schwarz und unterscheide die beiden Reihen über die Strichart. Die Zuordnung soll man in der Legende erkennen.",
+    "basis": "Zeig mir in Python mit matplotlib, wie ich die vorhandenen Listen tage, innen und aussen gemeinsam in einem Liniendiagramm darstelle. Nimm blau für „Innen“ und rot für „Außen“. Die Legende soll beide Namen zeigen. Die x-Achse heißt „Tag“, die y-Achse „Temperatur (°C)“. Ich brauche nur den Code für den Plot.",
+    "rubric": "Für die Papierfassung sollen schwarze Linien mit unterscheidbaren Stricharten und passender Legende die bisherigen Farben ersetzen. Daten, Achsen und der gemeinsame Plot bleiben erhalten.",
+    "literals": [
+      "matplotlib",
+      "tage",
+      "innen",
+      "aussen",
+      "Innen",
+      "Außen",
+      "Tag",
+      "Temperatur (°C)"
+    ]
+  },
+  {
+    "id": "A157",
+    "mode": "Allgemein",
+    "input": "Inzwischen geht es nur noch um den Lärm beim Einschieben. Lass das mit dem Platzbedarf bitte weg und frag mich zuerst, auf welchem Boden die Stühle stehen.",
+    "basis": "Wie kann ich meine vier Esszimmerstühle so verändern, dass sie sich leiser unter den Tisch schieben lassen und im Alltag weniger Platz brauchen? Es sind Holzstühle, die ich behalten möchte. Ich darf nichts fest am Boden anbringen. Mach mir zwei Vorschläge.",
+    "rubric": "Der Bodenbelag soll zuerst erfragt werden. Die Vorschläge zu den vorhandenen Stühlen konzentrieren sich nur auf das leise Einschieben und wahren die bisherigen Einschränkungen.",
+    "literals": []
+  },
+  {
+    "id": "B157",
+    "mode": "Bild",
+    "input": "Mach daraus bitte die Version für den Winterkurs. Das Wort Sommerwerkstatt wird zu „Winterwerkstatt“, aus den Erdbeeren werden Zimtsterne. Die Uhrzeit und den Zeilenumbruch brauchen wir weiterhin so.",
+    "basis": "Ein quadratischer Kursaushang auf hellem Recyclingpapier mit handgemalten roten Erdbeeren in den vier Ecken. In der Mitte stehen zwei zentrierte Zeilen in dunkelblauer Schrift. Die erste lautet „Sommerwerkstatt“, die zweite „Beginn 18.30 Uhr“. Sonst kein Text.",
+    "rubric": "Die erste Zeile lautet „Winterwerkstatt“, die zweite weiterhin „Beginn 18.30 Uhr“. Zimtsterne ersetzen die Erdbeeren.",
+    "literals": [
+      "Winterwerkstatt",
+      "Beginn 18.30 Uhr"
+    ]
+  },
+  {
+    "id": "C157",
+    "mode": "Coding",
+    "input": "Nur die Leserichtung der Punkte innerhalb einer Spalte umdrehen. Links bleibt links.",
+    "basis": "Schreib in JavaScript eine Funktion punkte für die Vorschau einer sechspunktigen Braillezelle. Sie erhält ein Set aktiver Punktnummern und gibt sechs boolesche Werte zurück. Oben links ist Punkt 1, darunter 2 und 3, oben rechts ist Punkt 4, darunter 5 und 6. Lies erst die linke, dann die rechte Spalte, jeweils von oben nach unten. Zeige das an einem Set mit den Punkten 1 und 5.",
+    "rubric": "Die Reihenfolge innerhalb jeder Spalte der Braillezelle soll sich umkehren. Spaltenfolge, Punktnummern und Ausgabeform bleiben bestehen.",
+    "literals": [
+      "punkte"
+    ]
+  },
+  {
+    "id": "A158",
+    "mode": "Allgemein",
+    "input": "Mich interessieren inzwischen nur noch die Namen, die auf die Farbe des Sandes zurückgehen. Nimm dafür auch Inseln außerhalb Europas auf. Bitte die Zahl der Beispiele offenlassen, wenn sich nicht genug finden lassen.",
+    "basis": "Suche fünf europäische Inseln, deren Namen auf eine Farbe zurückgehen. Nenne für jede den heutigen Namen, die Sprache, aus der er stammt, und den Grund für die Farbbezeichnung. Verlinke jeweils einen Beleg für die Namensherkunft.",
+    "rubric": "Die Recherche soll weltweit nur durch Sandfarbe erklärte Inselnamen berücksichtigen und bei zu wenigen belegbaren Fällen weniger Beispiele erlauben. Die Nachweise pro Insel bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "B158",
+    "mode": "Bild",
+    "input": "Das soll jetzt wie ein echtes Modell aus dem Architekturbüro aussehen. Alles aus unbemaltem Karton, nur die Bäume aus Draht. Bitte denselben Blickwinkel nehmen.",
+    "basis": "Realistische Architekturvisualisierung eines eingeschossigen Pavillons mit auskragendem Flachdach an einer runden Platzfläche. Blick schräg von oben aus Südwesten. Die Fassade besteht aus hellem Beton, der Platz aus rötlichem Pflaster. Drei Platanen stehen im Halbkreis vor dem Eingang.",
+    "rubric": "Der bisherige Blickwinkel bleibt beim Wechsel zum fotografisch wirkenden Architekturmodell erhalten. Die Bäume bestehen aus Draht, alles andere aus unbemaltem Karton.",
+    "literals": []
+  },
+  {
+    "id": "C158",
+    "mode": "Coding",
+    "input": "Jetzt bitte als kleine Fehlersuchaufgabe mit einer absichtlich falsch beschrifteten Kante und einer getrennten Auflösung. Der geprüfte Automat soll weiterhin genau dieselbe Sprache erkennen.",
+    "basis": "Zeichne mir für die Informatik-AG einen endlichen Automaten als Graphviz-DOT-Code. Er akzeptiert genau die Wörter aus a und b mit einer geraden Anzahl an b, auch das leere Wort. Nutze die zwei Zustände gerade und ungerade und markiere Start und akzeptierenden Zustand. Erkläre kurz, was die Zustände bedeuten.",
+    "rubric": "Die Aufgabe soll genau eine absichtlich falsch beschriftete Kante enthalten und die Auflösung getrennt zeigen. Der korrigierte Automat muss weiterhin die ursprüngliche Sprache mit den vorgegebenen Zuständen erkennen.",
+    "literals": [
+      "gerade",
+      "ungerade"
+    ]
+  },
+  {
+    "id": "A159",
+    "mode": "Allgemein",
+    "input": "Der Schnitt durch den Bau wird doch von unten nach oben gelesen. Lass die oberste Kammer ganz weg, die wird vom Passepartout verdeckt.",
+    "basis": "Beschreibe für unser Modell eines erfundenen Maulwurfsbaus den Querschnitt von oben nach unten. Oben liegt ein Schlafraum mit Laub, darunter die Speisekammer mit Wurzeln und unten eine Werkstatt mit einem Tisch. Verwende pro Kammer einen Satz und nur diese Angaben.",
+    "rubric": "Die Beschreibung soll die sichtbaren Kammern von unten nach oben behandeln und die verdeckte oberste Kammer auslassen. Pro sichtbarer Kammer bleibt es bei einem Satz mit den genannten Angaben.",
+    "literals": []
+  },
+  {
+    "id": "B159",
+    "mode": "Bild",
+    "input": "Make the whole scene look as if we’re seeing it through a peephole. I still need both boots and the full doormat inside the circle, and solid black outside it.",
+    "basis": "A realistic view of an apartment landing from the open doorway. Two muddy hiking boots sit next to each other on a rectangular coir doormat. A folded yellow umbrella leans against the railing behind them. Soft light from a stairwell window, landscape composition.",
+    "rubric": "Die Szene erscheint durch einen Türspion mit beiden Stiefeln und der vollständigen Fußmatte im kreisrunden Sichtfeld. Außerhalb des Kreises ist die Fläche durchgehend schwarz.",
+    "literals": []
+  },
+  {
+    "id": "C159",
+    "mode": "Coding",
+    "input": "Actually the loom has a spare pedal. Add a fourth pedal that lifts both outer threads. Show just the extra fact and one query that finds all pedals lifting the left thread.",
+    "basis": "Model my toy loom in Prolog with one fact per pedal, using pedal(Number, Threads) where Threads is a list of the atoms left, middle and right. Pedal 1 lifts the left thread, pedal 2 the middle one and pedal 3 the right one. Give me the three facts and a query to find a pedal that lifts the middle thread.",
+    "rubric": "Gefragt sind ausschließlich der zusätzliche Prolog-Fakt für ein viertes Pedal, das beide äußeren Fäden hebt, und eine Abfrage nach allen Pedalen für den linken Faden. Die vorgegebene Darstellung der Pedale bleibt bestehen.",
+    "literals": [
+      "pedal(Number, Threads)",
+      "left",
+      "middle",
+      "right"
+    ]
+  },
+  {
+    "id": "A160",
+    "mode": "Allgemein",
+    "input": "Make the listener the lighthouse itself. The keeper should still be the one writing, and the message should still fit on the back of a postcard.",
+    "basis": "Write a postcard from a lighthouse keeper to a friend inland about the first morning without fog in weeks. Mention one thing the keeper had forgotten was visible from the tower. Keep it short enough for the back of a postcard.",
+    "rubric": "Der Leuchtturm selbst soll nun Empfänger des kurzen Postkartentexts sein. Der Wärter bleibt Absender und berichtet weiterhin vom ersten Morgen ohne Nebel und dem ungewohnten Anblick.",
+    "literals": []
+  },
+  {
+    "id": "B160",
+    "mode": "Bild",
+    "input": "Bitte den einen Apfel durch drei ersetzen. Die drei liegen auf derselben Schale der Waage. Die andere Seite soll jetzt in der Luft hängen und die Seite mit den Äpfeln unten aufliegen.",
+    "basis": "Farbige Kreidezeichnung einer alten Balkenwaage vor einer hellen Wand. Auf der linken Messingschale liegt ein einzelner grüner Apfel, auf der rechten ein grauer Stein. Beide Schalen hängen auf gleicher Höhe knapp über der Tischplatte. Ansicht genau von vorn.",
+    "rubric": "Drei Äpfel liegen gemeinsam auf der bisherigen Apfelseite und drücken diese Waagschale ganz nach unten. Die gegenüberliegende Schale schwebt.",
+    "literals": []
+  },
+  {
+    "id": "C160",
+    "mode": "Coding",
+    "input": "Ich will die Erklärung für Leute, die schon Python kennen. Bau stattdessen den Vergleich mit Python ein und lass das Bild mit den Schachteln weg.",
+    "basis": "Erkläre mir anhand von `x <- c(5, 8)\ny <- x\ny[1] <- 9` in R, welche Werte x und y nach jeder Zeile haben und wann sich etwas ändert. Nimm als Bild zwei beschriftete Schachteln. Ich habe noch nie programmiert.",
+    "rubric": "Die Erklärung soll sich an Python-Kundige richten und die Schachtelanalogie durch einen Python-Vergleich ersetzen. Das Verhalten im gegebenen R-Beispiel und der Zeitpunkt der Änderung bleiben das Thema.",
+    "literals": [
+      "x <- c(5, 8)\ny <- x\ny[1] <- 9"
+    ]
+  },
+  {
+    "id": "A161",
+    "mode": "Allgemein",
+    "input": "Ich möchte doch nur die Arbeitsschritte hören, die sich beim Wechsel von Wachs zu Schellack geändert haben. Die Einführung kann weg. Bitte markiere ausdrücklich, wenn zwei Quellen einen Schritt unterschiedlich beschreiben.",
+    "basis": "Vergleiche anhand der zwei Texte, die ich dir noch gebe, die Herstellung unserer Zierabdrücke aus Wachs und später aus Schellack. Erkläre zunächst, wofür die Abdrücke gebraucht wurden. Gehe dann in zeitlicher Reihenfolge durch alle Arbeitsschritte. Stütze dich ausschließlich auf die beiden Texte.",
+    "rubric": "Die Darstellung soll sich ohne Einführung auf veränderte Arbeitsschritte beim Materialwechsel beschränken und abweichende Quellenbeschreibungen kennzeichnen. Die Beschränkung auf die zwei zugelieferten Texte und die zeitliche Reihenfolge bleiben bestehen.",
+    "literals": []
+  },
+  {
+    "id": "B161",
+    "mode": "Bild",
+    "input": "Jetzt bitte als Querschnitt längs durch die Mitte. Man muss sehen können, dass die dunkle Füllung nur im unteren Drittel sitzt und oben unter der Kruste ein kleiner Hohlraum ist. Den Puderzucker ganz weglassen.",
+    "basis": "Naturgetreue Illustration eines länglichen, noch geschlossenen Gebäcks auf einem ovalen Dessertteller. Die goldbraune Kruste ist mit Puderzucker bestäubt. Das Gebäck liegt waagerecht im Bild, der Teller hat einen feinen kobaltblauen Rand. Neutraler Hintergrund.",
+    "rubric": "Der mittige Längsschnitt zeigt die dunkle Füllung nur im unteren Drittel und einen kleinen Hohlraum direkt unter der oberen Kruste. Der Puderzucker entfällt.",
+    "literals": []
+  },
+  {
+    "id": "C161",
+    "mode": "Coding",
+    "input": "Wir haben jetzt auch Akkorde. Wenn mehrere Töne am selben Tick beginnen, kommt nur eine Zeile für den Tick mit einer Liste ihrer Tonhöhen in Eingabereihenfolge. Die Pausenberechnung bezieht sich weiter auf den vorigen Startzeitpunkt. Bitte das Beispiel durch eins mit Akkord ersetzen.",
+    "basis": "Implementiere in Python abstaende für meinen MIDI-Übungseditor. Die Eingabe ist eine nach Startzeit sortierte Liste von Paaren (tick, ton) mit ganzzahligen, nichtnegativen Werten. Pro Ton soll ein Paar aus Abstand zum vorigen Start in Ticks und Tonhöhe ausgegeben werden. Für den ersten Start zählt der Abstand ab Tick 0. Die leere Eingabe ergibt eine leere Liste. Zeig einen kleinen Lauf mit drei nacheinander beginnenden Tönen.",
+    "rubric": "Gleichzeitig beginnende Töne sollen zu einer Zeile pro Tick mit Tonhöhen in Eingabereihenfolge zusammengefasst werden. Die Abstände zum vorherigen Start einschließlich der Anfangsregel bleiben erhalten und das Beispiel soll einen Akkord zeigen.",
+    "literals": [
+      "abstaende",
+      "(tick, ton)"
+    ]
+  },
+  {
+    "id": "A162",
+    "mode": "Allgemein",
+    "input": "Bitte nach dem kürzesten Stück anfangen und dann immer zwischen dem längsten und kürzesten der noch übrigen Stücke wechseln. Bei Gleichstand weiterhin die ursprüngliche Reihenfolge nehmen.",
+    "basis": "Stell aus den folgenden Aufnahmen eine Hörfolge zusammen, beginnend mit dem längsten Stück und dann nach abnehmender Länge. Bei Gleichstand nimm die ursprüngliche Reihenfolge. Schilf 2:10, Kiesel 1:55, Tropfen 2:10, Wellen 3:04, Ufer 1:12. Gib nur die Titel in der neuen Reihenfolge aus.",
+    "rubric": "Die Reihenfolge soll mit dem kürzesten Stück beginnen und dann jeweils das längste und kürzeste der verbliebenen Stücke abwechseln. Die ursprüngliche Reihenfolge bei Gleichstand und die reine Titelausgabe bleiben erhalten.",
+    "literals": [
+      "Schilf",
+      "Kiesel",
+      "Tropfen",
+      "Wellen",
+      "Ufer"
+    ]
+  },
+  {
+    "id": "B162",
+    "mode": "Bild",
+    "input": "Die Idee mit den Farben klappt beim Kopieren nicht. Mach die drei Linien alle schwarz und unterscheide sie durch durchgezogen, gestrichelt und gepunktet, in genau dieser Reihenfolge. Die Zuordnung in der Legende muss mitgehen.",
+    "basis": "Ein übersichtliches Schaubild mit drei übereinander angeordneten Schwingungskurven auf weißem Grund. Die obere rote Kurve hat wenige breite Wellen, die mittlere blaue doppelt so viele, die untere grüne noch feinere. Die Legende unter dem Bild nennt die rote Kurve „Saite“, die blaue „Luft“ und die grüne „Fell“.",
+    "rubric": "Die schwarze durchgezogene Linie steht für „Saite“, die gestrichelte für „Luft“ und die gepunktete für „Fell“. Die Legende übernimmt diese Zuordnung.",
+    "literals": [
+      "Saite",
+      "Luft",
+      "Fell"
+    ]
+  },
+  {
+    "id": "C162",
+    "mode": "Coding",
+    "input": "We need to keep the wording on screen as it was typed. Make the parser return slices of the original string with byte offsets instead of owned lowercase words. Keep the same word boundaries. Test with a non-ASCII letter before a space so the offsets matter.",
+    "basis": "Write a Rust function named words that takes a &str and returns a Vec of owned lowercase words. A word is a maximal sequence of Unicode alphabetic characters. Ignore everything between words. Do not use any external crates. Include a unit test with punctuation.",
+    "rubric": "Die Rust-Funktion soll die ursprüngliche Schreibweise in geliehenen Ausschnitten mit Bytepositionen erhalten. Die Wortgrenzen gelten weiter und ein Test soll einen Nicht-ASCII-Buchstaben vor einem Leerzeichen enthalten.",
+    "literals": [
+      "words",
+      "&str"
+    ]
+  },
+  {
+    "id": "A163",
+    "mode": "Allgemein",
+    "input": "Die 12 ist doch ein Ablesefehler, ersetze sie durch 21. Lass die Grenze bei 12.",
+    "basis": "Prüfe für die Messreihe 8 / 12 / 14 / 11 / 12,5 / 9, wie viele Werte strikt über 12 liegen. Das Komma in 12,5 ist ein Dezimalkomma. Gib die Anzahl hinter der Beschriftung „über 12“ an und führe danach die betreffenden Werte in ihrer ursprünglichen Reihenfolge auf.",
+    "rubric": "Nur der Messwert 12 wird durch 21 ersetzt. Die Grenze von 12, die übrigen Werte, die Zählweise und das Ausgabeformat bleiben bestehen.",
+    "literals": [
+      "über 12"
+    ]
+  },
+  {
+    "id": "B163",
+    "mode": "Bild",
+    "input": "Ich brauche die Szene im Hochformat als Blick von draußen durch die angelehnte Tür. Es genügt, wenn man vom Klavier noch die Tasten und das aufgeschlagene Heft sieht. Im Vordergrund hätte ich gern die Messingklinke.",
+    "basis": "Eine stille Szene im Musikzimmer, als Ölbild in gedeckten Farben. Ein schwarzes Klavier ist in voller Breite von vorn zu sehen. Auf dem Notenständer liegt ein aufgeschlagenes Heft mit einem roten Lesezeichen. Durch die Gardine fällt spätes Nachmittagslicht auf die Tasten. Breites Querformat.",
+    "rubric": "Der hochformatige Blick führt von draußen durch die angelehnte Tür mit Messingklinke im Vordergrund. Tasten und aufgeschlagenes Heft bleiben sichtbar, das ganze Klavier ist entbehrlich.",
+    "literals": []
+  },
+  {
+    "id": "C163",
+    "mode": "Coding",
+    "input": "Die Maße liegen jetzt in Millimetern statt Zentimetern vor. Die Ausgabe soll weiterhin in Quadratzentimetern sein. Bitte das Zahlenbeispiel so anpassen, dass es dieselbe Platte beschreibt.",
+    "basis": "Erstelle in Java die statische Methode restflaeche. Sie bekommt Breite und Höhe einer rechteckigen Platte sowie den Radius eines kreisrunden Ausschnitts, jeweils als double in Zentimetern. Das Loch liegt vollständig in der Platte. Gib die verbleibende Fläche in Quadratzentimetern als double ohne Rundung zurück und benutze Math.PI. Zeig eine Beispielrechnung mit 20 cm Breite, 12 cm Höhe und 3 cm Radius.",
+    "rubric": "Die Eingabemaße wechseln auf Millimeter, während die Fläche in Quadratzentimetern ausgegeben wird. Das Beispiel soll dieselbe Platte mit derselben Aussparung und den übrigen ursprünglichen Anforderungen abbilden.",
+    "literals": [
+      "restflaeche",
+      "Math.PI"
+    ]
+  },
+  {
+    "id": "A164",
+    "mode": "Allgemein",
+    "input": "Switch to one JSON object per line. Keep the keys exactly as they are and use null for a missing room. I still need the rows with no room.",
+    "basis": "Return a single JSON array of objects with the keys session_id, room and start_time. Keep the order below and preserve the values as strings. Use an empty string if no room is given. Include all three sessions and no explanation.\nS-04 | Loft | 09:00\nS-05 | | 09:15\nS-06 | Atrium | 09:30",
+    "rubric": "Die Daten sollen zeilenweise als einzelne JSON-Objekte mit unveränderten Schlüsseln erscheinen. Datensätze ohne Raum bleiben mit null erhalten, die übrigen Werte und die Reihenfolge bleiben unverändert.",
+    "literals": [
+      "session_id",
+      "room",
+      "start_time",
+      "S-04",
+      "S-05",
+      "S-06",
+      "null"
+    ]
+  },
+  {
+    "id": "B164",
+    "mode": "Bild",
+    "input": "Tausch die beiden Sprechblaseninhalte untereinander aus, aber die Blasen selbst sollen genau dort bleiben, wo sie sind. Nichts umformulieren.",
+    "basis": "Ein einzelnes Comicbild in kräftigen Buntstiftfarben. Links sitzt ein Schneemann mit kariertem Schal, rechts einer mit gestreifter Mütze. Aus der linken Sprechblase mit der Spitze zum Schalträger liest man „Es taut!“. Die rechte Sprechblase über dem Mützenträger enthält „Schon wieder?“. Beide sitzen auf derselben Bank.",
+    "rubric": "Links steht jetzt „Schon wieder?“ und rechts „Es taut!“. Die Positionen der Sprechblasen bleiben unverändert.",
+    "literals": [
+      "Schon wieder?",
+      "Es taut!"
+    ]
+  },
+  {
+    "id": "C164",
+    "mode": "Coding",
+    "input": "Doch bitte mit Mehrfachauswahl. Jede Zeile behält ihr eigenes Häkchen. Die Gruppenzeile zeigt bei gemischtem Stand einen Strich und ein Klick darauf wählt dann alle. Wenn alle gewählt sind, soll der nächste Klick auf die Gruppe alle abwählen. Die Gruppenzeile selbst darf nie im Ergebnis stehen.",
+    "basis": "Ergänze in unserem vorhandenen Qt-6-Dialog mit C++ die Auswahl für die Materialproben. ZeilenModell enthält eine Gruppenzeile und darunter alle Proben in fester Reihenfolge. Bisher kann man genau eine Probe per Optionsfeld wählen. Die Gruppenzeile dient nur als Überschrift. Die Methode auswahl soll die IDs der gewählten Proben als Liste in der Modellreihenfolge liefern. Zeig nur die betroffenen Methoden.",
+    "rubric": "Die Mehrfachauswahl soll unabhängige Zeilen und eine Gruppenanzeige mit Mischzustand unterstützen, bei gemischter Auswahl alle wählen und bei vollständiger Auswahl alle abwählen. Das Ergebnis enthält nur ausgewählte Zeilen in der bestehenden Reihenfolge.",
+    "literals": [
+      "auswahl",
+      "ZeilenModell"
+    ]
+  },
+  {
+    "id": "A165",
+    "mode": "Allgemein",
+    "input": "Der erste Zug soll jetzt diagonal gehen dürfen, danach gelten wieder die alten Richtungen. Diagonal aber nur um genau ein Feld. Zähl bitte getrennt, wie viele Wege den neuen Zug tatsächlich nutzen und wie viele ohne ihn gehen.",
+    "basis": "In meinem Raster sind die Spalten von links nach rechts A bis D und die Zeilen von unten nach oben 1 bis 4 beschriftet. Zähle alle Wege von A1 nach D4. Pro Zug geht es genau ein Feld nach rechts oder ein Feld nach oben. B3 darf nicht betreten werden. Erkläre mir kurz, wie du gezählt hast.",
+    "rubric": "Nur der erste Zug darf alternativ ein Feld diagonal gehen, danach gelten die bisherigen Richtungen. Für das unveränderte Raster mit gesperrtem Feld sollen die Wege mit und ohne Diagonalzug getrennt gezählt werden.",
+    "literals": [
+      "A1",
+      "D4",
+      "B3"
+    ]
+  },
+  {
+    "id": "B165",
+    "mode": "Bild",
+    "input": "Please switch to the view from the audience after the show. Show the empty stage through a narrow gap in the closing curtains. Leave the bouquet where it was and keep its white ribbon visible.",
+    "basis": "A photograph taken from the wings during a curtain call. An adult pianist bows at center stage in front of fully open maroon curtains. A bouquet of yellow tulips tied with a white ribbon lies on the floor at center stage just behind the curtain line. Soft pools of amber light fall across the floorboards.",
+    "rubric": "Nach der Vorstellung geht der Blick aus dem Publikum durch einen schmalen Spalt im sich schließenden Vorhang auf die leere Bühne. Der Strauß bleibt am bisherigen Ort mit sichtbarem weißem Band.",
+    "literals": []
+  },
+  {
+    "id": "C165",
+    "mode": "Coding",
+    "input": "Die Liste ist inzwischen so lang, dass wir seitenweise blättern. Nimm ein zusätzliches Argument für die Seitennummer ab 1 und zeig immer höchstens 20 Stück. Die Nummerierung darf auf Folgeseiten nicht neu anfangen. Eine Seite hinter dem Ende soll einfach keine Zeilen haben.",
+    "basis": "Schreibe in Lua die Funktion katalog für mein Materiallager. Sie bekommt eine Liste von Einträgen mit name und sichtbar und gibt eine Liste von Textzeilen zurück. Nur sichtbare Materialien aufnehmen, in der Reihenfolge der Eingabe. Nummeriere die sichtbaren Materialien lückenlos ab 1. Das Format einer Zeile sieht so aus „Nr. 1 | Ton“. Bitte auch ein Beispiel mit einem ausgeblendeten Eintrag.",
+    "rubric": "Die Ausgabe soll ab Seitennummer eins auf höchstens 20 Einträge pro Seite begrenzt werden und die fortlaufende Nummerierung wahren. Hinter dem Ende entfallen alle Zeilen, die bisherige Auswahl und Zeilenformatierung bleiben erhalten.",
+    "literals": [
+      "katalog",
+      "Nr. 1 | Ton"
+    ]
+  },
+  {
+    "id": "A166",
+    "mode": "Allgemein",
+    "input": "Nur in der dritten Strophe soll sich jetzt gar nichts reimen. Die letzte Zeile muss aber auch dort genau dieselbe bleiben.",
+    "basis": "Verfasse ein Gedicht über einen Fluss im Jahreslauf. Vier Strophen mit je vier Zeilen, pro Strophe eine Jahreszeit, beginnend mit dem Frühling. Die erste und zweite Zeile jeder Strophe reimen sich aufeinander, die dritte und vierte ebenfalls. Jede Strophe endet wortgleich mit „Die Fähre bleibt am anderen Ufer.“",
+    "rubric": "Nur die dritte Strophe soll reimlos sein und dennoch die feste Schlusszeile enthalten. Form und Reime der übrigen Strophen sowie das Thema bleiben bestehen.",
+    "literals": [
+      "Die Fähre bleibt am anderen Ufer."
+    ]
+  },
+  {
+    "id": "B166",
+    "mode": "Bild",
+    "input": "Die rechte Hälfte soll sich jetzt wie eine Röntgenaufnahme lesen, da will ich das Uhrwerk sehen. Links weiter die ganz normale Außenansicht. Die Zeiger dürfen an der Grenze keinen Sprung machen und bitte keine Trennlinie zeichnen.",
+    "basis": "Sachliche Produktaufnahme eines runden Weckers direkt von vorn auf mattgrauem Grund. Das Gehäuse ist aus cremefarbenem Blech. Zwei schmale schwarze Zeiger stehen auf zehn nach zehn, feine Striche markieren die Stunden. Auf dem Gehäuse sitzen zwei silberne Glocken. Symmetrischer Bildaufbau.",
+    "rubric": "Die linke Hälfte zeigt weiterhin das Äußere, rechts wird das Uhrwerk wie auf einer Röntgenaufnahme sichtbar. Die Zeiger schließen ohne Versatz an und die Grenze bleibt ohne Trennlinie.",
+    "literals": []
+  },
+  {
+    "id": "C166",
+    "mode": "Coding",
+    "input": "The preview should work for a whole collection of stencils. Return a result for each stencil, including the ones that don't fit. For a fit I need the first allowed orientation, trying unrotated first. Replace the old examples with a batch that shows all three outcomes.",
+    "basis": "Write a C# method called fits for a rectangular stencil and a rectangular sheet. All widths and heights are positive integers. A stencil fits if it can lie flat inside the sheet, possibly after rotating it by 90 degrees. Touching the edge is fine. Return a single boolean and give two examples, one fit and one miss.",
+    "rubric": "Die Funktion soll für jede Schablone ein Ergebnis liefern und bei Passung die erste erlaubte Orientierung mit Vorrang für die ungedrehte nennen. Das neue Sammelbeispiel muss alle drei Ausgänge unter den bisherigen Passregeln zeigen.",
+    "literals": [
+      "fits",
+      "90 degrees"
+    ]
+  },
+  {
+    "id": "A167",
+    "mode": "Allgemein",
+    "input": "Mach daraus eine fortlaufende Bestandsprüfung. Ich schicke die Buchungen jetzt einzeln und sage dir mit „Bilanz“, wann ich die Zusammenfassung will. Nach einer Buchung, die den Vorrat unter null drücken würde, bitte nur „Bitte prüfen“ zurückgeben und den letzten gültigen Bestand behalten. Bei gültigen Buchungen reicht mir jeweils die neue Stückzahl.",
+    "basis": "Prüfe den Vorrat an Messingösen für unsere Werkstatt. Anfangsbestand sind 16 Stück. Ein Pluszeichen vor einer Zahl ist ein Zugang, ein Minuszeichen ein Verbrauch. Ich sende alle Buchungen in einer Liste. Rechne sie der Reihe nach durch und nenne am Ende den gesamten Zugang, den gesamten Verbrauch und den verbleibenden Bestand.",
+    "rubric": "Die Prüfung soll ab dem bisherigen Anfangsbestand einzelne Buchungen verarbeiten und bei gültigen Buchungen nur den neuen Bestand melden. Bei drohendem Negativbestand darf nur „Bitte prüfen“ erscheinen, der Bestand bleibt unverändert und die Zusammenfassung erfolgt erst auf „Bilanz“.",
+    "literals": [
+      "Bilanz",
+      "Bitte prüfen"
+    ]
+  },
+  {
+    "id": "C167",
+    "mode": "Coding",
+    "input": "Es kommen jetzt auch maskierte Rautezeichen vor. Ein direkt vorangestellter Rückstrich macht die Raute zu normalem Text und entfällt selbst. Zwei Rückstriche hintereinander stehen für einen echten Rückstrich. Alles von links nach rechts lesen. Bitte je einen Test mit einem, zwei und drei Rückstrichen direkt vor der Raute ergänzen.",
+    "basis": "Schreib in Scala die Funktion ohneKommentar für eine einzelne Zeile meiner Bastelanleitung. Die erste Raute beginnt einen Kommentar. Gib den Text davor exakt mit allen Leerzeichen zurück. Ohne Raute bleibt der ganze Text stehen. Teste eine leere Zeile, eine Zeile nur aus einem Kommentar und `abc#def`.",
+    "rubric": "Die Verarbeitung soll von links nach rechts einzelne Rückstriche vor Rauten und Paare von Rückstrichen gemäß den neuen Regeln auflösen. Das bisherige Verhalten für unmaskierte Rauten bleibt bestehen und für ein bis drei Rückstriche vor einer Raute kommt je ein Test hinzu.",
+    "literals": [
+      "ohneKommentar",
+      "abc#def"
+    ]
+  }
+]

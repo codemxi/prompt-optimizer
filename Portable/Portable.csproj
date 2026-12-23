@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>PromptOptimizer</AssemblyName>
+    <RootNamespace>PromptOptimizer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Photino.NET" Version="4.0.16" />
+    <Compile Include="../AppSession.cs;../PromptBuilder.cs;../ResponseParser.cs;../CliRunner.cs;../Storage.cs;../Models.cs" />
+    <Content Include="../wwwroot/index.html" Link="wwwroot/index.html"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../wwwroot/assets/*.js;../wwwroot/assets/*.css" Link="wwwroot/assets/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

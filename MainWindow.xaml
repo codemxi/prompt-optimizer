@@ -1,0 +1,33 @@
+<Window x:Class="PromptOptimizer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="Prompt Optimizer"
+        Width="640"
+        Height="800"
+        MinWidth="380"
+        MinHeight="520"
+        WindowStartupLocation="CenterScreen"
+        Background="#060607">
+    <!-- The web navbar is the title bar. The grid margin keeps the resize border reachable next to WebView2. -->
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0"
+                      ResizeBorderThickness="5"
+                      GlassFrameThickness="0,0,0,1"
+                      CornerRadius="0"
+                      UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
+    <Grid x:Name="RootGrid" Margin="4">
+        <wv2:WebView2 x:Name="WebView" DefaultBackgroundColor="#060607"/>
+        <TextBlock x:Name="InitErrorText"
+                   Visibility="Collapsed"
+                   Foreground="#F59EA8"
+                   Background="#060607"
+                   TextWrapping="Wrap"
+                   Padding="20"
+                   FontFamily="Segoe UI"
+                   FontSize="13"
+                   VerticalAlignment="Center"
+                   HorizontalAlignment="Center"/>
+    </Grid>
+</Window>

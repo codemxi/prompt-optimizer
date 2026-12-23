@@ -1,0 +1,922 @@
+[
+  {
+    "id": "A21",
+    "mode": "Allgemein",
+    "input": "Warum quietschen meine Schuhe beim Gehen?",
+    "basis": null,
+    "rubric": "Geht möglichen Ursachen des Quietschens beim Gehen nach, ohne Material oder Untergrund vorauszusetzen.",
+    "literals": []
+  },
+  {
+    "id": "B21",
+    "mode": "Bild",
+    "input": "Wie würdest du Lampenfieber zeichnen?",
+    "basis": null,
+    "rubric": "Lampenfieber als Bildthema aufgreifen. Die Art des Auftritts und die Bildsprache bleiben offen.",
+    "literals": []
+  },
+  {
+    "id": "C21",
+    "mode": "Coding",
+    "input": "wieso geht meine Schleife nur einmal durch?",
+    "basis": null,
+    "rubric": "Lässt Schleifencode und erwarteten Ablauf offen, ohne die Ursache vorwegzunehmen.",
+    "literals": []
+  },
+  {
+    "id": "A22",
+    "mode": "Allgemein",
+    "input": "Wie finde ich ein Hobby, das zu mir passt?",
+    "basis": null,
+    "rubric": "Hilft bei der persönlichen Hobbywahl und lässt Interessen und Möglichkeiten offen.",
+    "literals": []
+  },
+  {
+    "id": "B22",
+    "mode": "Bild",
+    "input": "kriegst du den gelbstich hier weg?",
+    "basis": null,
+    "rubric": "Zielt auf die Korrektur des Gelbstichs im Ausgangsbild und setzt dessen Verfügbarkeit voraus.",
+    "literals": []
+  },
+  {
+    "id": "C22",
+    "mode": "Coding",
+    "input": "Wie bekomme ich die Legende neben mein Diagramm?",
+    "basis": null,
+    "rubric": "Behält die gewünschte Position bei und legt kein Diagrammwerkzeug fest.",
+    "literals": []
+  },
+  {
+    "id": "A23",
+    "mode": "Allgemein",
+    "input": "was tun gegen knicke im geschenkpapier?",
+    "basis": null,
+    "rubric": "Bleibt bei Knicken im Geschenkpapier, ohne sich auf eine bestimmte Papiersorte festzulegen.",
+    "literals": []
+  },
+  {
+    "id": "B23",
+    "mode": "Bild",
+    "input": "Any ideas for a logo for a repair café?",
+    "basis": null,
+    "rubric": "Seek visual logo ideas for a repair café without assuming a specific name or brand.",
+    "literals": []
+  },
+  {
+    "id": "C23",
+    "mode": "Coding",
+    "input": "How do I test code that rolls a die?",
+    "basis": null,
+    "rubric": "Bewahrt die offene Frage nach Tests für Zufallsverhalten, ohne Sprache oder Testbibliothek vorauszusetzen.",
+    "literals": []
+  },
+  {
+    "id": "A24",
+    "mode": "Allgemein",
+    "input": "How can I get better at remembering song lyrics?",
+    "basis": null,
+    "rubric": "Keeps the focus on practical ways to remember song lyrics.",
+    "literals": []
+  },
+  {
+    "id": "B24",
+    "mode": "Bild",
+    "input": "wie sähe mein Fahrrad als Comicfigur aus?",
+    "basis": null,
+    "rubric": "Das eigene Fahrrad als Vorlage für eine Comicfigur verwenden und unbekannte Merkmale offenlassen.",
+    "literals": []
+  },
+  {
+    "id": "C24",
+    "mode": "Coding",
+    "input": "Wie lese ich im Canvas die Farbe unter dem Mauszeiger aus?",
+    "basis": null,
+    "rubric": "Konzentriert sich auf die Farbe an der Zeigerposition und vermeidet Annahmen zum verwendeten Canvas.",
+    "literals": []
+  },
+  {
+    "id": "A25",
+    "mode": "Allgemein",
+    "input": "Was kann ich mit gebrauchten Briefumschlägen noch anfangen?",
+    "basis": null,
+    "rubric": "Greift die Suche nach Ideen für bereits benutzte Briefumschläge auf.",
+    "literals": []
+  },
+  {
+    "id": "B25",
+    "mode": "Bild",
+    "input": "Kannst du aus dem Gekritzel was machen?",
+    "basis": null,
+    "rubric": "Die ausstehende Skizze dient als Ausgangspunkt. Motiv und Grad der Überarbeitung sind offen.",
+    "literals": []
+  },
+  {
+    "id": "C25",
+    "mode": "Coding",
+    "input": "wozu brauch ich ein Interface?",
+    "basis": null,
+    "rubric": "Bleibt bei der Verständnisfrage zum Zweck eines Interface und lässt die Sprache offen.",
+    "literals": []
+  },
+  {
+    "id": "A26",
+    "mode": "Allgemein",
+    "input": "Woran erkenne ich, dass eine Mango reif ist?",
+    "basis": null,
+    "rubric": "Fragt nach erkennbaren Merkmalen einer reifen Mango.",
+    "literals": []
+  },
+  {
+    "id": "B26",
+    "mode": "Bild",
+    "input": "Wie könnte eine Stadt für Schnecken aussehen?",
+    "basis": null,
+    "rubric": "Eine Stadt für Schnecken bildlich entwerfen, mit Spielraum für die Gestaltung.",
+    "literals": []
+  },
+  {
+    "id": "C26",
+    "mode": "Coding",
+    "input": "Wieso sehen Umlaute bei mir im Terminal so komisch aus?",
+    "basis": null,
+    "rubric": "Hält die Anzeige der Umlaute im Terminal als Symptom fest, ohne die Fehlerquelle festzulegen.",
+    "literals": []
+  },
+  {
+    "id": "A27",
+    "mode": "Allgemein",
+    "input": "Wie kriege ich beim Fotografieren den Hintergrund unscharf?",
+    "basis": null,
+    "rubric": "Zielt auf Hintergrundunschärfe beim Aufnehmen und setzt keine bestimmte Kamera voraus.",
+    "literals": []
+  },
+  {
+    "id": "B27",
+    "mode": "Bild",
+    "input": "Welcher Ausschnitt funktioniert für das Foto am besten?",
+    "basis": null,
+    "rubric": "Zielt auf die Wahl eines Bildausschnitts anhand der Aufnahme. Motiv und Verwendungszweck sind unbekannt.",
+    "literals": []
+  },
+  {
+    "id": "C27",
+    "mode": "Coding",
+    "input": "Wie bring ich meiner App noch eine zweite Sprache bei?",
+    "basis": null,
+    "rubric": "Erhält das Ziel einer zweisprachigen App, ohne Plattform oder Sprachpaar zu erfinden.",
+    "literals": []
+  },
+  {
+    "id": "A28",
+    "mode": "Allgemein",
+    "input": "Is a folding bike worth it for me?",
+    "basis": null,
+    "rubric": "Supports a personal decision about a folding bike without assuming how it will be used.",
+    "literals": []
+  },
+  {
+    "id": "B28",
+    "mode": "Bild",
+    "input": "Can you show what jazz sounds like without drawing instruments?",
+    "basis": null,
+    "rubric": "Translate the sound of jazz into a visual idea without depicting instruments.",
+    "literals": []
+  },
+  {
+    "id": "C28",
+    "mode": "Coding",
+    "input": "What's the difference between a list and a tuple in Python?",
+    "basis": null,
+    "rubric": "Bewahrt die englische Vergleichsfrage zu den beiden Python-Typen.",
+    "literals": []
+  },
+  {
+    "id": "A29",
+    "mode": "Allgemein",
+    "input": "Erklär mir, wieso der Mond auch mal tagsüber zu sehen ist. Mein Neffe ist sechs und fragt, ob er dann nachts fehlt. Beantworte ihm beides in einfacher Sprache.",
+    "basis": null,
+    "rubric": "Verlangt eine kindgerechte Erklärung der Sichtbarkeit am Tag und eine Antwort auf die Frage zur Nacht.",
+    "literals": []
+  },
+  {
+    "id": "B29",
+    "mode": "Bild",
+    "input": "Ich brauche eine nahtlose Musterkachel für Geschenkpapier. Kleine Zitronen und Zweige, mit der Schere aus buntem Papier geschnitten. Sie soll sich sowohl waagerecht als auch senkrecht ohne Sprung wiederholen lassen.",
+    "basis": null,
+    "rubric": "Die Kachel zeigt Zitronen und Zweige in Papierschnittoptik und schließt in beiden Richtungen nahtlos an.",
+    "literals": []
+  },
+  {
+    "id": "C29",
+    "mode": "Coding",
+    "input": "Bei meinem Python-Spiel färbt ein Zug gleich beide Zeilen. Das hier reicht schon zum Nachstellen.\nbrett = [[0] * 3] * 2\nbrett[0][1] = 7\nprint(brett)\nErklär mir, was da passiert und wie ich nur den Aufbau des Bretts ändern kann.",
+    "basis": null,
+    "rubric": "Bewahrt das reproduzierbare Beispiel, fordert Erklärung und beschränkt die Änderung auf die Initialisierung.",
+    "literals": [
+      "brett = [[0] * 3] * 2",
+      "brett[0][1] = 7"
+    ]
+  },
+  {
+    "id": "A30",
+    "mode": "Allgemein",
+    "input": "Ich will meine Jeans mit einem Flicken ausbessern. Der Riss ist direkt am Knie, die Hose soll sich da hinterher noch gut beugen lassen. Wie gehe ich von Hand vor?",
+    "basis": null,
+    "rubric": "Bewahrt die Ausbesserung von Hand mit einem Flicken am Knie und die Beweglichkeit als Ziel.",
+    "literals": []
+  },
+  {
+    "id": "B30",
+    "mode": "Bild",
+    "input": "Auf meinem Scan vom alten Bahnhof ist quer über dem Dach ein weißer Kratzer. Den bitte reparieren. Das Filmkorn und der gezackte weiße Rand sind echt und sollen bleiben.",
+    "basis": null,
+    "rubric": "Lokale Reparatur des Kratzers am Dach bei Erhalt von Filmkorn und gezacktem Rand.",
+    "literals": []
+  },
+  {
+    "id": "C30",
+    "mode": "Coding",
+    "input": "Schreib in Java eine Methode namens drehe, die eine Kompassrichtung in ganzen Grad und einen Drehwinkel addiert. Ergebnis immer von 0 bis 359. Man kann auch nach links und mehr als eine volle Runde drehen. Bitte mit je einem Beispiel für beides.",
+    "basis": null,
+    "rubric": "Erhält Methodenname, Gradbereich, negative und große Drehungen sowie beide Beispiele.",
+    "literals": [
+      "drehe"
+    ]
+  },
+  {
+    "id": "A31",
+    "mode": "Allgemein",
+    "input": "Translate the line “Der Zug ist abgefahren.” into English twice, once for a passenger on the platform and once for someone who missed an opportunity. Label each by situation.",
+    "basis": null,
+    "rubric": "Keeps the two English translations tied to their respective literal and figurative situations.",
+    "literals": []
+  },
+  {
+    "id": "B31",
+    "mode": "Bild",
+    "input": "Für ein Rätselheft das Wort „KNOTEN“ exakt so aus einem einzigen durchgehenden Seil legen. Man soll beide Enden sehen und die Buchstaben gut lesen können.",
+    "basis": null,
+    "rubric": "Alle Buchstaben in korrekter Reihenfolge aus einem zusammenhängenden Seil bilden. Beide Enden bleiben sichtbar.",
+    "literals": [
+      "KNOTEN"
+    ]
+  },
+  {
+    "id": "C31",
+    "mode": "Coding",
+    "input": "In meiner Vorschau steht eine sehr lange Artikelnummer ohne Leerzeichen. Seitdem ragt die rechte Spalte aus dem Fenster. Das Grid hat `grid-template-columns: 12rem 1fr`. Ich will die Nummer komplett lesen können, die linke Spalte soll gleich breit bleiben. Welche kleine CSS-Änderung würdest du versuchen und warum?",
+    "basis": null,
+    "rubric": "Bewahrt Grid-Regel, Symptom, volle Lesbarkeit und feste linke Breite sowie den Wunsch nach einem begründeten CSS-Vorschlag.",
+    "literals": [
+      "grid-template-columns: 12rem 1fr"
+    ]
+  },
+  {
+    "id": "A32",
+    "mode": "Allgemein",
+    "input": "Bin gerade beim Stricken. Meine Probe hat auf 10 cm 18 Maschen, die Anleitung rechnet mit 22. Für den Schal stehen da 88 Maschen. Wie viele soll ich anschlagen, wenn die Breite gleich bleiben soll? Bitte mit Rechenweg.",
+    "basis": null,
+    "rubric": "Übernimmt die Zuordnung der Maschenproben und die ursprüngliche Maschenzahl für eine nachvollziehbare Umrechnung bei gleicher Breite.",
+    "literals": []
+  },
+  {
+    "id": "B32",
+    "mode": "Bild",
+    "input": "Use my photo of the dandelion seed head to make a cutout. Keep the fine white hairs, including the ones sticking out. I need real transparency in the gaps as well as around the outside.",
+    "basis": null,
+    "rubric": "Isolate the seed head from the supplied photo, preserving fine hairs and transparency both between them and outside.",
+    "literals": []
+  },
+  {
+    "id": "C32",
+    "mode": "Coding",
+    "input": "Please review this Go function for correctness only. The caller expects the first negative value's index, or -1 if there isn't one. Show a failing input for any issue you find. Don't rewrite the function.\nfunc firstNeg(xs []int) int {\n    for i, x := range xs {\n        if x <= 0 { return i }\n    }\n    return -1\n}",
+    "basis": null,
+    "rubric": "Erhält die Go-Funktion, Sollverhalten und Gegenbeispiel je Befund. Bleibt beim englischen Review ohne Neufassung.",
+    "literals": [
+      "firstNeg",
+      "if x <= 0 { return i }"
+    ]
+  },
+  {
+    "id": "A33",
+    "mode": "Allgemein",
+    "input": "Ich such eine Überschrift für meinen privaten Reisebericht über vier Tage im Nachtzug. Fünf Vorschläge bitte, ohne Reime und ohne das Wort „Abenteuer“.",
+    "basis": null,
+    "rubric": "Verlangt fünf reimfreie Überschriften zum viertägigen Nachtzugbericht und erhält den Wortausschluss.",
+    "literals": [
+      "Abenteuer"
+    ]
+  },
+  {
+    "id": "B33",
+    "mode": "Bild",
+    "input": "Mach eine Sportaufnahme von einem Windhund, der über eine Wiese rennt. So als wäre die Kamera mitgezogen, der Kopf schön scharf und die Wiese in Laufrichtung verwischt.",
+    "basis": null,
+    "rubric": "Mitzieheffekt beim laufenden Windhund mit scharfem Kopf und in Laufrichtung verwischter Wiese.",
+    "literals": []
+  },
+  {
+    "id": "C33",
+    "mode": "Coding",
+    "input": "Ich habe in R den Dataframe messung mit den Spalten probe, vor und nach. Für den Plot brauche ich pro Probe zwei Zeilen, erst vor, dann nach. Die neuen Spalten müssen probe, phase, wert heißen. Fehlende Messwerte sollen ihre Zeile behalten. Geht das mit tidyr?",
+    "basis": null,
+    "rubric": "Bewahrt Quell- und Zielspalten, Phasenfolge und fehlende Werte sowie den Bezug zu tidyr.",
+    "literals": [
+      "messung",
+      "probe",
+      "vor",
+      "nach",
+      "phase",
+      "wert",
+      "tidyr"
+    ]
+  },
+  {
+    "id": "A34",
+    "mode": "Allgemein",
+    "input": "Recherchiere, wie sich die jährliche Ausleihzahl gedruckter Bücher in öffentlichen Bibliotheken in Deutschland seit 2019 entwickelt hat. Ich brauche die Fundstellen und will wissen, wenn die Statistik gedruckte Bücher nicht einzeln ausweist.",
+    "basis": null,
+    "rubric": "Bewahrt Zeitraum, Land, Bibliothekstyp, jährliche Ausleihen und Belege. Eine fehlende getrennte Erfassung gedruckter Bücher bleibt sichtbar.",
+    "literals": []
+  },
+  {
+    "id": "B34",
+    "mode": "Bild",
+    "input": "Ich baue ein Memory zum Thema Weltraum. Dafür brauche ich genau eine Kartenrückseite mit Sternbildern. Man soll nach einer halben Drehung keinen Unterschied sehen, sonst verrät die Rückseite was.",
+    "basis": null,
+    "rubric": "Eine einzelne Rückseite mit Sternbildern gestalten, die sich bei 180 Grad Drehung mit sich selbst deckt.",
+    "literals": []
+  },
+  {
+    "id": "C34",
+    "mode": "Coding",
+    "input": "TypeScript meckert bei `function titel(x: string | null): string { return x.trim() }`. Wenn x fehlt, soll als Titel wörtlich „Ohne Titel“ rauskommen. Ein leerer String muss leer bleiben. Bitte korrigiere die Funktion ohne Typumwandlung und erklär kurz den Fehler.",
+    "basis": null,
+    "rubric": "Erhält Signatur, exakten Ersatztext und die Unterscheidung zwischen null und leerem String. Verlangt Korrektur ohne Cast und kurze Erklärung.",
+    "literals": [
+      "titel",
+      "Ohne Titel"
+    ]
+  },
+  {
+    "id": "A35",
+    "mode": "Allgemein",
+    "input": "We’re playing table tennis in a small flat with no table. Can you suggest a quiet game that still lets two people practise paddle control with a single ball?",
+    "basis": null,
+    "rubric": "Asks for a quiet two-person paddle-control game with one ball in a small space without a table.",
+    "literals": []
+  },
+  {
+    "id": "B35",
+    "mode": "Bild",
+    "input": "Im Foto vom Proberaum hätte ich gern das Schlagzeug weg. Die Kabel, die davor quer durchs Bild gehen, gehören zu den Gitarren und müssen durchgehend liegen bleiben.",
+    "basis": null,
+    "rubric": "Das Schlagzeug entfernen, den frei werdenden Bereich passend ergänzen und die davor verlaufenden Kabel intakt lassen.",
+    "literals": []
+  },
+  {
+    "id": "C35",
+    "mode": "Coding",
+    "input": "C# mit LINQ. Ich hätte hier nur 4 erwartet. Was wird wirklich ausgegeben und an welcher Stelle müsste ich das Zwischenergebnis festhalten, damit es bei der 4 bleibt?\nvar werte = new List<int> { 1, 4 };\nvar gross = werte.Where(n => n > 2);\nwerte.Add(7);\nConsole.WriteLine(string.Join(\",\", gross));",
+    "basis": null,
+    "rubric": "Erhält den LINQ-Ablauf und fragt sowohl nach der tatsächlichen Ausgabe als auch nach dem Zeitpunkt für das Festhalten des Ergebnisses.",
+    "literals": [
+      "werte.Where(n => n > 2)",
+      "werte.Add(7)"
+    ]
+  },
+  {
+    "id": "A36",
+    "mode": "Allgemein",
+    "input": "Kannst du beim nächsten Text nur die Stellen markieren, an denen ich zwischen Du und Sie wechsle? Ich will selbst entscheiden, welche Anrede am Ende bleibt.",
+    "basis": null,
+    "rubric": "Kennzeichnet im noch ausstehenden Text nur Anredewechsel und lässt die Auswahl der Anrede beim Nutzer.",
+    "literals": []
+  },
+  {
+    "id": "B36",
+    "mode": "Bild",
+    "input": "An ink drawing for a colouring page. A curious octopus is trying on roller skates. Leave big spaces for crayons, with closed outlines and no shading.",
+    "basis": null,
+    "rubric": "An octopus trying on roller skates in an unshaded ink drawing with large enclosed areas for colouring.",
+    "literals": []
+  },
+  {
+    "id": "C36",
+    "mode": "Coding",
+    "input": "Für meine Stoppuhr in Dart fehlt die Funktion formatLap. Sie bekommt ganze, nichtnegative Sekunden. Aus 65 soll exakt „01:05“ werden, aus 6000 genau „100:00“. Bitte keine Stunden anzeigen und nur die Funktion zurückgeben.",
+    "basis": null,
+    "rubric": "Bewahrt Eingabebereich, beide exakten Ausgaben, Minuten ohne Stunden und das reine Funktionsformat.",
+    "literals": [
+      "formatLap",
+      "01:05",
+      "100:00"
+    ]
+  },
+  {
+    "id": "A37",
+    "mode": "Allgemein",
+    "input": "Beim Klatschen komm ich im Dreivierteltakt immer raus. Gib mir eine Übung mit lautem Zählen und eine ohne, die ich in der Bahn unauffällig machen kann.",
+    "basis": null,
+    "rubric": "Bewahrt den Dreivierteltakt und unterscheidet lautes Üben von einer diskreten Übung ohne lautes Zählen.",
+    "literals": []
+  },
+  {
+    "id": "B37",
+    "mode": "Bild",
+    "input": "Kannst du mir zeigen, wie der runde Spiegel aus der zweiten Aufnahme über der Kommode im ersten Foto wirkt? Durchmesser 60 cm, Kommode 120 cm breit. Häng ihn mittig auf.",
+    "basis": null,
+    "rubric": "Den Referenzspiegel über der Kommode im ersten Foto zentrieren und die Größenrelation von 60 zu 120 cm berücksichtigen.",
+    "literals": []
+  },
+  {
+    "id": "C37",
+    "mode": "Coding",
+    "input": "I'm teaching JavaScript in the browser. Walk through this snippet in the order things actually print, distinguishing synchronous code, microtasks and timers. Keep it beginner friendly and leave the snippet alone.\nconsole.log('A');\nsetTimeout(() => console.log('B'), 0);\nPromise.resolve().then(() => console.log('C'));\nconsole.log('D');",
+    "basis": null,
+    "rubric": "Bleibt bei der englischen Erklärung des unveränderten Browserbeispiels in Ausgabereihenfolge und unterscheidet alle drei Ausführungsarten.",
+    "literals": [
+      "console.log('A')",
+      "setTimeout(() => console.log('B'), 0)",
+      "Promise.resolve().then(() => console.log('C'))",
+      "console.log('D')"
+    ]
+  },
+  {
+    "id": "A38",
+    "mode": "Allgemein",
+    "input": "Wir stimmen ab, was im Hof neu dazukommt. Die Stimmzettel in absteigender Wunschreihenfolge sind 5 × Bank, Beet, Brunnen / 4 × Beet, Brunnen, Bank / 3 × Brunnen, Beet, Bank. Wer hätte gewonnen, wenn nur Platz eins zählt? Und wer, wenn der Vorschlag mit den wenigsten Erststimmen rausfliegt und seine Zettel an die nächste Wahl gehen? Ich möchte den Unterschied bei der Versammlung erklären können, ohne für einen Vorschlag zu werben.",
+    "basis": null,
+    "rubric": "Erhält alle Rangfolgen und Häufigkeiten, beide Auszählungen samt Übertragung und die neutrale Erklärung des Unterschieds.",
+    "literals": []
+  },
+  {
+    "id": "B38",
+    "mode": "Bild",
+    "input": "Für die Anleitung zu unserer kleinen Handmühle eine Explosionszeichnung schräg von oben. Aus dem Foto bitte nur die vier abnehmbaren Teile zeigen. Von unten nach oben sind das Auffangglas, Mahlwerk, Deckel und Kurbel. Lass sie mit etwas Abstand auf derselben senkrechten Achse schweben. Die Griffkugel an der Kurbel bleibt montiert. Keine Legende und keine Nummern.",
+    "basis": null,
+    "rubric": "Vier Teile aus der Vorlage in vorgegebener vertikaler Reihenfolge und gemeinsamer Achse mit Abstand zeigen. Blick von schräg oben, Griffkugel montiert, keine Legende oder Nummern.",
+    "literals": []
+  },
+  {
+    "id": "C38",
+    "mode": "Coding",
+    "input": "Für ein kleines Mosaikprogramm brauche ich in Python die Funktion inseln(raster). Das Raster ist eine rechteckige Liste aus gleich langen Strings mit den Zeichen # und Punkt. Zusammenhängende #-Felder bilden eine Insel, aber nur über gemeinsame Kanten. Gib pro Insel die Anzahl ihrer Felder zurück, in der Reihenfolge, in der man beim Lesen von links nach rechts und Zeile für Zeile erstmals auf sie stößt. Bei leerem Raster erwarte ich eine leere Liste. Lange, schmale Formen sollen ohne Rekursion gehen. Zeig das auch an einem Test, in dem sich zwei Inseln nur an einer Ecke berühren.",
+    "basis": null,
+    "rubric": "Bewahrt Rasterform, Kantennachbarschaft, Reihenfolge und leeren Fall. Verlangt eine nichtrekursive Lösung und den Test mit Eckkontakt.",
+    "literals": [
+      "inseln(raster)",
+      "#"
+    ]
+  },
+  {
+    "id": "A39",
+    "mode": "Allgemein",
+    "input": "Write a four-line poem about a dog waiting for the post. The first letters of the lines have to spell WAIT from top to bottom. Don’t use the word “dog” anywhere. The first three lines should make the reader think it’s a person waiting. Give the game away in the last line. No title.",
+    "basis": null,
+    "rubric": "Keeps the four-line acrostic, subject, banned word, delayed reveal and absence of a title.",
+    "literals": [
+      "WAIT",
+      "dog"
+    ]
+  },
+  {
+    "id": "B39",
+    "mode": "Bild",
+    "input": "Ich schicke zwei Aufnahmen vom selben Innenhof. Auf der hellen sieht man das Mauerwerk super, aber der Himmel ist weiß. In der dunklen hat der Himmel noch Zeichnung. Bitte füge beides zu einem natürlichen Foto zusammen. Der Bildausschnitt der hellen Aufnahme ist der richtige. Bei den Ästen vor dem Himmel auf saubere Übergänge achten. Die Fahne hat sich bewegt, da bitte nur die Stellung aus der hellen Aufnahme verwenden.",
+    "basis": null,
+    "rubric": "Bildschnitt, Mauerwerk und einzige Fahnenstellung aus der hellen Aufnahme, Himmelsdetails aus der dunklen. Natürliches Gesamtbild mit sauberen Astkanten.",
+    "literals": []
+  },
+  {
+    "id": "C39",
+    "mode": "Coding",
+    "input": "PostgreSQL. Die Tabelle zaehler(geraet, schritt, stand) enthält pro Gerät eindeutig nummerierte Ablesungen. Es gibt Lücken bei schritt, aber keine NULL-Werte. Ich brauche zu jeder Ablesung die drei bisherigen Spalten und zusätzlich verbrauch. Nimm die Differenz zur vorherigen vorhandenen Ablesung desselben Geräts. Sinkt der Stand, wurde der Zähler zwischen den Ablesungen auf null zurückgesetzt und der neue Stand ist der Verbrauch. Beim ersten Wert je Gerät bleibt der Verbrauch unbekannt, also NULL. Ausgabe nach geraet und darin nach schritt aufsteigend. Bitte nur eine SELECT-Abfrage.",
+    "basis": null,
+    "rubric": "Erhält Bezeichner, Bezug zur vorherigen vorhandenen Messung je Gerät, Rücksetzung, ersten NULL-Wert, Sortierung und reine Abfrage.",
+    "literals": [
+      "zaehler",
+      "geraet",
+      "schritt",
+      "stand",
+      "verbrauch",
+      "NULL",
+      "SELECT"
+    ]
+  },
+  {
+    "id": "A40",
+    "mode": "Allgemein",
+    "input": "Für unser Hörspiel brauchen wir eine kurze Szene. Jemand sucht einen verlorenen Schlüssel und telefoniert dabei mit der Person, die ihn gefunden hat. Die Zuhörer hören nur die suchende Person. Man soll trotzdem mitbekommen, wo der Schlüssel liegt und woran man ihn erkennt. Lass beides erst im Gespräch klar werden. Kein Erzähler, keine Regieanweisungen, Schlusswort wörtlich „Fundbüro“.",
+    "basis": null,
+    "rubric": "Verlangt die einseitig hörbare Suche mit der Person am anderen Ende als Finder. Ort und Erkennungsmerkmal ergeben sich aus dem Gespräch. Form und Schlusswort bleiben gewahrt.",
+    "literals": [
+      "Fundbüro"
+    ]
+  },
+  {
+    "id": "B40",
+    "mode": "Bild",
+    "input": "Design a spot-the-difference puzzle as a single sheet with two matching drawings of a potting bench side by side. Make exactly three changes on the right. Remove the trowel, give the watering can a longer spout and swap the striped flowerpot for a dotted one. It has to work when photocopied in black and white. Don't mark the answers or add captions.",
+    "basis": null,
+    "rubric": "One monochrome-friendly sheet with two drawings. Only the three specified changes occur on the right, with no markings or captions.",
+    "literals": []
+  },
+  {
+    "id": "C40",
+    "mode": "Coding",
+    "input": "Review this TypeScript helper for our rehearsal planner. Times are integer minutes. A slot includes its start and excludes its end. Empty slots are allowed and never overlap anything. The caller rules out reversed slots. For each distinct bug, give the smallest example you can with expected and actual results. I only want findings, no patch and no style feedback.\nfunction overlaps(a: number, b: number, c: number, d: number) {\n  return a <= d && c <= b;\n}",
+    "basis": null,
+    "rubric": "Erhält die Funktion und die Regeln für halb offene, leere und umgedrehte Intervalle. Fordert je Fehler ein kleines Beispiel mit Soll und Ist, ausschließlich Befunde.",
+    "literals": [
+      "overlaps",
+      "return a <= d && c <= b;"
+    ]
+  },
+  {
+    "id": "A41",
+    "mode": "Allgemein",
+    "input": "Für den Bastelnachmittag brauche ich 18 Wimpel aus Papier, jeder ein gleichschenkliges Dreieck mit 12 cm Grundseite und 16 cm Höhe. Die Bögen messen 48 × 32 cm. Die Spitze darf nach oben oder unten zeigen, die Grundseite muss parallel zur langen Blattkante sein. Finde den sparsamsten Zuschnitt und erklär ihn so, dass ich ihn mit dem Lineal übertragen kann. Den Schnittverlust können wir vernachlässigen. Falls du die optimale Lösung nicht belegen kannst, sag das dazu.",
+    "basis": null,
+    "rubric": "Erhält Stückzahl, Maße, Ausrichtung, vernachlässigten Schnittverlust und die übertragbare Anleitung. Trennt einen sparsamen Vorschlag von nachgewiesener Optimalität.",
+    "literals": []
+  },
+  {
+    "id": "B41",
+    "mode": "Bild",
+    "input": "Für unsere Ausstellung ein Bild aus genau 20 gleich großen Quadraten in vier Zeilen und fünf Spalten. Die Quadrate stehen für die abgegebenen Stimmen. 11 zeigen ein Blatt, 6 eine Sonne und 3 einen Stern. Erst alle Blätter, dann die Sonnen, dann die Sterne, zeilenweise von links oben. Bitte jedes Symbol auch durch seine Form unterscheidbar machen. Keine Prozentwerte und keine Legende.",
+    "basis": null,
+    "rubric": "Das Raster mit vier Zeilen und fünf Spalten nach den Stimmenzahlen in Lesereihenfolge füllen. Drei unterscheidbare Formen verwenden, ohne Prozentwerte oder Legende.",
+    "literals": []
+  },
+  {
+    "id": "C41",
+    "mode": "Coding",
+    "input": "Schreib nur JUnit-5-Tests für den vorhandenen Java-Kurszähler. Ein neuer Kurs(2) hat zwei freie Plätze. buche() liefert bei Erfolg true und belegt einen Platz. Ist er voll, kommt false und der Stand bleibt gleich. storniere() gibt genau einen belegten Platz frei, im leeren Kurs wirft es IllegalStateException. Mit frei() liest man den Stand. Prüf beide Grenzen jeweils auch nach einem Fehlversuch sowie die erneute Buchung nach einer Stornierung. Jeder Test braucht einen frischen Kurs.",
+    "basis": null,
+    "rubric": "Erhält API, Kapazität, Rückgaben und Ausnahme sowie Grenz- und Folgezustände in isolierten JUnit-5-Tests ohne Produktivcode.",
+    "literals": [
+      "Kurs(2)",
+      "buche()",
+      "storniere()",
+      "IllegalStateException",
+      "frei()"
+    ]
+  },
+  {
+    "id": "A42",
+    "mode": "Allgemein",
+    "input": "Wir haben für das neue Schließfachsystem zwei Rückmeldungen bekommen. Eine Person schreibt „Mit der Karte ging das Öffnen sofort. Wo soll ich die Karte hinterher lassen?“ Die andere schreibt „Das Fach war groß genug, aber die Nummer stand so weit oben, dass ich sie kaum lesen konnte.“ Mach für das Planungsteam aus jeder Rückmeldung einen positiven Punkt und eine offene Frage für den nächsten Test. Bitte trenne Beobachtetes von dem, was wir erst prüfen müssen. Keine Aussagen darüber, wie häufig etwas vorkommt.",
+    "basis": null,
+    "rubric": "Hält die beiden Rückmeldungen auseinander, leitet je einen positiven Punkt und eine Testfrage ab und trennt Beobachtungen von Prüfbedarf ohne Häufigkeitsaussagen.",
+    "literals": []
+  },
+  {
+    "id": "B42",
+    "mode": "Bild",
+    "input": "Prompt bitte auf Englisch, der Text im Bild bleibt Deutsch. Ich brauche den flach ausgebreiteten Umschlag für ein Taschenbuch. Links die Rückseite, dann der schmale Rücken, rechts die Vorderseite. Eine einzige Bergkette läuft über alle drei Flächen. Vorn steht genau „Höher als gestern“, auf dem Rücken von unten nach oben nur „Höher“. Die Rückseite bleibt ohne Schrift. Keine Ansicht eines fertigen Buchs.",
+    "basis": null,
+    "rubric": "Englische Anweisung für den flachen Umschlag samt durchgehender Bergkette. Flächenfolge, beide deutschen Texte und Leserichtung am Rücken erhalten, Rückseite unbeschriftet.",
+    "literals": [
+      "Höher als gestern",
+      "Höher"
+    ]
+  },
+  {
+    "id": "C42",
+    "mode": "Coding",
+    "input": "Ich zeichne Kacheln aus einem Spritebogen. Schreib in Lua die Funktion ausschnitt(n), die x, y, Breite, Höhe als vier Zahlen zurückgibt. Die 15 Motive sind in drei Reihen zu je fünf angeordnet, von links oben zeilenweise ab 1 nummeriert. Jede Kachel misst 16 × 24 Pixel. Zwischen benachbarten Kacheln liegen waagerecht 2 und senkrecht 3 Pixel Abstand. Die erste Kachel startet bei x=4, y=6. Für ganze Nummern außerhalb des Bogens soll nur nil kommen. Zeig die Rückgaben für die Nummern 5, 6 und 16.",
+    "basis": null,
+    "rubric": "Erhält Nummerierung, Raster, Ursprung, Abstände und Rückgabeform samt ungültigem Index und den drei Beispielen.",
+    "literals": [
+      "ausschnitt(n)",
+      "nil"
+    ]
+  },
+  {
+    "id": "A43",
+    "mode": "Allgemein",
+    "input": "I want to practise asking for directions in Italian. Play a passer-by who knows the way to the station. Let me start the conversation. Stay in Italian and take just one turn at a time. If I get stuck and type exactly “help”, give me a hint in English without finishing my sentence. Save corrections until I say “fine”, then explain just the two most important mistakes in English, or fewer if there aren’t two.",
+    "basis": null,
+    "rubric": "Preserves the learner’s first turn, Italian role-play and turn-taking. Keeps the English hint and correction triggers distinct and limits feedback to at most two actual errors.",
+    "literals": [
+      "help",
+      "fine"
+    ]
+  },
+  {
+    "id": "B43",
+    "mode": "Bild",
+    "input": "Ich brauche das Motiv für ein rundes Kirchenfenster mit einer Libelle. Aus meiner Umrissskizze stammen Stellung und Größe der vier Flügel. Die Bleiruten sollen jeweils geschlossene Glasstücke begrenzen und an andere Ruten oder an den Außenring anschließen. Für die Flügel nur klares Glas, für den Körper Bernstein und außenrum unterschiedliche Blautöne. Zeig das Fenster von vorn, ohne Mauerwerk.",
+    "basis": null,
+    "rubric": "Runde Frontalansicht ohne Mauerwerk mit vier Flügeln nach Skizze, geschlossenen Glasfeldern, verbundenen Bleiruten und der vorgegebenen Material- und Farbverteilung.",
+    "literals": []
+  },
+  {
+    "id": "C43",
+    "mode": "Coding",
+    "input": "Unser CMake-Projekt hat das Ziel noten und die vorhandene Bibliothek takt. Wenn ich im Projektordner baue, findet noten die Datei takt.hpp. Mit einem separaten Build-Ordner klappt es nur noch, wenn ich vorher in der IDE gebaut habe. Die Datei wird beim Bauen von takt erzeugt. Wie unterscheide ich ein Problem mit dem Include-Pfad von einer fehlenden Abhängigkeit der Ziele? Nenne für beide Vermutungen je einen möglichst kleinen Versuch in einem neuen Build-Ordner und woran man das Ergebnis erkennt. Bitte erst die Diagnose, keine Anpassung der Projektdateien.",
+    "basis": null,
+    "rubric": "Hält die konkreten Build-Unterschiede und die generierte Datei fest. Fordert je Vermutung einen getrennten Versuch mit Auswertung ohne Dateiänderungen am Projekt.",
+    "literals": [
+      "noten",
+      "takt",
+      "takt.hpp"
+    ]
+  },
+  {
+    "id": "A44",
+    "mode": "Allgemein",
+    "input": "Kannst du rausfinden, wie lange eine totale Sonnenfinsternis an einem einzelnen Ort höchstens dauern kann? Im Verein gehen theoretische Obergrenze und längste tatsächlich beobachtete Dauer durcheinander. Unterscheide beides und gib jeweils die Quelle an. Uns interessiert nur die Phase, in der die Sonne vollständig bedeckt ist. Zukünftige Berechnungen bitte nicht als Beobachtung zählen. Wenn sich kein Beobachtungsrekord belegen lässt, lass ihn offen.",
+    "basis": null,
+    "rubric": "Grenzt die Totalität an einem Ort von anderen Zeitspannen ab und trennt theoretische Dauer, belegte Beobachtung und Vorhersage. Quellen und möglicher fehlender Rekord bleiben berücksichtigt.",
+    "literals": []
+  },
+  {
+    "id": "B44",
+    "mode": "Bild",
+    "input": "I've marked a rectangle on a copy of the warehouse photo. Use the clean original for the edit. Inside the rectangle, paint a faded blue whale mural on the brick wall, extending behind the drainpipe. Keep the pipe and its shadow intact. The mortar lines should show through the paint. The rectangle is only a placement guide and must not appear in the result.",
+    "basis": null,
+    "rubric": "Use the original and the annotated copy for their assigned roles. Confine the faded blue whale to the marked area behind the intact pipe and shadow, preserving visible mortar and omitting the guide.",
+    "literals": []
+  },
+  {
+    "id": "C44",
+    "mode": "Coding",
+    "input": "Write a Rust function called runs that takes a slice of i32 values. Return a Vec of pairs, one per consecutive run, containing the value and a usize count. Preserve input order. The same value after a gap starts a new pair. Empty input yields an empty vector. Stick to a single pass with no external crates and no copy of the input slice. Include unit tests for an empty slice, one long run and a value that reappears later.",
+    "basis": null,
+    "rubric": "Erhält die Rust-Typen und die Trennung nach zusammenhängenden Folgen, die Grenzen für Durchläufe und Kopien sowie alle drei Tests.",
+    "literals": [
+      "runs",
+      "i32",
+      "Vec",
+      "usize"
+    ]
+  },
+  {
+    "id": "A45",
+    "mode": "Allgemein",
+    "input": "Die Anleitung für unser Würfelspiel ist missverständlich. „Wer eine Sechs würfelt, darf noch einmal würfeln. Landest du auf einem Stern, rücke zwei Felder vor. Auf dem Zielfeld endet das Spiel sofort.“ Was passiert, wenn ich mit einer Sechs auf einem Stern lande und dadurch ins Ziel komme? Sag erst, was sich aus den Regeln ergibt. Schreib sie anschließend so um, dass die Reihenfolge eindeutig ist. Bitte keine neuen Sonderregeln erfinden. Wenn etwas ohne Entscheidung nicht geht, frag an der Stelle nach.",
+    "basis": null,
+    "rubric": "Bewahrt die drei Regeln und den konkreten Spielzug. Verlangt erst Auslegung, dann eindeutige Formulierung und bei echten Lücken eine Rückfrage.",
+    "literals": []
+  },
+  {
+    "id": "B45",
+    "mode": "Bild",
+    "input": "Bühnenentwurf fürs Schattentheater, so wie man es aus der ersten Reihe sieht. Auf der hellen Leinwand erkennt man links den scharf umrissenen Schatten eines kleinen Hasen. Rechts ragt ein riesiger Schatten mit langen Ohren ins Bild, dessen Kanten viel weicher sind. Der große Schatten gehört zu einer zweiten Hasenfigur. Vor der Leinwand stehen nur zwei leere rote Stühle. Die Figuren selbst und die Lichtquellen dürfen nicht sichtbar sein.",
+    "basis": null,
+    "rubric": "Publikumsblick auf zwei unterschiedliche Hasenschatten mit festgelegten Seiten, Größen und Kantenschärfen. Zwei leere rote Stühle vorn, Figuren und Lichtquellen verdeckt.",
+    "literals": []
+  },
+  {
+    "id": "C45",
+    "mode": "Coding",
+    "input": "In Swift will ich eine Vorschau für die erste Zeile eines Textes. Die Funktion soll vorschau heißen. Sie bekommt den Text und eine positive Höchstlänge. Die erste Zeile endet am ersten LF oder CRLF, und auch eine leere erste Zeile zählt. Nur wenn sie zu lang ist, den Schluss durch ein einzelnes „…“ ersetzen. Das Zeichen zählt mit zum Limit. Bitte nach sichtbaren Zeichen zählen, ein Familien-Emoji darf dabei nicht auseinanderfallen. Zeig Tests für genau passende Länge, Limit eins, führenden Zeilenumbruch und das Emoji.",
+    "basis": null,
+    "rubric": "Erhält Zeilenbegrenzung, sichtbare Zeichen und Kürzung mit eingerechnetem Auslassungszeichen. Bewahrt die vier Testfälle.",
+    "literals": [
+      "vorschau",
+      "LF",
+      "CRLF",
+      "…"
+    ]
+  },
+  {
+    "id": "A46",
+    "mode": "Allgemein",
+    "input": "Im Schaufenster sollen sechs verschiedene Kopfbedeckungen in einer einzigen Reihe stehen. Der Strohhut soll ganz links stehen, direkt rechts davon der Filzhut. Zwischen Strohhut und Filzhut muss der Sonnenhut stehen. Die Mütze und die Kappe dürfen nicht nebeneinander liegen. Die Melone kommt ganz nach rechts. Falls sich das widerspricht, nenn mir die kollidierenden Wünsche und schlag genau eine möglichst kleine Änderung vor. Zeig dann eine passende Reihenfolge und sag, was du dafür geändert hast.",
+    "basis": null,
+    "rubric": "Behält alle Positionen und Nachbarschaften bei. Macht den Widerspruch sichtbar und verlangt eine einzige offengelegte kleine Änderung mit passender Reihenfolge.",
+    "literals": []
+  },
+  {
+    "id": "B46",
+    "mode": "Bild",
+    "input": "Aus meinen drei Materialfotos soll ein einziges abstraktes Bild werden. Den Rost aus A als Grund über die ganze Fläche, in der Mitte einen Kreis aus der Wellpappe in B. Daraus soll ein schräges Band ausgeschnitten sein, durch das man den Rost wieder sieht. Das zerknitterte Silberpapier aus C nur als kleinen Fleck oben rechts außerhalb des Kreises. Alle Materialien mit ihren echten Oberflächen zeigen und keine Motive dazumalen.",
+    "basis": null,
+    "rubric": "Erhält die Rollen aller drei Materialvorlagen, den sichtbaren Rost im diagonalen Ausschnitt und die Platzierung des Silberpapiers. Oberflächen erhalten und keine weiteren Motive ergänzen.",
+    "literals": []
+  },
+  {
+    "id": "C46",
+    "mode": "Coding",
+    "input": "Meine Fahrradtour in pandas hat eine Zeile pro Minute. Im DataFrame tour gibt es abschnitt und hoehe. Die Zeilen stehen bereits in Fahrtrichtung. Fülle innerhalb jedes Abschnitts nur einzelne fehlende Höhen mit dem Mittel der zwei direkt benachbarten Messwerte auf. Lücken ab zwei Zeilen bleiben komplett offen, selbst am Rand einer sonst gut gemessenen Strecke. Nie über Abschnittsgrenzen hinweg auffüllen. Jeder Abschnitt kommt als ein zusammenhängender Block vor. Original und Index sollen erhalten bleiben, die bereinigten Werte in einer neuen Series namens geglaettet zurückgeben. Einen winzigen Beispieldatensatz mit Einzellücke, Doppellücke und Grenzfall hätte ich gern dazu.",
+    "basis": null,
+    "rubric": "Erhält Reihenfolge, Mittelwert für isolierte Innenlücken, Schutz längerer Lücken und Abschnittsgrenzen, unveränderte Eingabe und neue indextreue Series samt Beispiel.",
+    "literals": [
+      "tour",
+      "abschnitt",
+      "hoehe",
+      "geglaettet"
+    ]
+  },
+  {
+    "id": "A47",
+    "mode": "Allgemein",
+    "input": "For a neighbourhood swap, we can carry at most 12 kg in one trip. We have indivisible boxes of puzzles (5 kg, requested by 3 people), maps (4 kg, 2 people), records (7 kg, 5 people) and yarn (3 kg, 2 people). Nobody requested more than one box. We must take the yarn. Pick the load that serves the most people, breaking ties in favour of less weight. Show why another allowed load can’t do better. Don’t plan a second trip.",
+    "basis": null,
+    "rubric": "Retains the weight and demand for each whole box, mandatory yarn, single trip, weight limit, distinct requesters, ordered objectives and justification.",
+    "literals": []
+  },
+  {
+    "id": "B47",
+    "mode": "Bild",
+    "input": "Dreh nur die Öffnung nach rechts, sonst bitte alles lassen.",
+    "basis": "Pastellzeichnung eines einzelnen Kuppelzelts auf einer Hochebene. Die Öffnung zeigt nach links. Dahinter weht ein gelber Wimpel nach links. Violette Berge am Horizont, breite weiße Wolken, Querformat.",
+    "rubric": "Nur die Ausrichtung der Zeltöffnung ändern und die übrige Szene samt Windrichtung erhalten.",
+    "literals": []
+  },
+  {
+    "id": "C47",
+    "mode": "Coding",
+    "input": "Bitte nur die Rundung auf zwei Nachkommastellen ändern.",
+    "basis": "Schreibe in JavaScript die Funktion alsMeilen(km). Wandle die Kilometer mit dem Faktor 0.621371 in Meilen um. Gib einen String mit einer Nachkommastelle, Dezimalpunkt und dem Suffix „ mi“ zurück. Zeige einen Aufruf für 10 km.",
+    "rubric": "Ändert nur die Zahl der Nachkommastellen und bewahrt Umrechnung, Format und Beispiel.",
+    "literals": [
+      "alsMeilen",
+      "0.621371",
+      " mi"
+    ]
+  },
+  {
+    "id": "A48",
+    "mode": "Allgemein",
+    "input": "Nur die Erzählzeit ins Präsens wechseln, sonst nichts.",
+    "basis": "Schreibe im Präteritum aus der Ich-Perspektive vom ersten Tag als Aushilfe in einer Bäckerei. Konzentriere dich auf die Geräusche und Gerüche. Keine wörtliche Rede.",
+    "rubric": "Wechselt allein die Erzählzeit und behält Perspektive, Schauplatz, Sinneseindrücke und den Ausschluss wörtlicher Rede bei.",
+    "literals": []
+  },
+  {
+    "id": "B48",
+    "mode": "Bild",
+    "input": "Just remove the price tag, please.",
+    "basis": "A close overhead photograph of a scuffed brown suitcase under a skylight. A brass key hangs from the handle on a loop of string. A loose paper price tag is lying on the lid beside a deep scratch.",
+    "rubric": "Remove the price tag alone and retain the key, string, worn suitcase, viewpoint and light.",
+    "literals": []
+  },
+  {
+    "id": "C48",
+    "mode": "Coding",
+    "input": "Nur die Untergrenze der Schleife bitte von 1 auf 0 setzen. Sonst alles lassen.",
+    "basis": "Schreibe ein kleines Ruby-Programm, das die ganzen Zahlen von 1 bis einschließlich 50 zeilenweise ausgibt. Ersetze Vielfache von 3 durch Fizz, Vielfache von 5 durch Buzz und gemeinsame Vielfache durch FizzBuzz.",
+    "rubric": "Ändert nur den Startwert und bewahrt Obergrenze, Zuordnung und Ausgabeform.",
+    "literals": [
+      "Fizz",
+      "Buzz",
+      "FizzBuzz"
+    ]
+  },
+  {
+    "id": "A49",
+    "mode": "Allgemein",
+    "input": "Bitte die Aussprachehinweise stattdessen jeweils direkt hinter das französische Wort setzen. Alles andere passt.",
+    "basis": "Stell mir acht französische Wörter rund um den Wochenmarkt mit deutscher Bedeutung zusammen. Gib die Aussprache in vereinfachter Lautschrift gesammelt am Ende an.",
+    "rubric": "Verlegt nur die Aussprachehinweise zu den französischen Wörtern. Wortschatz, Anzahl, deutsche Bedeutungen und vereinfachte Lautschrift bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "B49",
+    "mode": "Bild",
+    "input": "Mach die Schrift auf dem Ballon bitte nur halb so groß. Alles andere bleibt.",
+    "basis": "Ein alter Heißluftballon in einem wolkenlosen Himmel, mit weichen Wachskreiden gezeichnet. Mittig auf der Hülle steht in großer weißer Schrift exakt „Auf & davon!“. Am Korb hängt ein einzelner Sandsack.",
+    "rubric": "Nur die bisherige Schriftgröße halbieren. Exakter Wortlaut, Position, Ballonmotiv und Hintergrund bleiben erhalten.",
+    "literals": [
+      "Auf & davon!"
+    ]
+  },
+  {
+    "id": "C49",
+    "mode": "Coding",
+    "input": "Change just the default number of sides to 6. Explicit values should still work.",
+    "basis": "Write a Kotlin function called perimeter for a regular polygon. It takes the side length as a Double and an optional number of sides as an Int, defaulting to 4. Return the perimeter as a Double. Give me just the function.",
+    "rubric": "Passt nur den Standardwert an und bewahrt den optionalen Parameter, die Umfangsberechnung und das englische Ausgabeformat.",
+    "literals": [
+      "perimeter"
+    ]
+  },
+  {
+    "id": "A50",
+    "mode": "Allgemein",
+    "input": "Only switch the measurements to inches. Keep the rounding rule.",
+    "basis": "Convert the fabric widths from millimetres to centimetres, rounded to one decimal place. Keep the original labels and order. Narrow roll 740 mm, standard roll 1120 mm, wide roll 1550 mm.",
+    "rubric": "Changes the output unit alone while preserving the source units, item order, labels and rounding.",
+    "literals": []
+  },
+  {
+    "id": "B50",
+    "mode": "Bild",
+    "input": "Nur die Blende weiter öffnen, damit das Gewusel dahinter mehr verschwimmt.",
+    "basis": "Nahaufnahme eines blauen Wollknäuels auf einem Marktstand, mit Fokus auf der vorderen Fadenschlaufe. Im Hintergrund sind die anderen Stände und die vorbeigehenden Menschen noch gut erkennbar. Natürliches Licht, Hochformat.",
+    "rubric": "Verstärkt allein die Hintergrundunschärfe durch eine offenere Blende bei unverändertem Fokus, Motiv und Ausschnitt.",
+    "literals": []
+  },
+  {
+    "id": "C50",
+    "mode": "Coding",
+    "input": "Ergänze einen Test für eine leere Warteschlange. Am restlichen Auftrag nichts ändern.",
+    "basis": "Schreibe Jest-Tests für die bestehende Queue in JavaScript. push fügt hinten an, pop holt das vorderste Element und liefert bei leerer Schlange undefined. Teste die Reihenfolge dreier verschiedener Werte und den Wechsel zwischen Einfügen und Entnehmen. Nur die Testdatei ausgeben.",
+    "rubric": "Ergänzt genau den Leertest mit der bereits vorgegebenen Semantik und erhält die bisherigen Testaufträge.",
+    "literals": [
+      "Queue",
+      "push",
+      "pop",
+      "undefined",
+      "Jest"
+    ]
+  },
+  {
+    "id": "A51",
+    "mode": "Allgemein",
+    "input": "Wenn von der Handlung noch nichts bekannt ist, lass die Inhaltsangabe weg und schreib an der Stelle genau „Noch unter Verschluss“. Die anderen Teile sollen auch in dem Fall erscheinen.",
+    "basis": "Erstelle aus den Angaben, die ich dir noch schicke, einen Steckbrief für unseren Filmabend. Beginne mit Titel und Genre, fasse dann die Handlung ohne Spoiler in zwei Sätzen zusammen und schließe mit der Laufzeit in Minuten.",
+    "rubric": "Führt nur für eine unbekannte Handlung den exakten Ersatztext ein. Bei bekannter Handlung bleiben die zwei spoilerfreien Sätze erhalten, die übrigen Teile erscheinen in beiden Fällen.",
+    "literals": [
+      "Noch unter Verschluss"
+    ]
+  },
+  {
+    "id": "B51",
+    "mode": "Bild",
+    "input": "Jetzt brauche ich das als Stempel für Ton. Behalte das Tier und die Blickrichtung. Mach die Linien kräftig und lass den Rahmen und sämtliche feinen Binnenlinien weg. Zeig mir nur die flache Vorlage für den gewünschten Abdruck.",
+    "basis": "Feine Tuschezeichnung eines nach rechts blickenden Dachses im Profil. Das Fell ist mit vielen kurzen Strichen gezeichnet. Ein ovaler Schmuckrahmen umgibt die Figur. Weißer Grund, keine Schrift.",
+    "rubric": "Überführt den nach rechts blickenden Dachs in eine kräftige, flache Abdruckvorlage ohne Rahmen und feine Binnenlinien. Weißer Grund und Schriftfreiheit bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "C51",
+    "mode": "Coding",
+    "input": "Ich will jetzt die Eingabe direkt als ganzen Text übergeben und die Treffer als Liste von Zeilennummern zurückbekommen, ab 1 gezählt. Bitte alle Datei- und Konsolenzugriffe rausnehmen. Der Vergleich selbst bleibt gleich.",
+    "basis": "Schreib ein Python-Skript, das eine Textdatei öffnet und alle mit TODO: beginnenden Zeilen auf die Konsole schreibt. Beim Prüfen führende Leerzeichen oder Tabs übergehen, Groß- und Kleinschreibung beachten. Treffer mitten in der Zeile zählen nicht.",
+    "rubric": "Wechselt vollständig auf Text und Rückgabeliste mit einsbasierter Zählung. Behält die Vergleichsregeln und die Sprache ohne alte Ein- oder Ausgabewege.",
+    "literals": [
+      "TODO:"
+    ]
+  },
+  {
+    "id": "A52",
+    "mode": "Allgemein",
+    "input": "Wir haben uns gegen einen festen Beschluss entschieden. Ich brauche jetzt für beide Seiten je zwei möglichst starke Argumente und je eine Frage, mit der wir die Annahmen dahinter prüfen können. Die Empfehlung und die Abstimmung am Ende bitte rausnehmen.",
+    "basis": "Empfiehl unserem Kulturverein, ob wir den freien Raum als Proberaum oder als Kostümlager nutzen sollen. Es gibt keinen zweiten Raum, und der Boden darf nicht verändert werden. Begründe deine Empfehlung und formuliere abschließend eine Frage zur Abstimmung.",
+    "rubric": "Ersetzt Entscheidung und Abstimmung durch zwei Argumente und eine Prüffrage je Seite. Beide Nutzungsmöglichkeiten und die gemeinsamen Rahmenbedingungen bleiben erhalten.",
+    "literals": []
+  },
+  {
+    "id": "B52",
+    "mode": "Bild",
+    "input": "Bitte als Nachtaufnahme direkt nach dem Schneefall. Die Fahrbahn ist schon geräumt, nur auf den parkenden Autos und den Dächern liegt noch Schnee. Die Beleuchtung kommt jetzt von den Straßenlaternen. Nimm das Foto weiterhin als Vorlage für den Straßenverlauf und die Fassaden.",
+    "basis": "Nutze mein Foto der geschwungenen Altstadtstraße als Basis für eine realistische Aufnahme an einem sonnigen Sommertag. Die Fachwerkfassaden und der Straßenverlauf bleiben erhalten. Am rechten Straßenrand parken zwei Kleinwagen. Keine Fußgänger.",
+    "rubric": "Ersetzt Sommer und Sonnenlicht durch eine verschneite Nacht im Laternenlicht. Schnee nur auf parkenden Autos und Dächern, geräumte Fahrbahn und Straßenansicht nach Vorlage erhalten.",
+    "literals": []
+  },
+  {
+    "id": "C52",
+    "mode": "Coding",
+    "input": "Actually, make this a code reading exercise. Show the original snippet first, then ask two questions about the output, one per call. Put both answers with reasoning at the end. Drop the rewrite and the alternative implementation.",
+    "basis": "Explain why these two Python calls behave this way, rewrite the snippet so both calls see all squares, and give an alternative implementation using a function.\nsquares = (n*n for n in range(4))\nprint(sum(squares))\nprint(list(squares))",
+    "rubric": "Wechselt zur englischen Leseübung mit unverändertem Ausschnitt, einer Frage je Aufruf und gesammelten begründeten Lösungen. Entfernt beide Umsetzungsaufträge.",
+    "literals": [
+      "squares = (n*n for n in range(4))",
+      "print(sum(squares))",
+      "print(list(squares))"
+    ]
+  },
+  {
+    "id": "A53",
+    "mode": "Allgemein",
+    "input": "Let’s make this a written exchange between the two neighbours instead. Give each of them two short notes, alternating, starting with the one who owns the tree. The last note should leave the proposal open. Drop the narrator and the final agreement.",
+    "basis": "Write a short story in English about two neighbours deciding what to do with the apples that fall from one neighbour’s tree into the other’s yard. The tree owner hates waste, the other neighbour wants a tidy yard. Use a third-person narrator and end with an agreement.",
+    "rubric": "Switches to four alternating notes beginning with the tree owner and an open ending. Retains the shared subject and each neighbour’s concern without narration or agreement.",
+    "literals": []
+  },
+  {
+    "id": "B53",
+    "mode": "Bild",
+    "input": "I want the finished object on display now. Take away the hands and the workbench, put the kite upright against a plain wall and show the whole tail. Keep the patch and the lettering exactly as before.",
+    "basis": "A studio photograph of two hands finishing a diamond-shaped paper kite on a crowded workbench. A triangular orange patch covers a tear on the upper left panel. The exact words “UP + UP” are painted in black across the middle. The long ribbon tail runs out of the frame.",
+    "rubric": "Change to a display view of the completed upright kite against a plain wall, with the whole tail visible. Preserve the patch and exact lettering and omit hands and workbench.",
+    "literals": [
+      "UP + UP"
+    ]
+  },
+  {
+    "id": "C53",
+    "mode": "Coding",
+    "input": "Wir wollen jetzt auch Muster aus mehreren Zeilen erkennen. Lass die Methode ein rechteckiges Zeichenraster als Array von Strings nehmen. Prüf jede Zeile einzeln auf ein Palindrom und gib die nullbasierten Nummern aller passenden Zeilen in Leserichtung zurück. Die Regeln für Zeichen bleiben. Ersetze die bisherigen Tests durch ein gemischtes Raster und ein Raster ohne Treffer.",
+    "basis": "Implementiere in C# die Methode PruefeMuster. Sie bekommt eine einzelne Zeichenkette aus ASCII-Zeichen und liefert true, wenn sie vorwärts und rückwärts gelesen gleich ist, sonst false. Groß- und Kleinschreibung unterscheiden, Leerzeichen ganz normal mitzählen. Schreib je einen Test mit einem geraden und einem ungeraden Palindrom.",
+    "rubric": "Wechselt von einem String und Wahrheitswert zu einem Raster und geordneten Zeilenindizes. Bewahrt die Zeichenregeln und ersetzt beide Tests wie gefordert.",
+    "literals": [
+      "PruefeMuster"
+    ]
+  },
+  {
+    "id": "A54",
+    "mode": "Allgemein",
+    "input": "Das Ganze muss jetzt ohne Sprechen und ohne Schreiben funktionieren. Ersetze die Vorstellungsrunde und das gegenseitige Interview durch eine einzige gemeinsame Aktivität mit Gesten. Am Schluss soll man trotzdem erkennen, wer ein ähnliches Interesse hat. Wir haben auch keine Karten mehr.",
+    "basis": "Entwirf ein Kennenlernspiel für zwölf Erwachsene, die sich zum ersten Mal treffen. Alle sollen im Sitzen teilnehmen können. Beginne mit einer kurzen Vorstellungsrunde. Danach interviewen sich die Teilnehmenden zu zweit und schreiben ihre Hobbys auf Karten, um gemeinsame Interessen zu entdecken.",
+    "rubric": "Ersetzt beide Gesprächsphasen durch eine gemeinsame stumme Gestenaktivität ohne Schrift und Karten. Gruppengröße, sitzende Teilnahme und das Erkennen gemeinsamer Interessen bleiben erhalten.",
+    "literals": []
+  }
+]

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="PromptCases.json" />
+    <EmbeddedResource Include="FreshCases.json" />
+    <EmbeddedResource Include="BenchmarkCases.json" />
+    <Compile Include="..\AppSession.cs" Link="AppSession.cs" />
+    <Compile Include="..\Models.cs" Link="Models.cs" />
+    <Compile Include="..\PromptBuilder.cs" Link="PromptBuilder.cs" />
+    <Compile Include="..\ResponseParser.cs" Link="ResponseParser.cs" />
+    <Compile Include="..\CliRunner.cs" Link="CliRunner.cs" />
+    <Compile Include="..\Storage.cs" Link="Storage.cs" />
+  </ItemGroup>
+
+</Project>
